@@ -994,7 +994,7 @@ key	Delete	Delete
 	Discard private data of other applications	Zahodiť súkromné údaje iných aplikácií
 	Discard this text (Esc)	Zahodiť tento text (Esc)
 	Discard User Data	Zahodiť používateľské údaje
-	Disk {size}	Disk {size}
+	Disk {size}	Disk: {size}
 	Display theme	Motív vzhľadu
 	DisplayDocTitle isn't true: the window shows the file name	DisplayDocTitle nie je true: okno zobrazuje názov súboru
 	Distinguished name	Rozlišovací názov
@@ -2468,7 +2468,7 @@ certificate	Public key	Verejný kľúč
 	Radio Button Properties	Vlastnosti prepínača
 	RAM {gb} GB	RAM {gb} GB
 	Rating	Hodnotenie
-	Raw:	Raw:
+	Raw:	Nespracované:
 	re-encoded in the target space; JPEGs stay JPEG	znova zakódované v cieľovom priestore; JPEG zostanú JPEG
 	Re-OCR entire page	Znova spustiť OCR na celej strane
 	Re-OCR this region	Znova spustiť OCR v tejto oblasti
@@ -4121,3 +4121,672 @@ document scrollbar width	Wide	Široká
 	…or paste the raw text here; # headings, - bullets	…alebo sem prilepte surový text; # nadpisy, - odrážky
 	− Page {p}	− Strana {p}
 	−LOC	−LOC
+
+# PdfCraft coverage additions
+	 ({n} left as they are)	 (bez zmeny: {n})
+	(page {p})	(strana {p})
+	(searching… {s} of {p} pages)	(vyhľadáva sa… {s} z {p} strán)
+	({n} at {dpi} dpi, the largest size they can be drawn at)	({n} pri {dpi} dpi, najvyššom možnom rozlíšení)
+	({s} not exported: {first})	(neexportované: {s}; {first})
+	, Expires:	, platnosť do:
+	1 line	1 riadok
+	3D model	3D model
+	3D model canvas	Plocha 3D modelu
+	3D models on this page	3D modely na tejto strane
+	; 1 image downsampled	; znížené rozlíšenie 1 obrázka
+	; 1 signed file kept its images	; obrázky v 1 podpísanom súbore zostali bez zmeny
+	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; konverzia na {level} prebehla, no zostávajú nesplnené požiadavky ({first}); pozrite Použiť štandardy PDF ▸ Uložiť ako PDF/A
+	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; zatiaľ bez zhody s PDF/A: {list} (otvorte ich cez Použiť štandardy PDF ▸ Uložiť ako PDF/A)
+	; not saved as {level}: {why}	; uloženie ako {level} sa nepodarilo: {why}
+	; saved as {level}	; uložené ako {level}
+	; the document is signed, so its images were left as they are	; dokument je podpísaný, preto obrázky zostali bez zmeny
+	; {n} images downsampled	; obrázky so zníženým rozlíšením: {n}
+	; {n} saved as PDF/A	; uložené ako PDF/A: {n}
+	; {n} signed files kept their images	; podpísané súbory s nezmenenými obrázkami: {n}
+	A CMap maps a character code to a CID above 65535	Mapa CMap priraďuje kódu znaku hodnotu CID vyššiu ako 65535
+	A document script couldn't run: {detail}	Skript dokumentu sa nepodarilo spustiť: {detail}
+	A form field has text that can't be kept yet.	Formulárové pole obsahuje text, ktorý zatiaľ nemožno zachovať.
+	A graphics state has a halftone phase (HTP)	Grafický stav používa fázu poltónovania (HTP)
+	A graphics state has a rendering intent that isn't a name	Grafický stav má zámer vykresľovania, ktorého hodnota nie je názov
+	A graphics state has a transfer function (TR)	Grafický stav používa prenosovú funkciu (TR)
+	A graphics state has a transfer function (TR2) other than Default	Grafický stav používa inú prenosovú funkciu (TR2) ako Default
+	A graphics state has the rendering intent {}, which isn't a standard one	Grafický stav používa neštandardný zámer vykresľovania {}
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	Grafický stav používa režim prelínania {}, ktorý norma ISO 32000-1 nedefinuje
+	A halftone has a HalftoneName	Poltónovanie obsahuje položku HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	Poltónovanie používa prenosovú funkciu, ktorú smie mať iba poltónovanie inej než primárnej farby
+	A halftone has type {}: only types 1 and 5 are allowed	Poltónovanie je typu {}. Povolené sú len typy 1 a 5
+	A halftone's HalftoneType is missing or isn't an integer	Položka HalftoneType chýba alebo nie je celé číslo
+	A name is longer than 127 bytes	Názov je dlhší ako 127 bajtov
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Reálne číslo je mimo rozsahu ±3,403 × 10³⁸ alebo je nenulové a jeho absolútna hodnota je menšia ako 1,175 × 10⁻³⁸
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Skript upravovaný na tomto mieste môže mať najviac 256 KiB. Zmena sa nevykonala.
+	A signature is still waiting for its approval.	Podpis ešte čaká na schválenie.
+	A string is longer than 32767 bytes	Reťazec je dlhší ako 32767 bajtov
+	Accept or reject the OCR review of the other document before running OCR here	Pred spustením OCR tu prijmite alebo odmietnite výsledok kontroly OCR v druhom dokumente
+	Accessibility results	Výsledky kontroly prístupnosti
+	Acres	Akre
+	Action	Akcia
+	Action name	Názov akcie
+	Add 3D model	Pridať 3D model
+	Add Tools to Hotbar	Pridať nástroje na panel rýchleho prístupu
+	Add boundary point	Pridať bod hranice
+	Add control point	Pridať kontrolný bod
+	Add smaller unit	Pridať menšiu jednotku
+	Add tab to group	Pridať kartu do skupiny
+	Add tab to new group	Pridať kartu do novej skupiny
+	Add tools to hotbar	Pridať nástroje na panel rýchleho prístupu
+	Added text frame	Pridaný textový rám
+	Added {n} to your trusted certificates.	Pridané medzi dôveryhodné certifikáty: {n}.
+	Adds invisible text over each word and reduces scan images above the Downsample to resolution to it, for a smaller file	Umiestni neviditeľný text nad každé slovo a zmenší súbor znížením rozlíšenia skenov na nastavenú hodnotu, ak ju prekračujú
+	Adobe Acrobat Standard	Adobe Acrobat Standard
+	Advanced unit formats	Rozšírené formáty jednotiek
+	Already trusted	Už je dôveryhodný
+	An integer is outside the 32-bit range	Celé číslo je mimo 32-bitového rozsahu
+	Angular unit	Uhlová jednotka
+	Another link request is awaiting your permission. Respond to it, then try opening the document again.	Čaká sa na schválenie iného odkazu. Najprv naň odpovedzte a potom skúste dokument otvoriť znova.
+	Answer	Odpoveď
+	Approve the signature on the device (for mSzafir: in CloudSigner's window and the mSzafir app)…	Schváľte podpis v zariadení (pri mSzafir v okne CloudSigner a v aplikácii mSzafir)…
+	Are you Sure you want to delete these {n} pages?	Chcete odstrániť vybrané strany ({n})?
+	Are you Sure you want to delete this page?	Chcete odstrániť túto stranu?
+	Area unit	Jednotka plochy
+	Area units	Jednotky plochy
+	Area…	Plocha…
+	At most (MB)	Najviac (MB)
+	Auto Detect	Automaticky zistiť
+	Automatic text direction	Automatický smer textu
+	Azimuth	Azimut
+	Back to measurement	Späť k meraniu
+	Background color & tint settings	Nastavenia farby a tónovania pozadia
+	Background image	Obrázok na pozadí
+	Background opacity:	Nepriehľadnosť pozadia:
+	Background removal	Odstránenie pozadia
+	Black and white (binarize)	Čiernobielo (binarizácia)
+	Bold is determined by the selected document font	Tučné písmo závisí od zvoleného písma dokumentu
+	Bookmark	Záložka
+	Bottom margin	Dolný okraj
+	Bottom-left	Vľavo dole
+	Boundary coordinates run from 0 to 1 across the viewport.	Súradnice hranice sú v rozsahu od 0 do 1 v rámci výrezu.
+	Boundary point	Bod hranice
+	Built-in	Vstavané
+	By name at time, date	Podľa mena k dátumu a času
+	Calculation	Výpočet
+	Calculation order links	Väzby poradia výpočtov
+	Camera image	Snímka z fotoaparátu
+	Cancel caption placement	Zrušiť umiestnenie popisu
+	Cancel re-read	Zrušiť opätovné čítanie
+	Card size	Veľkosť karty
+	Centimetres	Centimetre
+	Certificate chain	Reťazec certifikátov
+	Certificate details	Podrobnosti certifikátu
+	Certificates in {file}	Certifikáty v súbore {file}
+	Change drawing scale	Zmeniť mierku výkresu
+	Check for updates when PdfCraft starts	Vyhľadať aktualizácie pri spustení PdfCraftu
+	Checking Options ({on} of {all} in all categories)	Možnosti overovania ({on} z {all} vo všetkých kategóriách)
+	Checking for a newer version…	Vyhľadáva sa novšia verzia…
+	Chinese (Simplified) and English	Čínština (zjednodušená) a angličtina
+	Choices	Možnosti
+	Choose a control point inside the viewport.	Vyberte kontrolný bod vo výreze.
+	Choose a photo	Vyberte fotografiu
+	Choose a point, then the two endpoints of a reference line.	Vyberte bod a potom oba koncové body referenčnej čiary.
+	Choose a tool to start measuring.	Meranie začnete výberom nástroja.
+	Choose a visible point on the model.	Vyberte viditeľný bod na modeli.
+	Choose advanced unit formats first.	Najprv vyberte rozšírené formáty jednotiek.
+	Choose an endpoint, the angle vertex, then the other endpoint.	Vyberte koncový bod, vrchol uhla a potom druhý koncový bod.
+	Choose background image…	Vybrať obrázok na pozadí…
+	Choose the two endpoints.	Vyberte oba koncové body.
+	Choose three points on the circle.	Vyberte tri body na kružnici.
+	Cleaning up scans	Čistia sa skeny
+	Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are.	Vyčistí naskenované obrázky priamo v dokumente. Rozpoznaný text, komentáre aj odkazy na stranách zostanú zachované.
+	Clear guides	Odstrániť vodiace čiary
+	Clear points	Odstrániť body
+	Click Continue to enter token PIN and sign.	Kliknite na Pokračovať, zadajte PIN tokenu a podpíšte.
+	Click each vertex. Enter finishes the perimeter.	Kliknite na každý vrchol. Stlačením klávesu Enter dokončíte obvod.
+	Click the boundary. Enter or the first point closes the area.	Klikajte na body hranice. Plochu uzavriete klávesom Enter alebo kliknutím na prvý bod.
+	Click the control point on the map.	Kliknite na kontrolný bod na mape.
+	Click the ends of a known reference length.	Kliknite na koncové body úsečky so známou dĺžkou.
+	Click the preview to place the caption on its measurement plane.	Kliknutím na náhľad umiestnite popis do roviny merania.
+	Click two points to measure a distance.	Kliknutím na dva body zmeriate vzdialenosť.
+	Close group	Zavrieť skupinu
+	Close menu	Zavrieť ponuku
+	Code set	Sada kódov
+	Columns and rows must each be 1 to 99.	Počet stĺpcov aj riadkov musí byť od 1 do 99.
+	Comb characters:	Počet políčok pre znaky:
+	Combine engines	Kombinovať moduly
+	Comment under the pointer	Komentár pod ukazovateľom
+	Comments of this kind have no tool to set defaults for	Pre tento typ komentára nie je k dispozícii nástroj na nastavenie predvolených hodnôt
+	Control point	Kontrolný bod
+	Control points	Kontrolné body
+	Conversion factor	Prepočítavací koeficient
+	Converted from an EPUB book.	Skonvertované z knihy vo formáte EPUB.
+	Converts PDF user coordinates to easting, northing and elevation.	Prepočíta používateľské súradnice PDF na východnú súradnicu, severnú súradnicu a výšku.
+	Converts the result to PDF/A-2b for archiving and says what still keeps it from complying	Skonvertuje výsledok na PDF/A-2b na archiváciu a vypíše požiadavky, ktoré ešte nespĺňa
+	Copied!	Skopírované!
+	Copy example	Skopírovať príklad
+	Corrected text	Opravený text
+	Couldn't check for updates: {e}	Aktualizácie sa nepodarilo vyhľadať: {e}
+	Couldn't enhance the scanned pages	Kvalitu naskenovaných strán sa nepodarilo zlepšiť
+	Couldn't import the certificates: {e}	Certifikáty sa nepodarilo importovať: {e}
+	Couldn't insert from clipboard: {e}	Vloženie zo schránky sa nepodarilo: {e}
+	Create PDF from Images	Vytvoriť PDF z obrázkov
+	Creep:	Posun pri väzbe:
+	Cursor Coordinates	Súradnice ukazovateľa
+	Custom Color	Vlastná farba
+	Custom calculation script:	Vlastný výpočtový skript:
+	Custom properties	Vlastné vlastnosti
+	Custom scale	Vlastná mierka
+	Custom stamp	Vlastná pečiatka
+	Custom stamps	Vlastné pečiatky
+	Custom text	Vlastný text
+	Custom zoom (%)	Vlastné priblíženie (%)
+	DPI	DPI
+	Dark Grey	Tmavosivá
+	Datum accuracy	Presnosť geodetického systému
+	Decimal	Desatinné číslo
+	Decimal separator	Desatinný oddeľovač
+	Decorative border	Ozdobný okraj
+	Default view	Predvolené zobrazenie
+	Degrees	Stupne
+	Delete graphic	Odstrániť grafický prvok
+	Delete guide	Odstrániť vodiacu čiaru
+	Delete line	Odstrániť čiaru
+	Delete lines	Odstrániť čiary
+	Delete measurement	Odstrániť meranie
+	Delete page?	Odstrániť stranu?
+	Denominator	Menovateľ
+	Despeckle	Odstránenie škvŕn
+	Details:	Podrobnosti:
+	Detecting paper…	Zisťuje sa formát papiera…
+	Detecting…	Prebieha zisťovanie…
+	Differences	Rozdiely
+	Digital IDs	Digitálne identifikátory
+	Discard embedded search index	Odstrániť vložený index vyhľadávania
+	Discard external cross-references	Odstrániť externé krížové odkazy
+	Distance unit	Jednotka dĺžky
+	Distance units	Jednotky dĺžky
+	Dock navigation rail on Left	Ukotviť navigačný panel vľavo
+	Dock navigation rail on Right	Ukotviť navigačný panel vpravo
+	Document view	Zobrazenie dokumentu
+	Double-click also finishes a perimeter or area.	Obvod alebo plochu môžete dokončiť aj dvojitým kliknutím.
+	Downloaded measurements.	Merania boli stiahnuté.
+	Downsample images	Znížiť rozlíšenie obrázkov
+	Drag a guide out of a ruler onto a page; hold Shift as you drop it to put it on every page. Drag it back onto a ruler to remove it, or right-click it for its colour, thickness and label. Guides and the grid are never saved in the PDF.	Potiahnutím z pravítka na stranu pridáte vodiacu čiaru. Ak ju chcete pridať na všetky strany, pri pustení podržte Shift. Čiaru odstránite potiahnutím späť na pravítko. Jej farbu, hrúbku a popis nastavíte pravým tlačidlom myši. Vodiace čiary ani mriežka sa do PDF neukladajú.
+	Drag a guide to move it. Drag it back onto a ruler, or off the page, to remove it.	Potiahnutím posuniete vodiacu čiaru. Odstránite ju potiahnutím späť na pravítko alebo mimo strany.
+	Drag a rectangle around the area to print	Okolo oblasti určenej na tlač nakreslite obdĺžnik
+	Drag from a ruler onto a page to place a guide: from the top ruler for a horizontal one, from the left ruler for a vertical one. Hold Shift as you drop it to put it on every page.	Potiahnutím z pravítka na stranu pridáte vodiacu čiaru. Z horného pravítka je vodorovná, z ľavého zvislá. Ak ju chcete pridať na všetky strany, pri pustení podržte Shift.
+	Drag hotbar	Presunúť panel rýchleho prístupu
+	Drag to move; double-click to put it back	Potiahnutím presuniete, dvojitým kliknutím vrátite na pôvodné miesto
+	Drag to orbit. Right or middle drag pans. Scroll zooms. Click the model to measure.	Potiahnutím otáčate pohľad. Potiahnutím pravým alebo stredným tlačidlom ho posúvate. Kolieskom meníte priblíženie. Kliknutím na model začnete merať.
+	Drop to add the files	Pustením pridáte súbory
+	Drop to open the files	Pustením otvoríte súbory
+	Duplicate tab	Duplikovať kartu
+	EPSG code	Kód EPSG
+	Each set is a text file in	Každá súprava je textový súbor v priečinku
+	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Každá súprava je textový súbor v priečinku súprav vodiacich čiar (Predvoľby ▸ Jednotky a vodiace čiary ▸ Otvoriť priečinok). Môžete ho upraviť v textovom editore, poslať iným alebo ich súbory vložiť do priečinka a kliknúť na Znova načítať. Vzdialenosti sa merajú od zadaného okraja, takže súprava funguje aj pri iných veľkostiach strán.
+	Easting	Východná súradnica
+	Edge shadow removal	Odstránenie tieňov pri okrajoch
+	Edge snapping	Prichytávanie k okrajom
+	Edit attachment description	Upraviť popis prílohy
+	Edit description	Upraviť popis
+	Edit in document	Upraviť v dokumente
+	Edit measurement	Upraviť meranie
+	Edit measurement viewport	Upraviť výrez merania
+	Edit toolbar	Upraviť panel nástrojov
+	Enable snapping	Zapnúť prichytávanie
+	Engine	Modul
+	Enhance	Zlepšiť kvalitu
+	Enhance Scanned File	Zlepšiť kvalitu naskenovaného súboru
+	Enhance scanned file…	Zlepšiť kvalitu naskenovaného súboru…
+	Enhancing scans… image {d} of {t}	Zlepšuje sa kvalita skenov… obrázok {d} z {t}
+	Enhancing the scanned pages was cancelled	Zlepšovanie kvality naskenovaných strán bolo zrušené
+	Enter known map coordinates for at least three page positions.	Zadajte známe mapové súradnice aspoň troch bodov na strane.
+	Enter token PIN	Zadať PIN tokenu
+	Enter valid page numbers	Zadajte platné čísla strán
+	Esc leaves full screen	Klávesom Esc ukončíte režim celej obrazovky
+	Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off.	Zjednotí podklad tak, aby sivé alebo zažltnuté pozadie zbelelo, a stmaví nevýrazné ťahy. Hodnota 0 túto funkciu vypína.
+	Every line set in the style chosen for a level becomes a bookmark of that level, under a new first bookmark.	Každý riadok so štýlom zvoleným pre danú úroveň sa stane záložkou na tejto úrovni pod novou hlavnou záložkou.
+	Example set file	Vzorový súbor súpravy
+	Exporting	Exportuje sa
+	Extend the docked toolbar along the entire side. Choose a side above to enable.	Roztiahne ukotvený panel nástrojov po celej výške alebo šírke strany okna. Najprv vyššie vyberte stranu.
+	Extend to page margin	Predĺžiť po okraj strany
+	Extension length (points)	Dĺžka predĺženia (v bodoch)
+	Eye strain background: {mode} (click to cycle, right-click for tint settings)	Pozadie na zníženie únavy očí: {mode} (kliknutím zmeníte režim, pravým tlačidlom otvoríte tónovanie)
+	Feet	Stopy
+	Feet and inches	Stopy a palce
+	Feet and inches uses ft as the scale unit.	Pri voľbe Stopy a palce sa mierka udáva v stopách (ft).
+	Field names with + - * / and parentheses; put \\\\ before spaces in names.	Názvy polí s operátormi + - * / a zátvorkami. Pred medzerami v názvoch použite \\.
+	Figure	Obrázok
+	Files you open in PdfCraft appear here	Tu sa zobrazia súbory otvorené v PdfCrafte
+	Filters	Filtre
+	Finish composing text before applying this action.	Pred použitím tejto akcie dokončite zadávanie textu.
+	Finish measurement	Dokončiť meranie
+	Finished measurements appear here and are saved in the PDF.	Dokončené merania sa zobrazia tu a uložia sa do PDF.
+	Fit model	Prispôsobiť model výrezu
+	Fit text on one line	Zmestiť text na jeden riadok
+	Flatten curved page	Vyrovnať zakrivenú stranu
+	Flip text up	Preklopiť text nahor
+	Float	Plávajúci panel
+	Float (drag anywhere)	Plávajúci panel (presuňte kamkoľvek)
+	For scripts and AI agents	Pre skripty a agentov AI
+	For the rulers, the grid, page sizes and margins. Clicking the corner between the rulers steps to the next unit.	Jednotky pravítok, mriežky, veľkosti strán a okrajov. Kliknutím na roh medzi pravítkami prepnete na ďalšiu jednotku.
+	Form mode	Režim formulára
+	Format line	Formátovať čiaru
+	Format lines	Formátovať čiary
+	Fraction	Zlomok
+	Freehand-Highlight	Zvýraznenie voľnou rukou
+	From page	Od strany
+	Full screen fills the screen with one page at a time	V režime celej obrazovky každá strana vyplní obrazovku
+	Full-side strip	Panel po celej hrane
+	General & Interface	Všeobecné a rozhranie
+	Geographic	Geografické
+	Geospatial map	Georeferencovaná mapa
+	Grads	Grady
+	Graphic:	Grafický prvok:
+	Grey	Sivá
+	Grid lines	Čiary mriežky
+	Grid offset from left edge	Odsadenie mriežky od ľavého okraja
+	Grid offset from top edge	Odsadenie mriežky od horného okraja
+	Group name	Názov skupiny
+	Guide properties	Vlastnosti vodiacej čiary
+	Guide set “{name}” hidden	Súprava vodiacich čiar „{name}“ je skrytá
+	Guide set “{name}” shown	Súprava vodiacich čiar „{name}“ je zobrazená
+	Guide sets	Súpravy vodiacich čiar
+	Guide sets can't be saved in the web version	Vo webovej verzii sa súpravy vodiacich čiar nedajú uložiť
+	Guides with a colour or thickness of their own (right-click a guide, or set it in a guide-set file) keep it.	Vodiace čiary s vlastnou farbou alebo hrúbkou si tieto nastavenia ponechajú. Nastaviť ich môžete pravým tlačidlom myši alebo v súbore súpravy.
+	Header and footer text	Text hlavičky a päty
+	Hebrew	Hebrejčina
+	Hectares	Hektáre
+	Height between lines	Výška medzi čiarami
+	Held for a capture	Podržané na nasnímanie
+	Hide community card	Skryť kartu komunity
+	Hide guide sets	Skryť súpravy vodiacich čiar
+	Highlight Style	Štýl zvýraznenia
+	Horizontal coordinates	Vodorovné súradnice
+	Horizontal offset from centre	Vodorovný posun od stredu
+	Hotbar settings	Nastavenia panela rýchleho prístupu
+	Hotbar settings / add tools	Nastavenia panela rýchleho prístupu a pridávanie nástrojov
+	Hotbar tools	Nástroje panela rýchleho prístupu
+	ICP-Brasil Seal	Pečať ICP-Brasil
+	Import Certificates	Importovať certifikáty
+	Import bookmarks	Importovať záložky
+	Import certificates…	Importovať certifikáty…
+	Include the grid settings	Zahrnúť nastavenia mriežky
+	Inherit Zoom	Zachovať priblíženie
+	Insert from clipboard	Vložiť zo schránky
+	Insert pages from clipboard	Vložiť strany zo schránky
+	Insert pages from the clipboard	Vložiť strany zo schránky
+	Interactive JavaScript menus require the desktop application	Interaktívne ponuky JavaScriptu vyžadujú počítačovú aplikáciu
+	Invert middle-button drag	Obrátiť smer posunu stredným tlačidlom
+	Issued by {issuer}	Vydavateľ: {issuer}
+	Issued by:	Vydavateľ:
+	Italic is determined by the selected document font	Kurzíva závisí od zvoleného písma dokumentu
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Identifikáciu {standard} sa nepodarilo zachovať. Súbor už neuvádza zhodu s normou {standard}.
+	Its {standard} identification was written back on its own.	Identifikácia {standard} sa obnovila samostatne.
+	Joins line breaks and reduces the font size only if needed to fit the box.	Spojí zalomené riadky a zmenší písmo len vtedy, ak sa text nezmestí do poľa.
+	Keep trailing zeros or denominator	Ponechať koncové nuly alebo menovateľ
+	Keychain  ·	Kľúčenka  ·
+	Kilometres	Kilometre
+	Latitude	Zemepisná šírka
+	Layout & Sizing	Rozloženie a veľkosť
+	Left image	Ľavý obrázok
+	Left margin	Ľavý okraj
+	Left to right (LTR)	Zľava doprava (LTR)
+	Level {n}	Úroveň {n}
+	Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border	Zosvetlí tiene pri okrajoch skenu, napríklad pri chrbte knihy alebo na tmavom okraji kópie
+	Limit characters:	Limit znakov:
+	Line Style	Štýl čiary
+	Line Thickness	Hrúbka čiary
+	Line ending {n}	Zakončenie čiary {n}
+	Link Type	Typ odkazu
+	Longitude	Zemepisná dĺžka
+	Look	Vzhľad
+	Loupe Tool	Lupa
+	Loupe tool	Lupa
+	Map accuracy	Presnosť mapy
+	Map boundary	Hranica mapy
+	Map coordinate system	Súradnicový systém mapy
+	Map coordinates	Mapové súradnice
+	Map registration needs control points.	Georeferencovanie mapy vyžaduje kontrolné body.
+	Marked content	Označený obsah
+	Markup text	Text anotácie
+	Measure 3D	Merať v 3D
+	Measure 3D model	Merať na 3D modeli
+	Measurement error	Chyba merania
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	Prúd metadát {object} zapisuje priestor názvov {namespace} s predponou {written} namiesto predpony {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	Prúd metadát {object} zapisuje priestor názvov {namespace} bez predpony namiesto predpony {prefix}
+	Metres	Metre
+	Miles	Míle
+	Millimetres	Milimetre
+	Modes	Režimy
+	Move line point	Presunúť bod čiary
+	Move the format bar	Presunúť panel formátovania
+	Move to another group	Presunúť do inej skupiny
+	Move unit down	Posunúť jednotku nadol
+	Move unit up	Posunúť jednotku nahor
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Posunie strany každého hárka k ohybu o uvedenú hodnotu viac než pri susednom vonkajšom hárku. Po zložení a orezaní brožúry sa tak okraje zarovnajú.
+	My stamps	Moje pečiatky
+	Nautical miles	Námorné míle
+	Navigation rail side	Poloha navigačného panela
+	New bookmarks from text styles	Nové záložky zo štýlov textu
+	New bookmarks from text styles…	Nové záložky zo štýlov textu…
+	New group	Nová skupina
+	New tab in group	Nová karta v skupine
+	New viewport	Nový výrez
+	No free file name for {name}	Pre {name} nie je k dispozícii voľný názov súboru
+	No guide set has the shortcut {n}	Skratka {n} nie je priradená žiadnej súprave vodiacich čiar
+	No printers match.	Žiadna tlačiareň nezodpovedá vyhľadávaniu.
+	No saved measurements in this view.	V tomto zobrazení nie sú uložené žiadne merania.
+	No saved sets yet	Zatiaľ bez uložených súprav
+	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	Zatiaľ bez uložených súprav. Kliknite pravým tlačidlom na pravítko a vyberte Uložiť vodiace čiary ako súpravu… alebo vložte súbor súpravy do priečinka.
+	No scanned pages were cleaned up.	Žiadna naskenovaná strana sa nevyčistila.
+	Northing	Severná súradnica
+	Number format	Formát čísla
+	OCR options	Možnosti OCR
+	On every page	Na každej strane
+	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Otvárajú sa iba webové (http, https) a e-mailové adresy. PdfCraft sa najprv opýta, tak ako pri iných odkazoch.
+	Open Units and guides	Otvoriť nastavenia jednotiek a vodiacich čiar
+	Open web and email addresses written in the page text	Otvárať webové a e-mailové adresy uvedené v texte strany
+	Opening local files from JavaScript is unavailable on the web	Vo webovej verzii sa miestne súbory nedajú otvárať z JavaScriptu
+	Operation:	Operácia:
+	Optimizing	Prebieha optimalizácia
+	Optimizing… reading page {d} of {t}	Optimalizuje sa… načítava sa strana {d} z {t}
+	Optimizing… reading the pages	Optimalizuje sa… načítavajú sa strany
+	Origin:	Počiatok:
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Pôvodný dokument: počet strán {n}. Náhrada: strany {a} až {b} z celkového počtu {m}.
+	Overlay text source	Zdroj textu prekrytia
+	PDF/A and PDF/UA	PDF/A a PDF/UA
+	PDF/A problems	Problémy so zhodou s PDF/A
+	Page Background & Tint	Pozadie a tónovanie strany
+	Page Properties	Vlastnosti strany
+	Page Setup…	Nastavenie strany…
+	Page X	Súradnica X na strane
+	Page Y	Súradnica Y na strane
+	Page actions	Akcie strany
+	Page background: {mode} (click to cycle, right-click for tint settings)	Pozadie strany: {mode} (kliknutím zmeníte režim, pravým tlačidlom otvoríte tónovanie)
+	Page content	Obsah strany
+	Page length	Dĺžka strany
+	Page number format	Formát čísel strán
+	Page order	Poradie strán
+	Page properties…	Vlastnosti strany…
+	Page setup dialog is not available on this system.	Nastavenie strany nie je v tomto systéme k dispozícii.
+	Page templates	Šablóny strán
+	Page {pages}	Strana {pages}
+	Page {page}: {reading} {label}	Strana {page}: {reading} {label}
+	Page {page}: {reason}	Strana {page}: {reason}
+	Page {page}: {what}.	Strana {page}: {what}.
+	Page {} has a boundary smaller than 3 or larger than 14400 units	Strana {} má hranicu menšiu ako 3 alebo väčšiu ako 14400 jednotiek
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	Strana {} používa priehľadnosť bez farebného priestoru prelínania nezávislého od zariadenia alebo výstupného zámeru PDF/A
+	Pages to read	Strany na čítanie
+	Pages {pages}	Strany {pages}
+	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Pri posúvaní alebo automatickom posúvaní stredným tlačidlom (kolieskom) sa strana pohybuje opačným smerom.
+	Paste bookmarks	Vložiť záložky
+	PdfCraft {c} is up to date.	PdfCraft {c} je aktuálny.
+	PdfCraft's checks found no problems for {level}. This is not a validator result.	Kontroly v PdfCrafte nenašli problémy pre {level}. Výsledok pochádza zo vstavaných kontrol.
+	PdfCraft's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	Kontroly v PdfCrafte už nenachádzajú problémy pre {level}. Výsledok pochádza zo vstavaných kontrol. Uložením zachováte zmeny.
+	Perpendicular	Kolmica
+	Pick page position	Vybrať polohu na strane
+	Picture	Obrázok
+	Pictures	Obrázky
+	Pin tab	Pripnúť kartu
+	Place caption	Umiestniť popis
+	Please enter the token PIN to sign.	Na podpísanie zadajte PIN tokenu.
+	Plugins are sandboxed WebAssembly packages. They survive PdfCraft updates as long as their API version is supported.	Doplnky sú izolované balíky WebAssembly. Po aktualizácii PdfCraftu fungujú, kým je podporovaná ich verzia API.
+	Precision	Presnosť
+	Prepare grouped text	Pripraviť zoskupený text
+	Preset Swatches	Predvolené vzorky farieb
+	Print pages	Vytlačiť strany
+	Prints only the area you dragged on the page, fitted to the sheet without stretching.	Vytlačí iba oblasť, ktorú ste vyznačili potiahnutím na strane, a prispôsobí ju hárku so zachovaním pomeru strán.
+	Projected	Projektované
+	Projected coordinate matrix	Matica projektovaných súradníc
+	Pure Black	Čistá čierna
+	Quantity	Množstvo
+	Radius / diameter	Polomer alebo priemer
+	Re-reading the page…	Strana sa číta znova…
+	Re-reading the region…	Oblasť sa číta znova…
+	Reading the drawing for snapping…	Výkres sa analyzuje na účely prichytávania…
+	Real distance	Skutočná vzdialenosť
+	Real length	Skutočná dĺžka
+	Recognizing text	Rozpoznáva sa text
+	Redacted area	Začiernená oblasť
+	Reference captured. Enter its real length below.	Referencia je zachytená. Zadajte nižšie jej skutočnú dĺžku.
+	Reference length (page points)	Referenčná dĺžka (v bodoch strany)
+	Reference length must be positive.	Referenčná dĺžka musí byť kladná.
+	Reference preview	Náhľad referencie
+	Registration residual	Zvyšková odchýlka georeferencovania
+	Remove boundary point	Odstrániť bod hranice
+	Remove control point	Odstrániť kontrolný bod
+	Remove from group	Odstrániť zo skupiny
+	Remove from hotbar	Odstrániť z panela rýchleho prístupu
+	Remove measurement viewport	Odstrániť výrez merania
+	Remove scan speckle	Odstrániť škvrny zo skenu
+	Remove this leaf tag from reading order and mark its direct content as an artifact	Vyradiť túto koncovú značku z poradia čítania a jej priamy obsah označiť ako artefakt
+	Remove unit	Odstrániť jednotku
+	Remove viewport	Odstrániť výrez
+	Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take.	Odstráni izolované tmavé bodky, napríklad prach a šum zo skenera. Ide o jediný filter dostupný pre čiernobiele skeny.
+	Replace it	Nahradiť
+	Replace this document's guides with the set's, to move and change them	Nahradiť vodiace čiary dokumentu čiarami zo súpravy, aby sa dali presúvať a upravovať
+	Replaces this header and footer, and no other.	Nahradí iba túto hlavičku a pätu.
+	Reset caption	Obnoviť pôvodný popis
+	Reset side panels	Obnoviť bočné panely
+	Restore defaults	Obnoviť predvolené nastavenia
+	Right margin	Pravý okraj
+	Right to left (RTL)	Sprava doľava (RTL)
+	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	Pravým tlačidlom myši otvoríte ponuku farby, položku Vlastnosti… (farba, hrúbka, popis, všetky strany) a položku Odstrániť. Vlastnosti otvoríte aj dvojitým kliknutím.
+	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Kliknutím pravým tlačidlom na pravítko a výberom položky Uložiť vodiace čiary ako súpravu… uložíte pod názvom a skratkou čiary, jednotku a voliteľne mriežku. Skratky {first} … {last} zobrazia alebo skryjú súpravy v ľubovoľnom dokumente. Príkaz Upraviť v dokumente ich zmení na posúvateľné čiary.
+	Rounded	Zaoblené
+	Rulers, guides and grid	Pravítka, vodiace čiary a mriežka
+	Rules	Pravidlá
+	Save changes to “{name}” before quitting?	Uložiť zmeny v dokumente „{name}“ pred ukončením?
+	Save guides as a set	Uložiť vodiace čiary ako súpravu
+	Save guides as a set…	Uložiť vodiace čiary ako súpravu…
+	Save measurement	Uložiť meranie
+	Saved guide set to {path}	Súprava vodiacich čiar bola uložená do {path}
+	Saved measurements keep their original scale.	Uložené merania si zachovávajú pôvodnú mierku.
+	Saved measurements: {n}	Uložené merania: {n}
+	Saved signatures	Uložené podpisy
+	Saves the guides, the unit and, if ticked, the grid as one set: a text file in the guide-set folder that can be edited, copied and shared.	Uloží vodiace čiary, jednotku a voliteľne mriežku ako textový súbor v priečinku súprav. Súbor môžete upravovať, kopírovať a zdieľať.
+	Scale description	Popis mierky
+	Scanned pages are already being enhanced	Kvalita naskenovaných strán sa už zlepšuje
+	Scanning isn't available in the web version	Skenovanie vo webovej verzii nie je dostupné
+	Search all tools…	Hľadať vo všetkých nástrojoch…
+	Search for	Hľadať
+	Search printers	Hľadať tlačiarne
+	Search settings…	Hľadať v nastaveniach…
+	Selected area	Vybraná oblasť
+	Selected link	Vybraný odkaz
+	Selected object	Vybraný objekt
+	Selected objects	Vybrané objekty
+	Selected points: {n}	Vybrané body: {n}
+	Selected unit	Vybraná jednotka
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Vyberie formát a orientáciu papiera z ovládača tlačiarne. Zásobník papiera, kvalitu tlače a ďalšie predvolené hodnoty ovládača nastavíte cez Vlastnosti…
+	Sensitivity (screen pixels)	Citlivosť (v pixeloch obrazovky)
+	Separate display coordinate system	Samostatný súradnicový systém zobrazenia
+	Separate vertical units	Samostatné zvislé jednotky
+	Separation colour spaces named {} differ in their alternate space or tint transform	Farebné priestory Separation s názvom {} sa líšia náhradným priestorom alebo transformáciou odtieňa
+	Show circle	Zobraziť kružnicu
+	Show grid	Zobraziť mriežku
+	Show guides	Zobraziť vodiace čiary
+	Show or hide the Tools panel	Zobraziť alebo skryť panel Nástroje
+	Show or hide the side panel	Zobraziť alebo skryť bočný panel
+	Show tab numbers	Zobraziť čísla kariet
+	Show when displaying on screen	Zobrazovať na obrazovke
+	Show when printing	Zobrazovať pri tlači
+	Signature actions	Akcie s podpisom
+	Signature photo	Fotografia podpisu
+	Signature preview	Náhľad podpisu
+	Signatures made under a trusted certificate are shown as valid. Trust only certificates from a source you trust, and compare each fingerprint with the one its authority publishes.	Podpisy vytvorené s dôveryhodným certifikátom sa zobrazujú ako platné. Dôverujte iba certifikátom z dôveryhodného zdroja a ich odtlačky porovnajte s údajmi zverejnenými certifikačnou autoritou.
+	Signed and saved to {path}. The document changed while the signature was being approved; those changes aren't in the signed file.	Podpísané a uložené do {path}. Dokument sa počas schvaľovania podpisu zmenil. Tieto zmeny sa do podpísaného súboru nezahrnuli.
+	Silhouettes	Siluety
+	Skip	Preskočiť
+	Snap	Prichytiť
+	Snap to grid	Prichytenie k mriežke
+	Snapshot area	Oblasť snímky
+	Some content could not be read for device colour	Pri časti obsahu sa nepodarilo určiť farbu zariadenia
+	Some soft masks or pattern paints need a visibility check before snapping.	Niektoré mäkké masky alebo vzorové výplne vyžadujú pred prichytením kontrolu viditeľnosti.
+	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Rozstupy, odsadenie, delenie, farbu a hrúbku nastavíte v časti Predvoľby ▸ Jednotky a vodiace čiary.
+	Special:	Špeciálne:
+	Split by	Rozdeliť podľa
+	Split view documents	Dokumenty v rozdelenom zobrazení
+	Square US survey feet	Štvorcové americké zememeračské stopy
+	Square kilometres	Štvorcové kilometre
+	Square metres	Štvorcové metre
+	Square miles	Štvorcové míle
+	Standard fonts; text outside Windows-1252 isn't supported yet.	Štandardné písma. Text mimo kódovania Windows-1252 zatiaľ nie je podporovaný.
+	Step to add	Prírastok
+	Stick to a side:	Ukotviť na strane:
+	Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight	Vyrovná zakrivenú, preloženú alebo šikmo odfotografovanú stranu, aby boli riadky textu rovné
+	Straighten pages scanned sideways or upside down	Otočí strany naskenované nabok alebo hore nohami
+	Straighten skewed text lines	Vyrovná šikmé riadky textu
+	Strategy	Stratégia
+	Subtle background	Jemné pozadie
+	Supported files	Podporované súbory
+	Surfaces	Povrchy
+	Switch to List view to change the pages it takes	Rozsah strán zmeníte v zobrazení Zoznam
+	Tab Order	Poradie prechádzania klávesom Tab
+	Tab group	Skupina kariet
+	Table cells	Bunky tabuľky
+	Tag properties	Vlastnosti značky
+	Tesseract	Tesseract
+	Text box actions	Akcie s textovým poľom
+	Text box width	Šírka textového poľa
+	Text box width in millimetres	Šírka textového poľa v milimetroch
+	Text height (points)	Výška textu (v bodoch)
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	Kontajner rozširujúcej schémy XMP v prúde metadát {object} neobsahuje rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	Kontajner rozširujúcej schémy XMP v prúde metadát {object} má namiesto jedného rdf:Bag tento obsah: {found}
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	Rozširujúca schéma XMP {schema} v prúde metadát {object} opisuje {item} s prázdnou položkou {entry}
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	Rozširujúca schéma XMP {schema} v prúde metadát {object} opisuje {item} bez položky {entry}
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	Rozširujúca schéma XMP {schema} v prúde metadát {object} obsahuje prázdnu položku {entry}
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	V rozširujúcej schéme XMP {schema} v prúde metadát {object} chýba položka {entry}
+	The XMP property {property} in metadata stream {object} should have the value type {type}	Vlastnosť XMP {property} v prúde metadát {object} má mať typ hodnoty {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	Vlastnosť XMP {property} v prúde metadát {object}, zapísaná ako {written}, má mať typ hodnoty {type}
+	The browser's print dialog decides copies, two-sided printing and colour.	Počet kópií, obojstrannú tlač a farbu nastavíte v tlačovom dialógu prehliadača.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Posun pri väzbe je pri tomto počte strán pre najvnútornejší hárok príliš veľký. Zmenšite hodnotu posunu.
+	The date language can't be used.	Tento jazyk dátumu sa nedá použiť.
+	The date pattern can't be used.	Tento vzor dátumu sa nedá použiť.
+	The display datum transformation is approximate.	Transformácia do geodetického systému zobrazenia je približná.
+	The dock does not allow that change to this panel	Ukotvenie neumožňuje vykonať túto zmenu panela
+	The document changed while its text was being recognized, so nothing was added. Run Recognize text again.	Dokument sa počas rozpoznávania textu zmenil, preto sa text nepridal. Spustite znovu funkciu Rozpoznať text.
+	The document changed. Reopen Document Properties to edit the current version.	Dokument sa zmenil. Otvorte znova Vlastnosti dokumentu a upravte aktuálnu verziu.
+	The document refused these properties. Correct them and try again.	Dokument tieto vlastnosti neprijal. Opravte ich a skúste to znova.
+	The document's XMP metadata held the redacted text and was removed.	Metadáta XMP dokumentu obsahovali začiernený text, preto sa odstránili.
+	The edited text is set in {font} instead of its own font.	Upravený text používa písmo {font} namiesto pôvodného.
+	The field table could not be added.	Tabuľku polí sa nepodarilo pridať.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	Súbor sa nezačína riadkom hlavičky %PDF-1.0 až %PDF-1.7
+	The file header isn't followed by a comment of four bytes above 127	Za hlavičkou súboru chýba komentár so štyrmi bajtmi s hodnotami nad 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	Identifikátor súboru (ID) v päte netvoria dva neprázdne reťazce
+	The halftone for the colorant {} has no transfer function	Poltónovanie pre farbivo {} nemá prenosovú funkciu
+	The height follows the text. Widen the box or use one line to reduce it.	Výška sa prispôsobuje textu. Zväčšite šírku poľa alebo použite jeden riadok, aby bolo nižšie.
+	The measurement list reached its safety limit.	Zoznam meraní dosiahol bezpečnostný limit.
+	The model viewport is too narrow to display.	Výrez modelu je príliš úzky na zobrazenie.
+	The page can't be previewed	Náhľad strany sa nedá zobraziť
+	The photo could not be read.	Fotografiu sa nepodarilo načítať.
+	The printer's paper sizes are still being read	Formáty papiera tlačiarne sa stále načítavajú
+	The re-read was cancelled; the words are unchanged	Opätovné čítanie bolo zrušené. Slová zostali bez zmeny
+	The reverse sides were cancelled: their document was closed.	Skenovanie zadných strán bolo zrušené, pretože ich dokument sa zavrel.
+	The scan was stopped: its document was closed.	Skenovanie sa zastavilo, pretože jeho dokument sa zavrel.
+	The selected scale could not be read.	Vybranú mierku sa nepodarilo načítať.
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	Priama farba {} z farebného priestoru DeviceN chýba v jeho slovníku Colorants
+	The text's own font can't show {chars}, so the edited text is set in {font}.	Pôvodné písmo textu nedokáže zobraziť {chars}, preto upravený text používa písmo {font}.
+	The token PIN is incorrect.	PIN tokenu je nesprávny.
+	The token PIN is locked. PUK is required.	PIN tokenu je zablokovaný. Vyžaduje sa kód PUK.
+	The trailer has no file identifier (ID)	V päte chýba identifikátor súboru (ID)
+	There is no document to print.	Nie je otvorený žiadny dokument na tlač.
+	This document does not allow measurement edits.	Tento dokument neumožňuje upravovať merania.
+	This document has no guides to save	Tento dokument nemá žiadne vodiace čiary na uloženie
+	This document has no text to make bookmarks from.	Tento dokument neobsahuje text, z ktorého sa dajú vytvoriť záložky.
+	This document lists no layers to show.	Tento dokument neuvádza žiadne vrstvy na zobrazenie.
+	This document's script is asking	Skript dokumentu sa pýta
+	This page couldn't be displayed.\\n{e}	Túto stranu sa nepodarilo zobraziť.\n{e}
+	This page has no 3D models.	Na tejto strane nie sú žiadne 3D modely.
+	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Požiadavka pochádza z dokumentu, nie z PdfCraftu. Heslo zadajte, iba ak tomuto dokumentu dôverujete.
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Skript je príliš dlhý na úpravu na tomto mieste ({kib} KiB). Zobrazuje sa jeho začiatok. Skript sa zachová bez zmeny.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Tento podpis obsahuje oprávnenia certifikačného podpisu, no dokument ho ako certifikačný neoznačuje. Overuje sa preto ako schvaľovací podpis.
+	Thousands separator	Oddeľovač tisícov
+	Tint Strength	Intenzita tónovania
+	To page	Po stranu
+	Too many windows for this document	Pre tento dokument je otvorených príliš veľa okien
+	Toolbar	Panel nástrojov
+	Toolbar size	Veľkosť panela nástrojov
+	Top margin	Horný okraj
+	Top-left	Vľavo hore
+	Translating…	Prekladá sa…
+	Truncated	Skrátené
+	Trust selected ({n})	Označiť vybrané ako dôveryhodné ({n})
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Vypnutím povolíte ukončenie režimu celej obrazovky iba klávesmi Ctrl+L (⌘L v systéme macOS), napríklad pri zobrazení v kiosku.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Vypnutím zachováte zobrazenie strán aj na celej obrazovke, napríklad plynulé posúvanie.
+	US survey feet	Americké zememeračské stopy
+	Unit before value	Jednotka pred hodnotou
+	Unit display format	Formát zobrazenia jednotky
+	Unit prefix	Predpona jednotky
+	Unit suffix	Prípona jednotky
+	Unit:	Jednotka:
+	Units and guides	Jednotky a vodiace čiary
+	Units per model unit	Jednotky na jednotku modelu
+	Units run from largest to smallest. Later factors convert the remainder.	Jednotky sú zoradené od najväčšej po najmenšiu. Ďalšie koeficienty prepočítavajú zvyšok.
+	Unpin tab	Odopnúť kartu
+	Unspecified	Neurčené
+	Unsupported measurements: {n}	Nepodporované merania: {n}
+	Update measurement	Aktualizovať meranie
+	Updating 3D view…	Aktualizuje sa 3D zobrazenie…
+	Use Column Order	Použiť poradie stĺpcov
+	Use Document Structure	Použiť štruktúru dokumentu
+	Use Row Order	Použiť poradie riadkov
+	Use WKT definition	Použiť definíciu WKT
+	Use projected coordinate matrix	Použiť maticu projektovaných súradníc
+	Use the default look	Použiť predvolený vzhľad
+	Valid from {from} to {to}	Platnosť od {from} do {to}
+	Validation	Overovanie
+	Vertex snapping	Prichytávanie k vrcholom
+	Vertical coordinates	Zvislé súradnice
+	Vertical layout	Zvislé rozloženie
+	Vertical offset from centre	Zvislý posun od stredu
+	Vertical to horizontal conversion	Prevod zo zvislej do vodorovnej roviny
+	Vertices	Vrcholy
+	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Zobraziť ▸ Mriežka ({grid}) zobrazí mriežku nad stranami. Zobraziť ▸ Prichytenie k mriežke ({snap}) k nej prichytí presúvanú vodiacu čiaru.
+	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Zobraziť ▸ Vodiace čiary ({guides}) ich zobrazí alebo skryje. Zobraziť ▸ Odstrániť vodiace čiary ich z dokumentu odstráni. Vodiace čiary sa do PDF neukladajú.
+	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Zobraziť ▸ Pravítka ({rulers}) zobrazí pravítko nad stranami aj vedľa nich. Kliknutím na roh medzi nimi prepnete na ďalšiu jednotku. Kliknutím pravým tlačidlom myši na pravítko ju vyberiete.
+	Viewport width and height must be positive.	Šírka aj výška výrezu musia byť kladné.
+	WKT definition	Definícia WKT
+	Warm Sepia	Teplá sépia
+	Which header and footer:	Ktorá hlavička a päta:
+	Width between lines	Šírka medzi čiarami
+	Windows store  ·	Úložisko Windows  ·
+	With the control channel on, ui.state lists every guide (in the set format, and where it lies on screen) and the sets with their files and errors. ui.set document-guides <set as JSON or TOML> replaces the document's guides, guide-set <name>:on|off|toggle shows a set, guide-set-file <set> saves one, and guides, grid and snap-to-grid take on or off.	Keď je ovládací kanál zapnutý, ui.state uvádza všetky vodiace čiary (vo formáte súpravy aj s polohou na obrazovke) a súpravy s ich súbormi a chybami. Príkaz ui.set document-guides <set as JSON or TOML> nahradí vodiace čiary dokumentu, guide-set <name>:on|off|toggle ovláda zobrazenie súpravy a guide-set-file <set> ju uloží. Položky guides, grid a snap-to-grid prijímajú hodnoty on alebo off.
+	Working	Spracúva sa
+	You have version {c}. All releases are listed at {page}.	Máte verziu {c}. Zoznam všetkých vydaní je na stránke {page}.
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	písmo Type 3 nemá šírky znakov, preto sa rozstupy glyfov riadia ich procedúrami
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	farbu sa nepodarilo vypočítať, preto sa časť strany vykreslí náhradnou farbou
+	a table has 1 to {max} columns	tabuľka má 1 až {max} stĺpcov
+	a table has 1 to {max} rows	tabuľka má 1 až {max} riadkov
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	tabuľka farieb obrázka je poškodená, preto sa obrázok môže vykresliť nesprávne alebo sa nemusí vykresliť vôbec
+	an older header and footer (replaced with all others on those pages)	staršia hlavička a päta (nahradí sa spolu so všetkými ostatnými na týchto stranách)
+	bold	tučné
+	by	od
+	guides	vodiace čiary
+	italic	kurzíva
+	locked field	uzamknuté pole
+	on page {p}	na strane {p}
+	part of the content isn't drawn	časť obsahu sa nevykreslí
+	pt	b.
+	the area, the spacing and the column widths must be numbers, the spacing 0 or more and each width more than 0	plocha, rozstupy a šírky stĺpcov musia byť číselné. Rozstup môže byť nulový, každá šírka musí byť kladná
+	the file has no content	súbor nemá žiadny obsah
+	the file says {size}	súbor uvádza veľkosť {size}
+	the first row number can be at most {max}	číslo prvého riadka môže byť najviac {max}
+	the new document could not be opened	nový dokument sa nepodarilo otvoriť
+	the page flattening model is not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds it)	model na vyrovnávanie strán nie je nainštalovaný (preinštalujte PdfCraft alebo nastavte PDFCRAFT_MODELS na priečinok, v ktorom sa nachádza)
+	the range selects more than {limit} pages	rozsah vyberá viac než {limit} strán
+	thick	hrubá
+	to (of {n})	po (z {n})
+	{first} … {last} shows and hides the set with that shortcut. Set files can be edited in any text editor and shared with others; click Reload after changing them.	Skratky {first} … {last} zobrazia alebo skryjú príslušnú súpravu. Súbory súprav môžete upravovať v ľubovoľnom textovom editore a zdieľať. Po ich zmene kliknite na Znova načítať.
+	{font}, {size} pt	{font}, {size} b.
+	{list} and {last}	{list} a {last}
+	{name} (pinned)	{name} (pripnuté)
+	{name}: Click to collapse, right-click to edit	{name}: kliknutím zbalíte, pravým tlačidlom upravíte
+	{name}: Click to expand	{name}: kliknutím rozbalíte
+	{n} lines	Riadky: {n}
+	{n} pages have render warnings, page {page} first: {what}.	Upozornenia pri vykresľovaní sa týkajú {n} strán, prvá je strana {page}: {what}.
+	{s} actions run in the JavaScript engine (M6)	Počet akcií vykonaných v module JavaScriptu (M6): {s}
+	· not fixable here	· tu sa nedá opraviť
+	· password-protected	· chránené heslom
+@plural	Cleaned up the scan on {n} page.|Cleaned up the scans on {n} pages.	Sken bol vyčistený na {n} strane.|Skeny boli vyčistené na {n} stranách.|Skeny boli vyčistené na {n} stranách.
+@plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} obrázok zostal bez zmeny (strana {p}: {why}).|{n} obrázky zostali bez zmeny (strana {p}: {why}, …).|{n} obrázkov zostalo bez zmeny (strana {p}: {why}, …).
+@plural	{n} page is not a scan.|{n} pages are not scans.	{n} strana nie je sken.|{n} strany nie sú skeny.|{n} strán nie je naskenovaných.
+	Its certificate chains to {} in the trust list “{}”.	Reťazec jeho certifikátu vedie k {} zo zoznamu dôveryhodných certifikátov „{}“.
