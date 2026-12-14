@@ -1,4 +1,3 @@
-# AI-assisted Slovak translations awaiting reviewer acceptance.
 	1 file
 	16 bit
 	24 bit
@@ -51,6 +50,7 @@ theme	Appearance
 	Artistic
 	Aspect Ratio
 	Assign Profile…
+	Audio
 	Author:
 	Auto Color
 	Automate
@@ -100,6 +100,7 @@ theme	Appearance
 	Calculate
 	Canvas
 	Cascade
+	Case Sensitive
 	Category:
 	Center X
 	Center Y
@@ -113,6 +114,7 @@ theme	Appearance
 	Check for Updates
 	Check for updates
 	Check Spelling…
+	Checkerboard
 	Choose…
 	Clarity
 	Classic
@@ -169,6 +171,7 @@ theme	Appearance
 	Crystallize
 	Crystallize…
 	Ctrl
+	Current Time
 	Curvature
 	Curve
 	Curves
@@ -182,12 +185,15 @@ theme	Appearance
 	Darkness
 	Data Sets
 	Date
+	Date Created
 	Dates
 	De-Interlace
 	Delete Brush
 	Delete Group
 	Delete Layer
+	Delete Mask
 	Delete Workspace
+	Delete…
 	Depth
 	Desaturate
 	Description
@@ -268,9 +274,11 @@ theme	Appearance
 	Fast
 	Favorites
 	Feather
+	File Format
 	File Handling
 	File Info…
 	File Name
+	File Size
 	Files
 	Fill:
 	Filter
@@ -656,6 +664,7 @@ theme	Appearance
 	Services
 	Set:
 	Settings
+	Settings:
 	Shadows
 	Shape
 	Shape:
@@ -737,6 +746,7 @@ theme	Appearance
 	Tile Size
 	Tilt
 	Time
+	Timecode
 	Timeline
 	Tint
 	Tint Color
@@ -801,13 +811,22 @@ theme	Appearance
 	Zoom in
 	Zoom out
 	Zoom Tool
+unit	{n} B
 @plural	{n} byte|{n} bytes
 @plural	{n} commit|{n} commits
 	{n} files
+unit	{n} GB
+unit	{n} GiB
 	{n} h ago
 @plural	{n} item|{n} items
+unit	{n} KB
+unit	{n} KiB
 @plural	{n} Layer|{n} Layers
+unit	{n} MB
+unit	{n} MiB
 	{n} min ago
 @plural	{n} step|{n} steps
+unit	{n} TB
+unit	{n} TiB
 	−Bin
 	● Recording

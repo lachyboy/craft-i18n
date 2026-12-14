@@ -24,7 +24,7 @@
 	8 bit	8 bitov
 	About	O aplikácii
 	Absolute	Absolútne
-	Absolute Colorimetric	Absolútna kolorimetrická
+	Absolute Colorimetric	Absolútny kolorimetrický
 	Accented Edges	Zvýraznené hrany
 	Accessibility	Prístupnosť
 	Accurate	Presné
@@ -37,8 +37,8 @@
 	Add a comment	Pridať komentár
 	Add Guide	Pridať vodiacu čiaru
 	Add to Dictionary	Pridať do slovníka
-	Add to favorites	Pridať do obľúbených
-	Add to Swatches	Pridať do vzoriek farieb
+	Add to favorites	Pridať medzi obľúbené
+	Add to Swatches	Pridať do vzorkovníka
 	Adjust	Upraviť
 	Adjustments	Úpravy
 	Advanced	Rozšírené
@@ -49,7 +49,7 @@
 	Align Right	Zarovnať doprava
 	Align right	Zarovnať doprava
 	Align Text	Zarovnať text
-	Align to Selection	Zarovnať k výberu
+	Align to Selection	Zarovnať podľa výberu
 	Alignment	Zarovnanie
 	Alignment:	Zarovnanie:
 	All	Všetko
@@ -58,12 +58,12 @@
 	All files	Všetky súbory
 	All Layers	Všetky vrstvy
 	All pages	Všetky strany
-	All Slices	Všetky rezy
+	All Slices	Všetky výrezy
 	Alpha	Alfa
 	Alt	Alt
 	Always	Vždy
-	Amount	Množstvo
-	Amount:	Množstvo:
+	Amount	Miera
+	Amount:	Miera:
 	Angle	Uhol
 	Angle:	Uhol:
 	Angular	Uhlový
@@ -95,14 +95,16 @@ theme	Appearance	Vzhľad
 	Aspect Ratio	Pomer strán
 	Assign	Priradiť
 	Assign Profile…	Priradiť profil…
+	Audio	Zvuk
 	Author	Autor
 	Author:	Autor:
 	Auto	Automaticky
 	Auto ({percent}%)	Automaticky ({percent} %)
-	Auto Color	Automatická farba
+	Auto Color	Automatické farby
 	Automate	Automatizovať
 	Automatic	Automaticky
 	Automatically	Automaticky
+	AutoSave	Automatické ukladanie
 	Available	Dostupné
 	Average	Priemer
 	Background	Pozadie
@@ -111,12 +113,12 @@ theme	Appearance	Vzhľad
 	Backspace	Backspace
 	Balance	Vyváženie
 	Bar	Pruh
-	Baseline	Účiaria
-	Baseline Shift	Posun účiaria
+	Baseline	Základná čiara
+	Baseline Shift	Posun základnej čiary
 	Basic	Základné
 	Basic Latin	Základná latinka
 	Batch	Dávka
-	Batch…	Dávka…
+	Batch…	Dávkové spracovanie…
 	Bend:	Ohyb:
 	Bicubic	Bikubická
 	Binary assets added	Pridané binárne súbory
@@ -126,7 +128,7 @@ theme	Appearance	Vzhľad
 	Black & White	Čiernobiele
 	Black and white	Čiernobiele
 	Black Intensity	Intenzita čiernej
-	Blacks	Čierne
+	Blacks	Čierne tóny
 	Blend Mode	Režim prelínania
 	Blending Mode	Režim prelínania
 	Block	Blok
@@ -148,12 +150,12 @@ theme	Appearance	Vzhľad
 	Brick	Tehla
 	Brightness	Jas
 	Bring Forward	Preniesť dopredu
-	Bring to Front	Preniesť dopredu
+	Bring to Front	Preniesť úplne dopredu
 	Brown	Hnedá
 	Browse	Prehľadávať
 	Browse…	Prehľadávať…
 	Brush Size	Veľkosť štetca
-	Brush Strokes	Ťahy štetca
+	Brush Strokes	Ťahy štetcom
 	Brushes	Štetce
 	Bulge	Vydutie
 	Bullet	Odrážka
@@ -163,6 +165,7 @@ theme	Appearance	Vzhľad
 	Canvas	Plátno
 	Caption	Titulok
 	Cascade	Kaskáda
+	Case Sensitive	Rozlišovať veľké a malé písmená
 	Category	Kategória
 	Category:	Kategória:
 	Cell Size	Veľkosť bunky
@@ -171,30 +174,31 @@ theme	Appearance	Vzhľad
 	Center Y	Stred Y
 	Centered	Na stred
 	Centimeters	Centimetre
-	Chamfer	Skosenie
+	Chamfer	Skosenie hrany
 	Change	Zmeniť
-	Change All	Zmeniť všetky
+	Change All	Zmeniť všetko
 	Change Case	Zmeniť veľkosť písmen
 	Change Panel Layout	Zmeniť rozloženie panelov
 	Channel	Kanál
-	Channel Mixer	Mixér kanálov
+	Channel Mixer	Zmiešavač kanálov
 	Channels	Kanály
 	Character	Znak
 	Character Styles	Štýly znakov
 	Characters	Znaky
 	Check for Updates	Vyhľadať aktualizácie
 	Check for updates	Vyhľadať aktualizácie
-	Check Spelling…	Kontrola pravopisu…
+	Check Spelling…	Skontrolovať pravopis…
+	Checkerboard	Šachovnica
 	Choose…	Vybrať…
 	Circle	Kruh
 	City	Mesto
 	Clarity	Zreteľnosť
-	Classic	Klasický
+	Classic	Klasické
 	Clear	Vymazať
 	Clear All	Vymazať všetko
-	Clear Guides	Vymazať vodiace čiary
+	Clear Guides	Odstrániť vodiace čiary
 	Clear History	Vymazať históriu
-	Clear Recent Files	Vymazať nedávne súbory
+	Clear Recent Files	Vymazať zoznam nedávnych súborov
 	Clipboard	Schránka
 	Clipping Mask	Orezová maska
 	Clone	Klonovať
@@ -203,15 +207,15 @@ theme	Appearance	Vzhľad
 	Close All	Zavrieť všetko
 	Close Panel	Zavrieť panel
 	Cmd	Cmd
-	CMYK Color	Farba CMYK
+	CMYK Color	Farby CMYK
 	CMYK:	CMYK:
 	Coarse Dots	Hrubé bodky
 	Collapse	Zbaliť
-	Collate	Kompletovať
+	Collate	Zoraďovať kópie
 	Color	Farba
 	Color Balance	Vyváženie farieb
-	Color Burn	Zosvetlenie farby
-	Color Dodge	Stmavenie farby
+	Color Burn	Stmavenie farieb
+	Color Dodge	Zosvetlenie farieb
 	Color Management	Správa farieb
 	Color Mode	Farebný režim
 	Color Picker	Výber farby
@@ -240,7 +244,7 @@ theme	Appearance	Vzhľad
 	Compare	Porovnať
 	Comparison	Porovnanie
 	Compatibility	Kompatibilita
-	Composite	Zložený
+	Composite	Kompozícia
 	Compression	Kompresia
 	Cone	Kužeľ
 	Contains	Obsahuje
@@ -249,7 +253,7 @@ theme	Appearance	Vzhľad
 	Contributors	Prispievatelia
 	Convert	Previesť
 	Convert to Shape	Previesť na tvar
-	Convert to sRGB	Previesť na sRGB
+	Convert to sRGB	Previesť do sRGB
 	Copies	Kópie
 	Copies:	Kópie:
 	Copy	Kopírovať
@@ -258,22 +262,23 @@ theme	Appearance	Vzhľad
 	Corner	Roh
 	Corners	Rohy
 	Correction	Korekcia
-	Couldn't open {name}: {e}	{name} sa nepodarilo otvoriť: {e}
-@msg	Couldn't open {name}: {e}	{name} sa nepodarilo otvoriť: {e}
+	Couldn't open {name}: {e}	Nepodarilo sa otvoriť {name}: {e}
+@msg	Couldn't open {name}: {e}	Nepodarilo sa otvoriť {name}: {e}
 	Country	Krajina
 	Crack Brightness	Jas prasklín
 	Crack Depth	Hĺbka prasklín
-	Crack Spacing	Rozostup prasklín
+	Crack Spacing	Rozstup prasklín
 	Create	Vytvoriť
 	Create Clipping Mask	Vytvoriť orezovú masku
 	Crop	Orezať
 	Cross	Kríž
 	Crosshatch	Krížové šrafovanie
-	Crystallize	Kryštalizovať
-	Crystallize…	Kryštalizovať…
+	Crystallize	Kryštalizácia
+	Crystallize…	Kryštalizácia…
 	Ctrl	Ctrl
 	Current	Aktuálne
 	Current page	Aktuálna strana
+	Current Time	Aktuálny čas
 	Curvature	Zakrivenie
 	Curve	Krivka
 	Curves	Krivky
@@ -286,7 +291,7 @@ theme	Appearance	Vzhľad
 	Dark Gray	Tmavosivá
 	Dark gray	Tmavosivá
 	Dark Strokes	Tmavé ťahy
-	Dark Theme	Tmavý motív
+	Dark Theme	Tmavá téma
 	Darken	Stmaviť
 	Darkness	Tmavosť
 	Dashed	Prerušované
@@ -294,6 +299,7 @@ theme	Appearance	Vzhľad
 	Data Sets	Množiny údajov
 	Date	Dátum
 	Date and Time	Dátum a čas
+	Date Created	Dátum vytvorenia
 	Date format	Formát dátumu
 	Dates	Dátumy
 	De-Interlace	Odstrániť prekladanie
@@ -303,11 +309,13 @@ theme	Appearance	Vzhľad
 	Delete Brush	Odstrániť štetec
 	Delete Group	Odstrániť skupinu
 	Delete Layer	Odstrániť vrstvu
+	Delete Mask	Odstrániť masku
 	Delete Style	Odstrániť štýl
 	Delete Workspace	Odstrániť pracovný priestor
 	Deleted	Odstránené
+	Delete…	Odstrániť…
 	Depth	Hĺbka
-	Desaturate	Odfarbiť
+	Desaturate	Odstrániť sýtosť
 	Descending	Zostupne
 	Description	Popis
 	Description:	Opis:
@@ -322,12 +330,12 @@ theme	Appearance	Vzhľad
 	Diamond	Kosoštvorec
 	Difference	Rozdiel
 	Diffuse Glow	Rozptýlená žiara
-	Diffusion	Difúzia
+	Diffusion	Rozptyl
 	Digits	Číslice
 	Dimensions	Rozmery
-	Direct Selection Tool	Nástroj priameho výberu
+	Direct Selection Tool	Priamy výber
 	Direction	Smer
-	Direction Balance	Vyváženie smeru
+	Direction Balance	Vyváženie smerov
 	Direction:	Smer:
 	Discard	Zahodiť
 	Discord	Discord
@@ -349,7 +357,7 @@ theme	Appearance	Vzhľad
 	Dot	Bodka
 	Dots	Bodky
 	Dotted	Bodkované
-	Double-click	Dvojklik
+	Double-click	Dvojité kliknutie
 	Down	Nadol
 	Download	Stiahnuť
 	Draft	Koncept
@@ -367,7 +375,7 @@ theme	Appearance	Vzhľad
 	Edge	Hrana
 	Edge Brightness	Jas hrán
 	Edge Intensity	Intenzita hrán
-	Edge Only	Iba hrany
+	Edge Only	Len hrany
 	Edge Simplicity	Jednoduchosť hrán
 	Edge Thickness	Hrúbka hrán
 	Edge Width	Šírka hrán
@@ -382,11 +390,11 @@ theme	Appearance	Vzhľad
 	Elevation	Výška
 	Eliminate	Odstrániť
 	Ellipse	Elipsa
-	Ellipse Tool	Nástroj Elipsa
+	Ellipse Tool	Elipsa
 	Ellipsis	Tri bodky
 	Em Dash	Dlhá pomlčka
 	Em Space	Medzera em
-	Embed	Vložiť
+	Embed	Vložiť do dokumentu
 	Emboss	Reliéf
 	En Dash	Krátka pomlčka
 	En Space	Medzera en
@@ -398,11 +406,11 @@ theme	Appearance	Vzhľad
 	Envelope DL	Obálka DL
 	Erase	Vymazať
 	Eraser	Guma
-	Eraser Tool	Nástroj Guma
+	Eraser Tool	Guma
 	Error	Chyba
-	Even Fields	Párne polia
+	Even Fields	Párne polsnímky
 	Even pages only	Iba párne strany
-	Exact	Presne
+	Exact	Presné
 	Example: {sample}	Príklad: {sample}
 	Exclusion	Vylúčenie
 	Exit	Ukončiť
@@ -420,19 +428,21 @@ theme	Appearance	Vzhľad
 	Expression	Výraz
 	Extract	Extrahovať
 	Eyedropper	Kvapkadlo
-	Eyedropper Tool	Nástroj Kvapkadlo
+	Eyedropper Tool	Kvapkadlo
 	Faded Film	Vyblednutý film
 	Fast	Rýchle
 	Favorites	Obľúbené
-	Feather	Prechod
+	Feather	Zmäkčenie okrajov
 	Field	Pole
 	Field properties	Vlastnosti poľa
 	Fields	Polia
 	Fields:	Polia:
 	File	Súbor
-	File Handling	Spracovanie súborov
+	File Format	Formát súboru
+	File Handling	Práca so súbormi
 	File Info…	Informácie o súbore…
 	File Name	Názov súboru
+	File Size	Veľkosť súboru
 @id	file.close	Zavrieť
 	Files	Súbory
 	Fill	Výplň
@@ -442,7 +452,7 @@ theme	Appearance	Vzhľad
 	Find and Replace	Nájsť a nahradiť
 	Find Next	Nájsť ďalšie
 	Find:	Nájsť:
-	Find…	Hľadať…
+	Find…	Nájsť…
 	Fine Dots	Jemné bodky
 	Finish	Dokončiť
 	First	Prvý
@@ -451,7 +461,7 @@ theme	Appearance	Vzhľad
 	Fit in View	Prispôsobiť zobrazeniu
 	Fixed	Pevné
 	Flash	Blesk
-	Flatten	Zlúčiť
+	Flatten	Zlúčiť do jednej vrstvy
 	Flip	Prevrátiť
 	Flip Horizontal	Prevrátiť vodorovne
 	Flip Vertical	Prevrátiť zvisle
@@ -466,7 +476,7 @@ theme	Appearance	Vzhľad
 	Format	Formátovať
 	Format:	Formát:
 	Fractions	Zlomky
-	Frame	Rámček
+	Frame	Snímka
 	Free	Voľné
 	Free Transform	Voľná transformácia
 	French	Francúzština
@@ -479,9 +489,9 @@ theme	Appearance	Vzhľad
 	Functions	Funkcie
 	Gamma	Gama
 	Gamma Correction	Korekcia gama
-	Gamut Warning	Upozornenie na gamut
-	Gaussian Blur	Gaussovo rozostrenie
-	Gaussian Blur…	Gaussovo rozostrenie…
+	Gamut Warning	Upozornenie na farby mimo gamutu
+	Gaussian Blur	Gaussovské rozostrenie
+	Gaussian Blur…	Gaussovské rozostrenie…
 	General	Všeobecné
 	General…	Všeobecné…
 	Generate	Generovať
@@ -496,7 +506,7 @@ theme	Appearance	Vzhľad
 	Glyphs	Glyfy
 	Good	Dobré
 	Gradient	Prechod
-	Gradient Tool	Nástroj Prechod
+	Gradient Tool	Prechod
 	Gradients	Prechody
 	Grain	Zrno
 	Grain Type	Typ zrna
@@ -511,15 +521,15 @@ theme	Appearance	Vzhľad
 	Grid	Mriežka
 	Grid Size:	Veľkosť mriežky:
 	Grid view	Zobrazenie mriežky
-	Gridline every	Čiara mriežky každých
+	Gridline every	Rozstup čiar mriežky
 	Group	Zoskupiť
 	Group with	Zoskupiť s
 	Groups	Skupiny
 	Grout Width	Šírka škáry
 	Guides	Vodiace čiary
-	Halftone Pattern	Rastrový vzor
+	Halftone Pattern	Poltónový vzor
 	Hand	Ruka
-	Hand Tool	Nástroj Ruka
+	Hand Tool	Ruka
 	Hard	Tvrdé
 	Hard Light	Tvrdé svetlo
 	Hard Mix	Tvrdé miešanie
@@ -536,10 +546,10 @@ theme	Appearance	Vzhľad
 	Hide Grid	Skryť mriežku
 	Hide Others	Skryť ostatné
 	High	Vysoké
-	High Pass	Horný priepust
+	High Pass	Horná priepusť
 	High Resolution	Vysoké rozlíšenie
 	High resolution	Vysoké rozlíšenie
-	Highlight Area	Oblasť zvýraznenia
+	Highlight Area	Oblasť svetiel
 	Highlights	Svetlá
 	Hindi	Hindčina
 	Histogram	Histogram
@@ -571,8 +581,8 @@ theme	Appearance	Vzhľad
 	Insert	Vložiť
 	Inside	Vnútri
 	Inspect Document	Skontrolovať dokument
-	Install Plug-in	Nainštalovať zásuvný modul
-	Install Plug-in…	Nainštalovať zásuvný modul…
+	Install Plug-in	Nainštalovať doplnok
+	Install Plug-in…	Nainštalovať doplnok…
 	Intensity	Intenzita
 	Interface	Rozhranie
 	Interface Language	Jazyk rozhrania
@@ -589,22 +599,22 @@ theme	Appearance	Vzhľad
 	Italic	Kurzíva
 	Japanese	Japončina
 	Join	Spojiť
-	Join our Discord	Pridajte sa na náš Discord
+	Join our Discord	Pridajte sa k nám na Discorde
 	Join the ArtCraft Discord	Pridajte sa na Discord ArtCraft
 	Join the ArtCraft Discord…	Pridajte sa na Discord ArtCraft…
 	Join us on Discord	Pridajte sa k nám na Discorde
 	just now	práve teraz
 	Justification	Zarovnanie do bloku
 	Justify	Zarovnať do bloku
-	Keep:	Zachovať:
-	Kerning	Vyrovnanie párov znakov
+	Keep:	Ponechať:
+	Kerning	Vyrovnávanie párov znakov
 	Keyboard Shortcuts	Klávesové skratky
 	Keyboard Shortcuts…	Klávesové skratky…
 	Keywords	Kľúčové slová
 	Kind	Druh
 	Korean	Kórejčina
 	Lab	Lab
-	Label	Označenie
+	Label	Štítok
 	Labels	Štítky
 	Landscape	Na šírku
 	Language	Jazyk
@@ -612,7 +622,7 @@ theme	Appearance	Vzhľad
 	Language:	Jazyk:
 	Large	Veľké
 	Lasso	Laso
-	Lasso Tool	Nástroj Laso
+	Lasso Tool	Laso
 	Last	Posledný
 	Last commit	Posledný commit
 	Later	Neskôr
@@ -622,10 +632,10 @@ theme	Appearance	Vzhľad
 	Layout:	Rozloženie:
 	Leading	Riadkovanie
 	Left	Vľavo
-	Left Diagonal	Ľavá diagonála
+	Left Diagonal	Ľavá uhlopriečka
 	Left to Right	Zľava doprava
 	Left:	Vľavo:
-	Legal	Právne informácie
+	Legal	Legal
 	Length	Dĺžka
 	Length:	Dĺžka:
 	Lens Flare	Odlesk objektívu
@@ -646,7 +656,7 @@ theme	Appearance	Vzhľad
 	Light Gray	Svetlosivá
 	Light gray	Svetlosivá
 	Light Intensity	Intenzita svetla
-	Light Theme	Svetlý motív
+	Light Theme	Svetlá téma
 	Light Type	Typ svetla
 	Lighten	Zosvetliť
 	Lighter Color	Svetlejšia farba
@@ -671,23 +681,23 @@ theme	Appearance	Vzhľad
 	List view	Zobrazenie zoznamu
 	Location	Umiestnenie
 	Location:	Umiestnenie:
-	Lock	Zamknúť
-	Lock Guides	Zamknúť vodiace čiary
-	Lock Slices	Zamknúť rezy
-	Locked	Zamknuté
+	Lock	Uzamknúť
+	Lock Guides	Uzamknúť vodiace čiary
+	Lock Slices	Uzamknúť výrezy
+	Locked	Uzamknuté
 	Long Lines	Dlhé čiary
 	Long Strokes	Dlhé ťahy
 	Low	Nízke
 	lowercase	Malé písmená
-	Luminance	Jasová zložka
-	Luminosity	Svietivosť
+	Luminance	Luminancia
+	Luminosity	Svetelnosť
 	Magenta	Purpurová
-	Magic Wand Tool	Nástroj Čarovná palička
+	Magic Wand Tool	Čarovná palička
 	Magnification	Zväčšenie
 	Margins	Okraje
 	Mask	Maska
 	Masks	Masky
-	Matte	Matný
+	Matte	Podklad
 	Maximize	Maximalizovať
 	Maximum	Maximum
 	Measure	Merať
@@ -702,13 +712,13 @@ theme	Appearance	Vzhľad
 	Merged PRs	Zlúčené PR
 	Mesh	Sieť
 	Message:	Správa:
-	Metadata	Metadáta
+	Metadata	Metaúdaje
 	Method	Metóda
 	Method:	Metóda:
 	Mezzotint	Mezzotinta
 	Mezzotint…	Mezzotinta…
 	Middle	Stred
-	Midpoint	Stredný bod
+	Midpoint	Stredový bod
 	Midtones	Stredné tóny
 	Millimeters	Milimetre
 	Minimize	Minimalizovať
@@ -720,12 +730,12 @@ theme	Appearance	Vzhľad
 	Mode:	Režim:
 	Model	Model
 	Models	Modely
-	Modern	Moderný
-	Modified	Zmenené
+	Modern	Moderné
+	Modified	Upravené
 	Modify	Upraviť
 	Monitor RGB	RGB monitora
 	Mono	Mono
-	Monochrome	Jednofarebné
+	Monochrome	Monochromatické
 	More	Viac
 	Mosaic	Mozaika
 	Mosaic Tiles	Mozaikové dlaždice
@@ -751,7 +761,7 @@ theme	Appearance	Vzhľad
 	New Layer	Nová vrstva
 	New Layer…	Nová vrstva…
 	New Style…	Nový štýl…
-	New Swatch…	Nová vzorka farby…
+	New Swatch…	Nová vzorka…
 	New Window	Nové okno
 	New Workspace	Nový pracovný priestor
 	New Workspace…	Nový pracovný priestor…
@@ -763,7 +773,7 @@ theme	Appearance	Vzhľad
 	Next page	Ďalšia strana
 	No	Nie
 	No Color	Bez farby
-	No Dither	Bez rozptylu
+	No Dither	Bez rozptylu farieb
 	No Document	Žiadny dokument
 	No document	Žiadny dokument
 	No document open	Nie je otvorený žiadny dokument
@@ -778,12 +788,12 @@ theme	Appearance	Vzhľad
 	Nonbreaking Space	Nedeliteľná medzera
 	None	Žiadne
 	Normal	Normálne
-	Not available	Nie je k dispozícii
+	Not available	Nedostupné
 	NTSC Colors	Farby NTSC
 	Number	Číslo
 	Object	Objekt
 	Octagon	Osemuholník
-	Odd Fields	Nepárne polia
+	Odd Fields	Nepárne polsnímky
 	Odd pages only	Len nepárne strany
 	Off	Vypnuté
 	Offline	Offline
@@ -813,11 +823,11 @@ theme	Appearance	Vzhľad
 	Outline	Osnova
 	Output	Výstup
 	Output:	Výstup:
-	Outside	Zvonku
+	Outside	Vonku
 	Oval	Ovál
 	Overlap:	Prekrytie:
 	Overlay	Prekrytie
-	Package…	Zabaliť…
+	Package…	Vytvoriť balík…
 	Page	Strana
 	Page {page} of {pages}	Strana {page} z {pages}
 	Pages	Strany
@@ -832,7 +842,7 @@ theme	Appearance	Vzhľad
 	Password	Heslo
 	Paste	Prilepiť
 	Paste Special	Prilepiť špeciálne
-	Patchwork	Patchwork
+	Patchwork	Záplaty
 	Path	Cesta
 	Path:	Cesta:
 	Paths	Cesty
@@ -840,12 +850,12 @@ theme	Appearance	Vzhľad
 	Pattern Type	Typ vzoru
 	Pause	Pozastaviť
 	Pen	Pero
-	Pen Tool	Nástroj Pero
+	Pen Tool	Pero
 	Pencil	Ceruzka
-	Pencil Tool	Nástroj Ceruzka
+	Pencil Tool	Ceruzka
 	Pentagon	Päťuholník
-	Percent	Percento
-	Percentage	Percentá
+	Percent	Percentá
+	Percentage	Percentuálny podiel
 	Performance	Výkon
 	Perimeter	Obvod
 	Perspective	Perspektíva
@@ -858,13 +868,13 @@ theme	Appearance	Vzhľad
 	Pixelate	Pixelizovať
 	Pixels	Pixely
 	Play	Prehrať
-	Plug-ins	Zásuvné moduly
+	Plug-ins	Doplnky
 	Point	Bod
 	Pointillize	Pointilizmus
 	Pointillize…	Pointilizmus…
 	Points	Body
 	Polygon	Mnohouholník
-	Polygon Tool	Nástroj Mnohouholník
+	Polygon Tool	Mnohouholník
 	Polyline	Lomená čiara
 	Portrait	Na výšku
 	Portuguese	Portugalčina
@@ -879,14 +889,14 @@ theme	Appearance	Vzhľad
 	Preferences…	Predvoľby…
 	Prefix	Predpona
 	Preserve	Zachovať
-	Preserve Luminosity	Zachovať svietivosť
-	Preset	Predvoľba
-	Preset Manager	Správca predvolieb
-	Preset:	Predvoľba:
+	Preserve Luminosity	Zachovať svetelnosť
+	Preset	Prednastavenie
+	Preset Manager	Správca prednastavení
+	Preset:	Prednastavenie:
 	Presets	Predvoľby
-	Presets:	Predvoľby:
+	Presets:	Prednastavenia:
 	Press keys…	Stlačte klávesy…
-	Pressure	Prítlak
+	Pressure	Tlak
 	Preview	Ukážka
 	Previous	Predchádzajúci
 	Previous Change	Predchádzajúca zmena
@@ -899,7 +909,7 @@ theme	Appearance	Vzhľad
 	Print…	Tlačiť…
 	Profile	Profil
 	Progressive	Progresívne
-	Proof Setup	Nastavenie nátlačku
+	Proof Setup	Nastavenie náhľadu tlače
 	Properties	Vlastnosti
 	Protect	Chrániť
 	PRs	PR
@@ -918,7 +928,7 @@ theme	Appearance	Vzhľad
 	Random	Náhodné
 	Range	Rozsah
 	Range:	Rozsah:
-	Rasterize	Rastrovať
+	Rasterize	Rasterizovať
 	Ratio	Pomer
 	Rays	Lúče
 	Ready	Pripravené
@@ -928,17 +938,17 @@ theme	Appearance	Vzhľad
 	Recent Files	Nedávne súbory
 	Recover	Obnoviť
 	Rectangle	Obdĺžnik
-	Rectangle Tool	Nástroj Obdĺžnik
+	Rectangle Tool	Obdĺžnik
 	Rectangular	Obdĺžnikový
 	Red	Červená
 	Redo	Znova
-	Reduce Noise	Redukovať šum
+	Reduce Noise	Potlačiť šum
 	Refine	Spresniť
-	Reflected	Zrkadlový
+	Reflected	Zrkadlený
 	Refresh	Obnoviť
-	Regular	Bežné
+	Regular	Normálne
 	Relative	Relatívne
-	Relative Colorimetric	Relatívna kolorimetrická
+	Relative Colorimetric	Relatívny kolorimetrický
 	Relaxed	Voľné
 	Relief	Reliéf
 	Reload	Znova načítať
@@ -969,13 +979,13 @@ theme	Appearance	Vzhľad
 	Reveal in Finder	Zobraziť vo Finderi
 	Reverse	Obrátiť
 	Reverse the order	Obrátiť poradie
-	Revert	Vrátiť sa k uloženej verzii
+	Revert	Vrátiť do pôvodného stavu
 	Review	Revízia
 	RGB	RGB
-	RGB Color	Farba RGB
+	RGB Color	Farby RGB
 	RGB:	RGB:
 	Right	Vpravo
-	Right Diagonal	Pravá diagonála
+	Right Diagonal	Pravá uhlopriečka
 	Right:	Vpravo:
 	Rotate	Otočiť
 	Rotate:	Otočiť:
@@ -1000,7 +1010,7 @@ theme	Appearance	Vzhľad
 	Save as Template	Uložiť ako šablónu
 	Save as Template…	Uložiť ako šablónu…
 	Save As…	Uložiť ako…
-	Save Preset…	Uložiť predvoľbu…
+	Save Preset…	Uložiť prednastavenie…
 	Save Selection	Uložiť výber
 	Save Selection…	Uložiť výber…
 	Saved	Uložené
@@ -1008,8 +1018,8 @@ theme	Appearance	Vzhľad
 	Scale	Mierka
 	Scale:	Mierka:
 	Scaling	Zmena mierky
-	Scratch Disks	Odkladacie disky
-	Scratch Disks…	Odkladacie disky…
+	Scratch Disks	Pracovné disky
+	Scratch Disks…	Pracovné disky…
 	Screen	Závoj
 	Screen Mode	Režim obrazovky
 	Scripts	Indexy
@@ -1022,17 +1032,18 @@ theme	Appearance	Vzhľad
 	Select:	Vybrať:
 	Selected pages	Vybrané strany
 	Selection	Výber
-	Selection Tool	Nástroj Výber
+	Selection Tool	Výber
 	Selective	Selektívne
 	Send Backward	Posunúť dozadu
-	Send to Back	Preniesť dozadu
+	Send to Back	Presunúť úplne dozadu
 	Sensitivity	Citlivosť
-	Sent to {printer}	Odoslané na {printer}
+	Sent to {printer}	Odoslané na tlačiareň {printer}
 	Services	Služby
 	Set	Nastaviť
 	Set as Default	Nastaviť ako predvolené
-	Set:	Množina:
+	Set:	Súprava:
 	Settings	Nastavenia
+	Settings:	Nastavenia:
 	Settings…	Nastavenia…
 	Shadow	Tieň
 	Shadows	Tiene
@@ -1057,7 +1068,7 @@ theme	Appearance	Vzhľad
 	Show Mesh	Zobraziť sieť
 	Show Rulers	Zobraziť pravítka
 	Show rulers	Zobraziť pravítka
-	Show Tool Tips	Zobrazovať popisy nástrojov
+	Show Tool Tips	Zobraziť tipy nástrojov
 	Show:	Zobraziť:
 	Sides:	Strany:
 	Simplify	Zjednodušiť
@@ -1065,11 +1076,11 @@ theme	Appearance	Vzhľad
 	Size:	Veľkosť:
 	Sketch	Skica
 	Skew	Skosiť
-	Slice	Rez
-	Slice Options	Možnosti rezu
-	Slice Options…	Možnosti rezu…
-	Slice Tool	Nástroj Rez
-	Slices	Rezy
+	Slice	Výrez
+	Slice Options	Možnosti výrezu
+	Slice Options…	Možnosti výrezu…
+	Slice Tool	Výrez
+	Slices	Výrezy
 	Small	Malé
 	Small Caps	Kapitálky
 	Smart Blur	Inteligentné rozostrenie
@@ -1077,7 +1088,7 @@ theme	Appearance	Vzhľad
 	Smart Guides	Inteligentné vodiace čiary
 	Smart quotes	Typografické úvodzovky
 	Smoothness	Hladkosť
-	Snap to Grid	Prichytiť k mriežke
+	Snap to Grid	Prichytávať k mriežke
 	Soft	Jemný
 	Soft Light	Mäkké svetlo
 	Soften	Zjemniť
@@ -1096,15 +1107,15 @@ theme	Appearance	Vzhľad
 	Speckle	Škvrny
 	Speed	Rýchlosť
 	Spelling	Pravopis
-	Spherize	Sférizovať
+	Spherize	Sférické skreslenie
 	Split	Rozdeliť
-	Spot Color	Prímes
-	Spray Radius	Polomer rozstreku
+	Spot Color	Priama farba
+	Spray Radius	Polomer rozprašovania
 	Square	Štvorec
 	Square Size	Veľkosť štvorca
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
 	Stacked	Skladaný
-	Stained Glass	Farebné sklo
+	Stained Glass	Vitráž
 	Stamp	Pečiatka
 	Standard	Štandardné
 	Standard Ligatures	Štandardné ligatúry
@@ -1128,7 +1139,7 @@ theme	Appearance	Vzhľad
 	Style:	Štýl:
 	Styles	Štýly
 	Stylize	Štylizovať
-	Subdivisions	Delenia
+	Subdivisions	Podrozdelenia
 	Subject	Predmet
 	Subscript	Dolný index
 	Subset	Podmnožina
@@ -1137,10 +1148,10 @@ theme	Appearance	Vzhľad
 	Sumi-e	Sumi-e
 	Summary	Súhrn
 	Superscript	Horný index
-	Swatches	Vzorky farieb
+	Swatches	Vzorkovník
 	Symbol	Symbol
 	Symbols	Symboly
-	Sync with system	Podľa systému
+	Sync with system	Synchronizovať so systémom
 	System	Systém
 	Tab	Tabulátor
 	Table	Tabuľka
@@ -1158,18 +1169,19 @@ theme	Appearance	Vzhľad
 	Text:	Text:
 	Texture	Textúra
 	The passwords don't match.	Heslá sa nezhodujú.
-	Theme	Motív
+	Theme	Téma
 	Thickness	Hrúbka
 	This document has no bookmarks.	Tento dokument nemá žiadne záložky.
 	Threshold	Prah
 	Thumbnails	Miniatúry
-	Tile	Dlaždice
+	Tile	Dlaždica
 	Tile Size	Veľkosť dlaždice
-	Tilt	Naklonenie
+	Tilt	Náklon
 	Time	Čas
+	Timecode	Časový kód
 	Timeline	Časová os
-	Tint	Nádych
-	Tint Color	Farba nádychu
+	Tint	Tónovanie
+	Tint Color	Farba tónovania
 	Title	Názov
 	To	Do
 	Tolerance	Tolerancia
@@ -1182,22 +1194,22 @@ theme	Appearance	Vzhľad
 	Top Right	Vpravo hore
 	Top:	Hore:
 	Total	Spolu
-	Total:	Spolu:
+	Total:	Celkom:
 	Tracking	Sledovanie
 	Transform	Transformovať
 	Translate	Preložiť
 	Transparency	Priehľadnosť
 	Transparent	Priehľadné
-	Trap…	Presah…
+	Trap…	Vytvoriť presahy…
 	Triangle	Trojuholník
 	Turbulent	Turbulentné
 	Twirl	Vír
 	Twist	Skrútenie
 	Type	Typ
-	Type Tool	Nástroj Text
+	Type Tool	Text
 	Type:	Typ:
 	Typewriter	Písací stroj
-	Type…	Text…
+	Type…	Typ…
 	Typing	Písanie
 	Underline	Podčiarknutie
 	Undo	Späť
@@ -1209,7 +1221,7 @@ theme	Appearance	Vzhľad
 	Unknown	Neznáme
 	Unlock	Odomknúť
 	Unsaved changes	Neuložené zmeny
-	Unsharp Mask	Maska neostrosti
+	Unsharp Mask	Maska doostrenia
 	Untitled	Bez názvu
 	Up	Hore
 	Update	Aktualizovať
@@ -1225,10 +1237,10 @@ theme	Appearance	Vzhľad
 	Version {version}	Verzia {version}
 	Vertical	Zvisle
 	Vertical Alignment	Zvislé zarovnanie
-	Vertical Type Tool	Nástroj Zvislý text
-	Vertically	Zvisle
+	Vertical Type Tool	Zvislý text
+	Vertically	Zvislo
 	Very High	Veľmi vysoké
-	Vibrance	Živosť
+	Vibrance	Živosť farieb
 	Video	Video
 	View	Zobraziť
 	Violet	Fialová
@@ -1238,7 +1250,7 @@ theme	Appearance	Vzhľad
 	W:	Š:
 	Warning	Upozornenie
 	Warnings	Upozornenia
-	Warp	Pokriviť
+	Warp	Deformovať
 	Watermark	Vodotlač
 	Wave	Vlna
 	Wave…	Vlna…
@@ -1248,8 +1260,8 @@ theme	Appearance	Vzhľad
 	Wet	Mokré
 	White	Biela
 	White Intensity	Intenzita bielej
-	White Is High	Biela je vysoká
-	Whites	Biele
+	White Is High	Biela označuje výšky
+	Whites	Biele tóny
 	Width	Šírka
 	Width and Height	Šírka a výška
 	Width:	Šírka:
@@ -1270,14 +1282,23 @@ theme	Appearance	Vzhľad
 	Zoom in	Priblížiť
 	Zoom Out	Oddialiť
 	Zoom out	Oddialiť
-	Zoom Tool	Nástroj Lupa
+	Zoom Tool	Lupa
+unit	{n} B	{n} B
 @plural	{n} byte|{n} bytes	{n} bajt|{n} bajty|{n} bajtov
 @plural	{n} commit|{n} commits	{n} commit|{n} commity|{n} commitov
-	{n} files	Súbory: {n}
+	{n} files	Počet súborov: {n}
+unit	{n} GB	{n} GB
+unit	{n} GiB	{n} GiB
 	{n} h ago	pred {n} h
 @plural	{n} item|{n} items	{n} položka|{n} položky|{n} položiek
+unit	{n} KB	{n} KB
+unit	{n} KiB	{n} KiB
 @plural	{n} Layer|{n} Layers	{n} vrstva|{n} vrstvy|{n} vrstiev
+unit	{n} MB	{n} MB
+unit	{n} MiB	{n} MiB
 	{n} min ago	pred {n} min
 @plural	{n} step|{n} steps	{n} krok|{n} kroky|{n} krokov
-	−Bin	−Bin
-	● Recording	● Nahráva sa
+unit	{n} TB	{n} TB
+unit	{n} TiB	{n} TiB
+	−Bin	−Kôš
+	● Recording	● Nahrávanie

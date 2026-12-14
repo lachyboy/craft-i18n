@@ -17,10 +17,12 @@
 	(normal text)	(bežný text)
 	(not matched)	(bez zhody)
 	(picture or object)	(obrázok alebo objekt)
+	*Bold* and _italic_ as real formatting	Použiť skutočné formátovanie pre *tučné písmo* a _kurzívu_
 	0 or More Characters	0 alebo viac znakov
 	1. Formatting restrictions	1. Obmedzenia formátovania
 	1.5 Line Spacing	Riadkovanie 1,5
 	1/4 Em Space	Štvrtinová medzera em
+	100%	100 %
 	1×2 Empty Matrix	Prázdna matica 1 × 2
 	1×3 Empty Matrix	Prázdna matica 1 × 3
 	2. Editing restrictions	2. Obmedzenia úprav
@@ -42,6 +44,9 @@
 	3×3 Identity Matrix (sparse)	Riedka jednotková matica 3 × 3
 	<< Less	<< Menej
 	<< Remove	<< Odstrániť
+	<<Selection in document>>	<<Výber v dokumente>>
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Súbor vlastného slovníka (.dic alebo obyčajný text), ktorý dopĺňa hlavný slovník. Ak pole necháte prázdne, použije sa custom-dictionary.txt.
+@msg	a diagram holds at most {MAX_ITEMS} items	diagram môže obsahovať najviac {MAX_ITEMS} položiek
 	a drawing canvas can't be ungrouped	kresliace plátno nemožno rozdeliť na samostatné objekty
 	a drawing canvas can't go inside a text box	kresliace plátno nemožno vložiť do textového poľa
 	A file dialog is already open.	Dialógové okno na výber súboru je už otvorené.
@@ -50,7 +55,9 @@
 	A mail merge field	Pole hromadnej korešpondencie
 	A numbered sequence (figures, tables…)	Číslovaná postupnosť (obrázky, tabuľky…)
 	A password is required to open this document.	Na otvorenie tohto dokumentu je potrebné heslo.
+	a shape inside a drawing canvas is placed by the canvas	umiestnenie tvaru na kresliacom plátne určuje plátno
 	A table of contents	Obsah dokumentu
+	A window for “{name}” could not be opened, so that document has no window.	Okno pre dokument „{name}“ sa nepodarilo otvoriť. Dokument preto nemá vlastné okno.
 	A xor B	A xor B
 	A, B, C, …	A, B, C, …
 	a, b, c, …	a, b, c, …
@@ -68,12 +75,18 @@
 	Accents	Akcenty
 	Accept	Prijať
 	Accept All Changes	Prijať všetky zmeny
+	Accept All Changes and Stop Tracking	Prijať všetky zmeny a zastaviť sledovanie
+	Accept and Move to Next	Prijať a prejsť na ďalšiu zmenu
 	Accept This Change	Prijať túto zmenu
 	Accessed on	Dátum prístupu
+	Accessibility findings	Výsledky kontroly prístupnosti
 	Accessibility Pane	Tabla prístupnosti
 	Account	Účet
 	Acute	Dĺžeň
 	Add >>	Pridať >>
+	Add a language	Pridať jazyk
+	Add a language…	Pridať jazyk…
+	Add a period with double-space	Po dvojitom stlačení medzerníka vložiť bodku
 	Add a Table	Pridať tabuľku
 	Add at least one field.	Pridajte aspoň jedno pole.
 	Add Chart Element	Pridať prvok grafu
@@ -94,6 +107,7 @@
 	Add tab stop at:	Pridať zarážku tabulátora na pozíciu:
 	Add Text	Pridať text
 	Add the chapter number	Pridať číslo kapitoly
+	Add to AutoCorrect	Pridať do automatických opráv
 	Add to Document	Pridať do dokumentu
 	Add to Quick Access Toolbar	Pridať na panel rýchleho prístupu
 	Add to Style Gallery	Pridať do galérie štýlov
@@ -109,12 +123,23 @@
 	Address	Adresa
 	Address Block	Blok adresy
 	Address labels	Adresné štítky
+	Address part	Časť adresy
+	Address parts	Časti adresy
 	Address:	Adresa:
 	Address\nBlock	Adresný\nblok
 	Advanced Find	Rozšírené hľadanie
 	Advanced Find…	Rozšírené hľadanie…
+	Advanced Properties…	Rozšírené vlastnosti…
+	Afrikaans	afrikánčina
+	After	Za
 	After:	Za:
 	Agents	Agenti
+	Agents can't open or save files: there is no agent folder. Choose one below.	Agenti nemôžu otvárať ani ukladať súbory, pretože nemajú určený priečinok. Vyberte ho nižšie.
+	Agents can't open or save files: {error}	Agenti nemôžu otvárať ani ukladať súbory: {error}
+	Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenti pripojení k WordCraftu vám môžu cez asistenta zobrazovať správy. Ak ich stlmíte, agenti dostanú informáciu, že si správy neželáte.
+	Ah, Latin. The language of deadlines.	Ach, latinčina. Jazyk termínov odovzdania.
+	Ah, the editing phase. My favourite. Very decisive.	Ach, úpravy. Moja obľúbená fáza. Toľko ráznosti.
+	Albanian	albánčina
 	Align Bottom Center	Zarovnať dolu na stred
 	Align Bottom Left	Zarovnať dolu doľava
 	Align Bottom Right	Zarovnať dolu doprava
@@ -147,15 +172,20 @@
 	Alt Text Pane	Tabla alternatívneho textu
 	Alt:	Alt:
 	Alt\nText	Alternatívny\ntext
+	an agent	agent
+	An installed Language pack is used after this folder.	Nainštalovaný jazykový balík sa použije po tomto priečinku.
 	And	A
 	Angle Brackets	Lomené zátvorky
 	Angle Brackets with Separator	Lomené zátvorky s oddeľovačom
 	Angle Brackets with Two Separators	Lomené zátvorky s dvoma oddeľovačmi
+	Angola	Angola
 	Animate the caret (it glides and fades)	Animovať kurzor (plynulý pohyb a miznutie)
+	Animation effects are turned off because the window is drawn using software rendering.	Animačné efekty sú vypnuté, pretože okno sa vykresľuje softvérovo.
 	Animation effects:	Efekty animácie:
 	Annotation Reference	Odkaz na anotáciu
 	Annotation Subject	Predmet anotácie
 	Annotation Text	Text anotácie
+	Annoying	Otravné
 	Another file	Iný súbor
 	Any Character	Ľubovoľný znak
 	Any Digit	Ľubovoľná číslica
@@ -164,15 +194,20 @@
 	Anyone can open this document. Encrypt it with a password to keep it private.	Tento dokument môže otvoriť ktokoľvek. Ak ho chcete uchovať v súkromí, zašifrujte ho heslom.
 	Anyone who opens the document will need this password.	Toto heslo bude potrebovať každý, kto dokument otvorí.
 	APA	APA
+	Applies the next time WordCraft starts.	Zmena sa prejaví pri ďalšom spustení WordCraftu.
 	Apply as you type	Použiť počas písania
 	Apply Asian line-breaking rules (kinsoku)	Použiť ázijské pravidlá zalamovania riadkov (kinsoku)
 	Apply formatting to:	Použiť formátovanie na:
 	Apply Style	Použiť štýl
 	Apply Styles	Použiť štýly
+	Apply to the whole document	Použiť na celý dokument
 	Arabic	Arabčina
-numerals	Arabic	Západné číslice
+numerals	Arabic	arabské číslice
 	Arch Down	Oblúk nadol
 	Arch Up	Oblúk nahor
+	Argentina	Argentína
+	Armenian	arménčina
+	Arrange All	Usporiadať všetko
 	Arrange\nAll	Usporiadať\nvšetko
 	Article I.	Článok I.
 	Artistic Effects	Umelecké efekty
@@ -181,15 +216,20 @@ numerals	Arabic	Západné číslice
 	ASAP	ASAP
 	Asian text font:	Písmo ázijského textu:
 	Asian Typography	Ázijská typografia
+	Assistant	Asistent
+	Assistant Suggestions	Návrhy asistenta
 	At least	Najmenej
 	At least {n}	Najmenej {n}
 	Atelier	Atelier
 	Atmosphere	Atmosféra
 	Attach Template	Pripojiť šablónu
 	Attach…	Pripojiť…
+	Australia	Austrália
+	Austria	Rakúsko
 	Auto orientation	Automatická orientácia
 	AutoCorrect	Automatické opravy
 	AutoCorrect Options	Možnosti automatických opráv
+	AutoCorrect Options…	Možnosti automatických opráv…
 	AutoFit	Automaticky prispôsobiť
 	AutoFit behavior	Automatické prispôsobenie
 	AutoFit Column by Double-Clicking	Prispôsobiť šírku stĺpca dvojitým kliknutím
@@ -207,10 +247,10 @@ numerals	Arabic	Západné číslice
 	Automatic Table 2 (2 levels)	Automatický obsah 2 (2 úrovne)
 	Automatically add words to list (First Letter)	Automaticky pridávať slová do zoznamu (veľké začiatočné písmeno)
 	Automatically add words to list (INitial CAps)	Automaticky pridávať slová do zoznamu (dve veľké začiatočné písmená)
+	Automatically as you type	Automaticky počas písania
 	Automatically hyphenate document	Automaticky deliť slová v dokumente
 	Automatically Update Document Styles	Automaticky aktualizovať štýly dokumentu
 	Automatically update document styles	Automaticky aktualizovať štýly dokumentu
-	AutoSave	Automatické ukladanie
 	AutoSave documents you have saved in WordCraft	Automaticky ukladať dokumenty uložené vo WordCrafte
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Automatické ukladanie zlyhalo: {error}. Uložte dokument, aby sa znova zaplo.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Automatické ukladanie nie je v prehliadači dostupné: nemôže zapisovať do vašich súborov. Uložením sa stiahne kópia.
@@ -235,9 +275,13 @@ numerals	Arabic	Západné číslice
 	Basic Radial	Základné radiálne usporiadanie
 	Basic Venn	Základný Vennov diagram
 	Bayes' rule	Bayesovo pravidlo
+	Before	Pred
 	Before:	Pred:
 	Beginning of Word	Začiatok slova
 	Behind Text	Za textom
+	Belarus	Bielorusko
+	Belarusian	bieloruština
+	Belgium	Belgicko
 	Below text	Pod textom
 	Below the item	Pod položkou
 	Between	Medzi
@@ -254,18 +298,24 @@ numerals	Arabic	Západné číslice
 	Blue:	Modrá:
 	Body Text	Hlavný text
 	Body text in a short paragraph to show spacing.	Krátky odsek hlavného textu na ukážku rozostupov.
+	Bold choice. Ctrl+Z is right there if you need it.	Odvážna voľba. Keby niečo, Ctrl+Z máte poruke.
+	Bolivia	Bolívia
 	Book	Kniha
 	Book Title	Názov knihy
 	Book title	Názov knihy
+	Booklets: duplex on the short edge. Blank pages are added at the end.	Brožúry: obojstranná tlač s preklápaním po kratšej hrane. Prázdne strany sa pridajú na koniec.
 	Bookmark	Záložka
 	Bookmark name:	Názov záložky:
 	Bookmark text	Text záložky
+	Bookmark:	Záložka:
 	Bookmarks	Záložky
 	Border lines	Čiary orámovania
 	Border Painter	Kresliť orámovanie
 	Border\nPainter	Kresliť\norámovanie
 	Borders and Shading	Orámovanie a podfarbenie
 	Borders and Shading…	Orámovanie a podfarbenie…
+	Bosnia and Herzegovina	Bosna a Hercegovina
+	Bosnian	bosniančina
 	Both Sides	Obe strany
 	Bottom Border	Dolné orámovanie
 	Bottom Left Cell	Ľavá dolná bunka
@@ -281,22 +331,35 @@ numerals	Arabic	Západné číslice
 	Bracket	Zátvorka
 	Brackets	Zátvorky
 	Brackets with Separators	Zátvorky s oddeľovačmi
+	Brazil	Brazília
 	Breaks	Zlomy
 	Breve	Oblúčik
+	Bright Green	Jasnozelená
 	Brighter +20%	Jas +20 %
 	Brightness, contrast and sharpness	Jas, kontrast a ostrosť
 	Browse in WordCraft…	Prehľadávať vo WordCrafte…
 	Building Block Gallery Content Control	Ovládací prvok obsahu galérie preddefinovaných prvkov
+	Built in	Zabudovaný
 	Built-In	Vstavané
+	Built-in Heading styles	Vstavané štýly nadpisov
 	Built-in style	Vstavaný štýl
 	Built-in styles can't be deleted.	Vstavané štýly nemožno odstrániť.
+	Bulgarian	bulharčina
+	Bullet character	Znak odrážky
 	Bullet Library	Knižnica odrážok
 	Bullets	Odrážky
 	By author	Podľa autora
+	Cabo Verde	Kapverdy
 	Calendar	Kalendár
 	Can't be deleted	Nemožno odstrániť
+	Can't find a command? Press Alt+Q and type what you want to do.	Neviete nájsť príkaz? Stlačte Alt+Q a napíšte, čo chcete urobiť.
+	Can't find a command? Press {key} and type what you want to do.	Neviete nájsť príkaz? Stlačte {key} a napíšte, čo chcete urobiť.
 	can't split at the first row	nedá sa rozdeliť pri prvom riadku
+	Canada	Kanada
+	Cancel printing	Zrušiť tlač
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Zrušenie sa tu nepodarilo potvrdiť. Ovládač tlačiarne možno úlohu stále spracúva. Ak sa zobrazí v systémovom tlačovom fronte, zrušte ju tam.
 	Canvas Member	Prvok plátna
+	Cap type	Typ zakončenia
 	Capitalize Each Word	Veľké začiatočné písmeno každého slova
 	Capitalize first letter of sentences	Veľké začiatočné písmeno viet
 	Capitalize first letter of table cells	Veľké začiatočné písmeno v bunkách tabuľky
@@ -306,11 +369,14 @@ numerals	Arabic	Západné číslice
 	Caption text	Text titulku
 	Caption:	Titulok:
 	Captions	Titulky
+	Careful, any further back and we'll undo the invention of paper.	Opatrne, ešte pár krokov späť a zrušíme aj vynález papiera.
 	Caret Character	Znak striešky
 	Case changes	Zmeny veľkosti písmen
 	Cases (Three Conditions)	Prípady (tri podmienky)
 	Cases (Two Conditions)	Prípady (dve podmienky)
 	Cases and Stacks	Prípady a stĺpce
+	Catalan	katalánčina
+	Catalan (Valencian)	katalánčina (valencijská)
 	Categories	Kategórie
 	Categories:	Kategórie:
 	Category {n}	Kategória {n}
@@ -341,10 +407,13 @@ numerals	Arabic	Západné číslice
 	Change to Level 7	Zmeniť na úroveň 7
 	Change to Level 8	Zmeniť na úroveň 8
 	Change to Level 9	Zmeniť na úroveň 9
+	Change to Level {n}	Zmeniť na úroveň {n}
+	Change to:	Zmeniť na:
 	Change\nChart Type	Zmeniť\ntyp grafu
 	Change\nColors	Zmeniť\nfarby
 	Changed lines:	Zmenené riadky:
 	Changes	Zmeny
+	Change…	Zmeniť…
 	Chapter 1	Kapitola 1
 	Chapter in a book	Kapitola v knihe
 	Chapters begin at:	Kapitoly začínajú na:
@@ -362,33 +431,44 @@ numerals	Arabic	Západné číslice
 	Characters (with spaces)	Znaky (s medzerami)
 	Characters per line:	Počet znakov na riadok:
 	Chart	Graf
+	Chart data	Údaje grafu
 	Chart Design	Návrh grafu
 	Chart Layouts	Rozloženia grafu
 	Chart Title	Názov grafu
+	Chart types	Typy grafov
 	charts and diagrams can't be moved or resized yet	grafy a diagramy zatiaľ nemožno presúvať ani meniť ich veľkosť
 	Check	Skontrolovať
 	Check Accessibility	Skontrolovať prístupnosť
+	Check Again	Znova skontrolovať
+	Check box	Začiarkavacie políčko
 	Check Box Content Control	Ovládací prvok obsahu začiarkavacieho políčka
 	Check Compatibility	Skontrolovať kompatibilitu
 	Check for Errors	Skontrolovať chyby
+	Check for\nUpdates…	Vyhľadať\naktualizácie…
 	Check Spelling as You Type	Kontrolovať pravopis počas písania
 	Check spelling as you type	Kontrolovať pravopis počas písania
 	Check\nAccessibility	Skontrolovať\nprístupnosť
 	Checked styles are allowed:	Začiarknuté štýly sú povolené:
 	Checked symbol	Začiarknutý symbol
+	Checking for updates…	Vyhľadávajú sa aktualizácie…
 	Chevron Down	Dvojitá šípka nadol
 	Chevron Up	Dvojitá šípka nahor
 	Chicago	Chicago
+	Chile	Čile
+	China	Čína
 	Chinese (Simplified)	Čínština (zjednodušená)
 	Chinese (Traditional)	Čínština (tradičná)
 	Choose a command	Vybrať príkaz
 	Choose a shortcut	Vybrať klávesovú skratku
+	Choose date	Vybrať dátum
+	Choose item	Vybrať položku
 	Choose List Item	Vybrať položku zoznamu
 	Choose the sheet that holds the recipients.	Vyberte hárok s príjemcami.
 	Circle area from its radius	Obsah kruhu z polomeru
 	Circled Dot	Bodka v kruhu
 	Circled Plus	Plus v kruhu
 	Circled Times	Krížik v kruhu
+	Citation Provider	Poskytovateľ citácií
 	Citation Style	Štýl citácie
 	Citations	Citácie
 	Citations & Bibliography	Citácie a bibliografia
@@ -405,10 +485,12 @@ numerals	Arabic	Západné číslice
 	Clipboard Contents	Obsah schránky
 	Clipboard Items	Položky schránky
 	Clipboard Pane	Tabla schránky
+	Close Document	Zavrieť dokument
 	Close Equation	Zavrieť rovnicu
 	Close Header and Footer	Zavrieť hlavičku a pätu
 	Close Outline View	Zavrieť zobrazenie osnovy
 	Close Outline\nView	Zavrieť zobrazenie\nosnovy
+	Close\nOutline View	Zavrieť\nzobrazenie osnovy
 	Clustered Bar	Skupinový pruhový graf
 	Clustered Column	Skupinový stĺpcový graf
 	cm	cm
@@ -416,6 +498,7 @@ numerals	Arabic	Západné číslice
 	Collapse Selection	Zbaliť výber
 	Collate copies	Zoradiť kópie
 	Collect entries from:	Zbierať položky z:
+	Colombia	Kolumbia
 	Colon Equal	Dvojbodka a rovná sa
 	Color model:	Farebný model:
 	Color only	Iba farba
@@ -430,6 +513,7 @@ numerals	Arabic	Západné číslice
 	Combo Box Content Control	Ovládací prvok obsahu kombinovaného zoznamu
 	Commands	Príkazy
 	Commas	Čiarky
+	Comment edits paused. Reopen the comment with the draft.	Úpravy komentára sú pozastavené. Znova otvorte komentár s konceptom.
 	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	Komentáre vedľa každej strany a sledované zmeny v PDF, výtlačkoch a obrázkoch; zoznam komentárov na konci webových stránok, súborov Markdown a textu.
 	Comments Pane	Tabla komentárov
 	Common Accent Objects	Bežné objekty s akcentmi
@@ -456,12 +540,16 @@ numerals	Arabic	Západné číslice
 	CONFIDENTIAL	DÔVERNÉ
 	Confirm password:	Potvrďte heslo:
 	Connect Shapes	Prepojiť tvary
+	Connection sites	Body pripojenia
 	Container Title	Názov kontajnera
 	Content Control at Selection	Ovládací prvok obsahu vo výbere
 	Content Control Properties	Vlastnosti ovládacieho prvku obsahu
+	Content controls	Ovládacie prvky obsahu
 	Contents can't be edited	Obsah nemožno upravovať
 	Context	Kontext
 numerals	Context	Podľa okolitého textu
+	Context Menu	Kontextová ponuka
+	Contextual Tabs	Kontextové karty
 	Continue from previous section	Pokračovať z predchádzajúcej sekcie
 	Continue without restoring	Pokračovať bez obnovenia
 	Continuous	Súvisle
@@ -473,7 +561,10 @@ numerals	Context	Podľa okolitého textu
 	Controls	Ovládacie prvky
 	Conversions	Prevody
 	Convert between built-up and linear form	Previesť medzi zloženým a lineárnym tvarom
+	Convert Indents to Spaces	Previesť odsadenia na medzery
+	Convert Line Breaks to Paragraphs	Previesť zlomy riadkov na odseky
 	Convert Notes	Previesť poznámky
+	Convert Spaces to Indentation	Previesť medzery na odsadenie
 	Convert Text to Table	Previesť text na tabuľku
 	Convert Text to Table…	Previesť text na tabuľku…
 	Convert to Shapes	Previesť na tvary
@@ -487,17 +578,25 @@ numerals	Context	Podľa okolitého textu
 	Copy Styles	Kopírovať štýly
 	Copy to	Kopírovať do
 	Copyright Sign	Symbol autorských práv
+	Corporate Author	Autor (organizácia)
 	Correct accidental usage of cAPS LOCK key	Opraviť nechcené použitie klávesu CAPS LOCK
 	Correct TWo INitial CApitals	Opraviť DVe POčiatočné VElké PÍsmená
 	Corrections	Opravy
 	Cosecant Function	Funkcia kosekans
 	Cosine 2x	Kosínus 2x
 	Cosine Function	Funkcia kosínus
+	Costa Rica	Kostarika
 	Cotangent Function	Funkcia kotangens
+	Could not check for updates:\n{error}	Nepodarilo sa vyhľadať aktualizácie:\n{error}
+	Could not save the preferences: {error}	Predvoľby sa nepodarilo uložiť: {error}
 	Couldn't download {name}: {error}	Nepodarilo sa stiahnuť {name}: {error}
+	Couldn't get the list of languages: {error}	Nepodarilo sa získať zoznam jazykov: {error}
+	Couldn't install: {error}	Inštalácia zlyhala: {error}
 	Couldn't make WordCraft the default: {error}	Nepodarilo sa nastaviť WordCraft ako predvolenú aplikáciu: {error}
 	Couldn't open {path}: {error}	Nepodarilo sa otvoriť {path}: {error}
+	Couldn't remove: {error}	Odstránenie zlyhalo: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Dokument {name} sa nepodarilo uložiť, preto zostal otvorený a nič sa nestratilo: {error}
+	Couldn't turn on downloading: {error}	Nepodarilo sa povoliť sťahovanie: {error}
 	Count by:	Počítať podľa:
 	Count words in text boxes and notes	Počítať slová v textových poliach a poznámkach
 	Courtesy Title	Oslovenie
@@ -512,7 +611,13 @@ numerals	Context	Podľa okolitého textu
 	Croatian	Chorvátčina
 	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Orezávanie priamo na stránke funguje len pri neotočených obrázkoch: najprv nastavte Otočenie na 0° alebo použite polia na orezanie
 	Cross-reference	Krížový odkaz
+	Cross-reference text:	Text krížového odkazu:
 	Cross-reference:	Krížový odkaz:
+	Ctrl+Enter starts a new page. Much tidier than pressing Enter until it happens.	Ctrl+Enter začne novú stranu. Je to oveľa úhľadnejšie ako stláčať Enter dovtedy, kým sa tam nedostanete.
+	Ctrl+H finds and replaces text, formatting and special characters.	Pomocou Ctrl+H nájdete a nahradíte text, formátovanie aj špeciálne znaky.
+	Ctrl+K turns the selected text into a link.	Ctrl+K zmení vybraný text na odkaz.
+	Ctrl+Shift+G counts your words, characters and paragraphs.	Ctrl+Shift+G spočíta slová, znaky a odseky.
+	Cuba	Kuba
 	Cube Root	Tretia odmocnina
 	Current - Linear	Aktuálne – lineárne
 	Current - Professional	Aktuálne – profesionálne
@@ -523,8 +628,10 @@ numerals	Context	Podľa okolitého textu
 	Curved Arrow Connector	Zakrivený spojovací šíp
 	Curved Connector	Zakrivená spojovacia čiara
 	Custom dictionary	Vlastný slovník
+	Custom Document Properties	Vlastné vlastnosti dokumentu
 	Custom Margins…	Vlastné okraje…
 	Custom mark:	Vlastná značka:
+	Custom Properties	Vlastné vlastnosti
 	Custom range	Vlastný rozsah
 	Custom size	Vlastná veľkosť
 	Custom Table of Contents…	Vlastný obsah dokumentu…
@@ -537,14 +644,19 @@ numerals	Context	Podľa okolitého textu
 	Customize Ribbon	Prispôsobiť pás s nástrojmi
 	Customize the Ribbon…	Prispôsobiť pás s nástrojmi…
 	Cycle	Cyklus
+	Cyprus	Cyprus
 	Czech	Čeština
 	Danish	Dánčina
+	Dark Blue	Tmavomodrá
 	Dark Mode	Tmavý režim
 	Dark page (white text on black)	Tmavá strana (biely text na čiernom pozadí)
+	Dark Red	Tmavočervená
 	Dark Variations	Tmavé varianty
 	Dark with Shadow	Tmavé s tieňom
+	Dark Yellow	Tmavožltá
 	Darker −20%	Jas −20 %
 	Darkroom	Tmavá komora
+	Dash type	Typ čiarkovania
 	Data Labels	Menovky údajov
 	Date & Time	Dátum a čas
 	Date formats:	Formáty dátumu:
@@ -552,17 +664,26 @@ numerals	Context	Podľa okolitého textu
 	Day	Deň
 	Decimal	Desatinné
 	Decorative objects only add visual interest: screen readers skip them.	Dekoratívne objekty slúžia iba na vzhľad: čítačky obrazovky ich preskakujú.
+	Decorative Text	Ozdobný text
+	Decorative Text Styles	Štýly ozdobného textu
 	Decrease Indent	Zmenšiť odsadenie
 	Deep	Sýty
+	Default (field language)	Predvolené (jazyk poľa)
+	Default format saved.	Predvolený formát bol uložený.
 	Default formatting	Predvolené formátovanie
 	Default Paragraph Font	Predvolené písmo odseku
 	Default tab stops:	Predvolené zarážky tabulátora:
 	Define New Bullet	Definovať novú odrážku
+	Define New Bullet…	Definovať novú odrážku…
 	Define New Multilevel List	Definovať nový viacúrovňový zoznam
 	Define New Multilevel List…	Definovať nový viacúrovňový zoznam…
 	Define New Number Format	Definovať nový formát číslovania
 	Deflate	Zmenšiť
+	Delete All Comments in Document	Odstrániť všetky komentáre v dokumente
+	Delete All Resolved Comments	Odstrániť všetky vyriešené komentáre
+	Delete Around Caret in Equation	Vymazať okolie kurzora v rovnici
 	Delete Back in Equation	Vymazať dozadu v rovnici
+	Delete Blank Paragraphs	Odstrániť prázdne odseky
 	Delete Bookmark	Odstrániť záložku
 	Delete Cells	Odstrániť bunky
 	Delete Clipboard Item	Odstrániť položku schránky
@@ -571,6 +692,7 @@ numerals	Context	Podľa okolitého textu
 	Delete in Equation	Vymazať v rovnici
 	Delete Label	Odstrániť štítok
 	Delete Next Word	Odstrániť nasledujúce slovo
+	Delete Previous Sentence	Odstrániť predchádzajúcu vetu
 	Delete Previous Word	Odstrániť predchádzajúce slovo
 	Delete Rows	Odstrániť riadky
 	Delete Selected Ink	Odstrániť vybraný rukopis
@@ -592,9 +714,14 @@ numerals	Context	Podľa okolitého textu
 	Developer	Vývojár
 	development build	Vývojová zostava
 	Diagonal Dots	Diagonálne bodky
+	Diagram	Diagram
+	Diagram Design	Návrh diagramu
+	Diagram Styles	Štýly diagramov
 	Dictate	Diktovať
 	Dictionaries	Slovníky
 	Dictionaries folder:	Priečinok so slovníkmi:
+	Dictionary file:	Súbor slovníka:
+	Dictionary files	Súbory slovníkov
 	Different First Page	Odlišná prvá strana
 	Different Odd & Even Pages	Odlišné párne a nepárne strany
 	Differential	Diferenciál
@@ -604,10 +731,12 @@ numerals	Context	Podľa okolitého textu
 	Differentials	Diferenciály
 	Direct formatting	Priame formátovanie
 	Directory	Adresár
+	Discard recovery copy	Zahodiť kópiu na obnovenie
 	Discard the recovery copy of {name}?	Zahodiť kópiu na obnovenie dokumentu {name}?
 	Discard…	Zahodiť…
 	Discord community	Komunita na Discorde
 	Display for Review	Zobrazenie revízií
+	Display server:	Zobrazovací server:
 	Display text	Zobrazený text
 	Distance from text	Vzdialenosť od textu
 	Distance from text:	Vzdialenosť od textu:
@@ -621,6 +750,8 @@ numerals	Context	Podľa okolitého textu
 	DO NOT COPY	NEKOPÍROVAŤ
 	Do Not Show in TOC	Nezobrazovať v obsahu
 	Do you want to save changes to {name}?	Chcete uložiť zmeny v súbore {name}?
+	Dock Left	Ukotviť vľavo
+	Dock Right	Ukotviť vpravo
 	Document End	Koniec dokumentu
 	Document Formatting	Formátovanie dokumentu
 	Document Grid	Mriežka dokumentu
@@ -635,10 +766,13 @@ numerals	Context	Podľa okolitého textu
 	Documents you open will show up here.	Dokumenty, ktoré otvoríte, sa zobrazia tu.
 	Does not contain	Neobsahuje
 	DOI	DOI
+	Dominican Republic	Dominikánska republika
 	Don't add space between paragraphs of the same style	Nepridávať medzeru medzi odseky s rovnakým štýlom
 	Don't capitalize after:	Nepísať veľké začiatočné písmeno po:
 	Don't hyphenate	Nedeliť slová
 	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Nečítať citácie a bibliografie Zotero, Mendeley ani EndNote
+	Don't show me this tip again	Tento tip už nezobrazovať
+	Don't show this again	Viac nezobrazovať
 	Dot dash	Bodka a pomlčka
 	Dot-dash	Bodka a pomlčka
 	Dot-dot-dash	Bodka-bodka-pomlčka
@@ -664,6 +798,11 @@ numerals	Context	Podľa okolitého textu
 	Double Underline	Dvojité podčiarknutie
 	Double Vertical Bars	Dvojité zvislé čiary
 	Doughnut	Prstencový graf
+	Download fetches the dictionary from LibreOffice's dictionary collection into the dictionaries folder. Each keeps its own licence (GPL, LGPL or MPL) and stays a separate file that WordCraft only reads.	Tlačidlom Stiahnuť uložíte slovník zo zbierky LibreOffice do priečinka slovníkov. Každý slovník si ponechá vlastnú licenciu (GPL, LGPL alebo MPL) a zostane samostatným súborom, ktorý WordCraft iba číta.
+	Download the font. If it comes as a .zip file, unpack it.	Stiahnite písmo. Ak je v archíve .zip, rozbaľte ho.
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	Sťahovanie je vypnuté. Kliknutím na „Pridať jazyk…“ alebo „Nainštalovať“ sa zapne: WordCraft potom sťahuje jazykové balíky a písma z GitHubu.
+	Downloading the {language} dictionary…	Sťahuje sa slovník pre jazyk {language}…
+	Downloading…	Sťahuje sa…
 	DRAFT	NÁVRH
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Potiahnutím nakreslite obdĺžnik pre tabuľku alebo čiaru cez bunky na ich rozdelenie. Stlačením Esc ukončíte režim.
 	Draw Ink	Kresliť rukopis
@@ -679,7 +818,10 @@ numerals	Context	Podľa okolitého textu
 	Drop-Down List Content Control	Ovládací prvok obsahu rozbaľovacieho zoznamu
 	Dropped	Zapustená iniciála
 	Drops all formatting and pastes plain text.	Odstráni všetko formátovanie a prilepí obyčajný text.
+	Dutch, Nederlands or nl	Holandčina, Nederlands alebo nl
 	E-mail Messages	E-mailové správy
+	East	Východ
+	Ecuador	Ekvádor
 	Edit Comment	Upraviť komentár
 	Edit Data	Upraviť údaje
 	Edit Document	Upraviť dokument
@@ -699,12 +841,16 @@ numerals	Context	Podľa okolitého textu
 	Editing footnote	Úprava poznámky pod čiarou
 	Editing header/footer	Úprava hlavičky alebo päty
 	Editing in this document is restricted.	Úpravy v tomto dokumente sú obmedzené.
+	Editing is blocked in Viewing mode.	V režime prezerania sú úpravy zakázané.
 	Editing — edit the document directly	Úpravy – upravovať dokument priamo
 	Edition	Vydanie
 	Editor	Editor
+	Egypt	Egypt
+	El Salvador	Salvádor
 	Elbow Arrow Connector	Zalomená spojovacia šípka
 	Elbow Connector	Zalomená spojovacia čiara
 	Emphasis	Zvýraznenie
+	Emphasis Mark	Značka zvýraznenia
 	Empty Matrices	Prázdne matice
 	Enclose Characters	Ohraničiť znaky
 	Enclosure	Ohraničenie
@@ -725,6 +871,7 @@ numerals	Context	Podľa okolitého textu
 	English (South Africa)	Angličtina (Juhoafrická republika)
 	English (United Kingdom)	Angličtina (Spojené kráľovstvo)
 	English (United States)	Angličtina (Spojené štáty)
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Angličtina, jazyky tohto dokumentu a každý nainštalovaný jazykový balík. Jazykové balíky pridávajú slovníky pravopisu a delenie slov.
 	Engrave	Rytina
 	Enlarge symbol	Zväčšiť symbol
 	Enter a number.	Zadajte číslo.
@@ -747,12 +894,16 @@ numerals	Context	Podľa okolitého textu
 	Equal to	Rovná sa
 	Equals:	Rovná sa:
 	Equation	Rovnica
+	Equation frame	Rámček rovnice
 	Equation Gallery	Galéria rovníc
 	Equation Info	Informácie o rovnici
 	Equation Number	Číslo rovnice
 	Equation Options	Možnosti rovnice
+	Equation options	Možnosti rovnice
+	Equatorial Guinea	Rovníková Guinea
 	Erase Ink	Vymazať rukopis
 	Errors ({n})	Chyby ({n})
+	Esperanto	esperanto
 	Estonian	Estónčina
 	Euler's identity	Eulerova identita
 	Even Banded Columns	Párne pruhované stĺpce
@@ -768,6 +919,8 @@ numerals	Context	Podľa okolitého textu
 	Exceptions…	Výnimky…
 	Executive   7.25" × 10.50"	Executive   7,25" × 10,50"
 	Existing File or Web Page	Existujúci súbor alebo webová stránka
+	Exit Focus	Ukončiť režim sústredenia
+	Exit Focus (Esc)	Ukončiť režim sústredenia (Esc)
 	Expand or Collapse Heading	Rozbaliť alebo zbaliť nadpis
 	Exponential	Exponenciálna
 	Exponential series	Exponenciálny rad
@@ -776,8 +929,13 @@ numerals	Context	Podľa okolitého textu
 	Extend Selection	Rozšíriť výber
 	Extend Selection by Units	Rozšíriť výber po jednotkách
 	Extra space	Nadbytočná medzera
+	F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps.	F4 zopakuje poslednú akciu. Na formátovanie desiatich nadpisov zrazu stačí jedno kliknutie a deväť stlačení klávesu.
+	F7 checks the spelling and grammar of the whole document.	F7 skontroluje pravopis a gramatiku celého dokumentu.
+	Faster: {command} is {key} on the keyboard.	Rýchlejšie to ide klávesnicou. Príkaz {command} má skratku {key}.
+	Field Code	Kód poľa
 	Field code:	Kód poľa:
 	Field Codes	Kódy polí
+	Field codes	Kódy polí
 	Field codes:	Kódy polí:
 	Field name	Názov poľa
 	Field name:	Názov poľa:
@@ -788,6 +946,7 @@ numerals	Context	Podľa okolitého textu
 	Figure	Obrázok
 	File locations	Umiestnenia súborov
 	File name:	Názov súboru:
+	File type	Typ súboru
 	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	Súbor › Nový zobrazuje šablóny .dotx a .dotm odtiaľto v časti Osobné; Uložiť ako šablónu Wordu začína tu.
 	Fill color:	Farba výplne:
 	Filling in forms	Vypĺňanie formulárov
@@ -806,6 +965,7 @@ numerals	Context	Podľa okolitého textu
 	Finish & Merge	Dokončiť a zlúčiť
 	Finish &\nMerge	Dokončiť a\nzlúčiť
 	Finished	Dokončené
+	Finland	Fínsko
 	Finnish	Fínčina
 	First Column	Prvý stĺpec
 	First line	Prvý riadok
@@ -813,15 +973,21 @@ numerals	Context	Podľa okolitého textu
 	First Name	Krstné meno
 	First Record	Prvý záznam
 	First row of data contains column headers	Prvý riadok údajov obsahuje hlavičky stĺpcov
+	Fit One Page	Prispôsobiť na jednu stranu
+	Fit\nOne Page	Prispôsobiť\nna jednu stranu
 	Fix Position on Page	Ukotviť pozíciu na strane
 	Fixed Column Width	Pevná šírka stĺpca
+	Flat OpenDocument Text (*.fodt)	Text OpenDocument v jednom súbore (*.fodt)
+	Float	Uvoľniť
 	Floor	Dolná celá časť
+	Folder path	Cesta k priečinku
 	Follow number with:	Za číslom vložiť:
 	Font Color	Farba písma
 	Font color	Farba písma
 	Font color:	Farba písma:
 	Font Dialog	Dialógové okno Písmo
 	Font: {font}	Písmo: {font}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Na písma sa vzťahujú licenčné podmienky. Prečítajte si ich na stránke vydavateľa, z ktorej písmo sťahujete. Za ich dodržanie zodpovedáte vy.
 	Font…	Písmo…
 	Footer	Päta
 	Footnote and Endnote	Poznámka pod čiarou a koncová poznámka
@@ -851,6 +1017,7 @@ numerals	Context	Podľa okolitého textu
 	Fraction	Zlomok
 	Fractions (1/2) as fraction characters (½)	Zlomky (1/2) ako zlomkové znaky (½)
 	Frames and effects	Rámy a efekty
+	France	Francúzsko
 	French (France)	Francúzština (Francúzsko)
 	From Bottom Left Corner	Z ľavého dolného rohu
 	From Bottom Right Corner	Z pravého dolného rohu
@@ -859,16 +1026,26 @@ numerals	Context	Podľa okolitého textu
 	From Top Left Corner	Z ľavého horného rohu
 	From Top Right Corner	Z pravého horného rohu
 	from Unicode (hex)	Z Unicode (hexadecimálne)
+	From {name}	Od používateľa {name}
 	From:	Od:
 	Full page of the same label	Celá strana s rovnakým štítkom
 	Full Saturation 100%	Plná sýtosť 100 %
 	Full Screen View	Zobrazenie na celú obrazovku
 	Full\nScreen	Celá\nobrazovka
+	Fun fact: a blank page is just a draft that hasn't been told yet.	Vedeli ste, že prázdna strana je vlastne len koncept, ktorý ešte nikto nevyrozprával?
 	Function	Funkcia
+	Galician	haličština
 	Gallery	Galéria
 	GB/T 7714	GB/T 7714
+	Georgian	gruzínčina
 	German (Germany)	Nemčina (Nemecko)
+	Germany	Nemecko
+	Get the list of languages again	Znova načítať zoznam jazykov
+	Get the Missing Fonts	Získať chýbajúce písma
+	Get the Missing Fonts…	Získať chýbajúce písma…
 	getartcraft.com/apps/wordcraft	getartcraft.com/apps/wordcraft
+	Gets the list of Language packs, then this language's pack if there is one.	Načíta zoznam jazykových balíkov a potom balík tohto jazyka, ak existuje.
+	Getting the list of languages…	Načítava sa zoznam jazykov…
 	Glow Colors	Farby žiary
 	Go Back	Späť
 	Go To	Prejsť na
@@ -877,6 +1054,7 @@ numerals	Context	Podľa okolitého textu
 	Go to Record	Prejsť na záznam
 	Go to what:	Prejsť na čo:
 	Go To…	Prejsť na…
+	Gone! Like it was never written. Mostly because it now wasn't.	A je to preč! Akoby to nikdy nikto nenapísal. Vlastne to teraz už naozaj nikto nenapísal.
 	Good afternoon	Dobré popoludnie
 	Good evening	Dobrý večer
 	Good morning	Dobré ráno
@@ -885,8 +1063,11 @@ numerals	Context	Podľa okolitého textu
 	Grab bag	Rôzne
 	Gradient fill	Prechodová výplň
 	Gradient stops	Zarážky prechodu
+	Grammar built in	Gramatika je zabudovaná
 	Grave	Gravis
 	Gray 0%	Odtiene sivej 0 %
+	Gray-25%	Sivá 25 %
+	Gray-50%	Sivá 50 %
 	Greater than	Väčšie ako
 	Greater than or equal	Väčšie alebo rovné
 	Greek	Gréčtina
@@ -903,6 +1084,8 @@ numerals	Context	Podľa okolitého textu
 	Grouping Character Above	Zoskupovací znak nad
 	Grouping Character Below	Zoskupovací znak pod
 	Grow Font 1 Point	Zväčšiť písmo o 1 bod
+	Guatemala	Guatemala
+	Gujarati	Gudžarátčina
 	H:	V:
 	Hanging Indent	Predsadenie
 	Harvard (Anglia)	Harvard (Anglia)
@@ -922,7 +1105,9 @@ numerals	Context	Podľa okolitého textu
 	Heading {n}	Nadpis {n}
 	Hebrew	Hebrejčina
 	Hex:	Hex:
+	Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?	Ahoj! Som Nib, váš pomocník pri písaní. Ponúkam tipy, skratky a občas aj nevyžiadaný názor. Mám zostať?
 	Hidden bookmarks	Skryté záložky
+	Hidden text is not shown unless you display it.	Skrytý text uvidíte až po zapnutí jeho zobrazovania.
 	Hide Codes	Skryť kódy
 	Hide from style lists	Skryť v zoznamoch štýlov
 	Hide Ink	Skryť rukopis
@@ -936,13 +1121,17 @@ numerals	Context	Podľa okolitého textu
 	Highlighter	Zvýrazňovač
 numerals	Hindi	Východoarabské číslice
 	Home folder	Domovský priečinok
+	Honduras	Honduras
+	Hong Kong SAR	OAO Hongkong
 	Horizontal Line	Vodorovná čiara
 	How many pages the whole document has	Počet strán celého dokumentu
 	How many pages this section has	Počet strán tohto oddielu
 	How many words the document holds	Počet slov v dokumente
 	HTML Format	Formát HTML
 	Hue:	Odtieň:
+	Hungarian	maďarčina
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Súbory Hunspell .aff a .dic v tomto priečinku (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) majú prednosť pred systémovými slovníkmi.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Miestne súbory Hunspell .aff a .dic (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) majú prednosť pred systémovými.\nNainštalovaný jazykový balík sa použije až po tomto priečinku.
 	Hyperbolic Cosecant Function	Hyperbolický kosekans
 	Hyperbolic Cosine Function	Hyperbolický kosínus
 	Hyperbolic Cotangent Function	Hyperbolický kotangens
@@ -957,14 +1146,18 @@ numerals	Hindi	Východoarabské číslice
 	Hyphenation zone:	Oblasť delenia slov:
 	Hyphens (--) as dashes (—)	Spojovníky (--) ako pomlčky (—)
 	Hypotenuse	Prepona
+	I promise it's saved. I checked. Twice.	Prisahám, je to uložené. Skontroloval som to. Dvakrát.
+	I'd write something myself, but I'm all nib and no ink.	Aj ja by som niečo napísal, ale mám iba hrot a ani kvapku atramentu.
 	I, II, III, …	I, II, III, …
 	i, ii, iii, …	i, ii, iii, …
+	Icelandic	islandčina
 	Icon Color	Farba ikon
 	Icons	Ikony
 	Identity Matrices	Jednotkové matice
 	IEEE	IEEE
 	If…Then…Else	Ak…Potom…Inak
 	If…Then…Else…	Ak…Potom…Inak…
+	Ignore Once	Tentoraz ignorovať
 	Ignore punctuation characters	Ignorovať interpunkčné znaky
 	Ignore web and file addresses	Ignorovať webové a súborové adresy
 	Ignore white-space characters	Ignorovať biele znaky
@@ -987,6 +1180,7 @@ numerals	Hindi	Východoarabské číslice
 	Include page numbers	Zahrnúť čísla strán
 	Increase Indent	Zväčšiť odsadenie
 	Indent	Odsadenie
+	Indent from left	Odsadenie zľava
 	Indent from left:	Odsadenie zľava:
 	Indentation	Odsadenie
 	Indented	Odsadené
@@ -995,6 +1189,7 @@ numerals	Hindi	Východoarabské číslice
 	Index and Tables	Register a tabuľky
 	Index Heading	Nadpis registra
 	Index {n}	Register {n}
+	India	India
 	Indonesian	Indonézština
 	Initial column width:	Počiatočná šírka stĺpca:
 	Initials:	Iniciály:
@@ -1009,6 +1204,7 @@ numerals	Hindi	Východoarabské číslice
 	Insert a new equation (Alt+=)	Vložiť novú rovnicu (Alt+=)
 	Insert Above	Vložiť nad
 	Insert Below	Vložiť pod
+	Insert Blank Paragraphs Between	Vložiť medzi ne prázdne odseky
 	Insert Caption	Vložiť titulok
 	Insert Caption…	Vložiť titulok…
 	Insert Chart	Vložiť graf
@@ -1016,6 +1212,7 @@ numerals	Hindi	Východoarabské číslice
 	Insert Columns to the Left	Vložiť stĺpce vľavo
 	Insert Columns to the Right	Vložiť stĺpce vpravo
 	Insert Date Field	Vložiť pole dátumu
+	Insert Diagram	Vložiť diagram
 	Insert Endnote	Vložiť koncovú poznámku
 	Insert Footnote	Vložiť poznámku pod čiarou
 	Insert Hyperlink	Vložiť hypertextové prepojenie
@@ -1045,6 +1242,7 @@ numerals	Hindi	Východoarabské číslice
 	Insert\nCaption	Vložiť\ntitulok
 	Insert\nCitation	Vložiť\ncitáciu
 	Insert\nFootnote	Vložiť\npoznámku pod čiarou
+	Inserted	Vložené
 	Insertions and Deletions	Vložený a odstránený text
 	Insertions:	Vložený text:
 	Inside Borders	Vnútorné orámovanie
@@ -1052,6 +1250,13 @@ numerals	Hindi	Východoarabské číslice
 	Inside Vertical Border	Vnútorné zvislé orámovanie
 	Inside:	Vnútri:
 	Inspect Styles at Selection	Skontrolovať štýly výberu
+	Install	Nainštalovať
+	Install ({size})	Nainštalovať ({size})
+	Install Language Pack	Nainštalovať jazykový balík
+	Install spelling ({size})	Nainštalovať pravopis ({size})
+	Installed	Nainštalované
+	Installing turns on downloading of fonts and Language packs from GitHub.	Inštaláciou povolíte sťahovanie písiem a jazykových balíkov z GitHubu.
+	Installing… {percent}%	Inštaluje sa… {percent} %
 	Institution	Inštitúcia
 	Integral	Integrál
 	Integral of e^(−x²)	Integrál z e^(−x²)
@@ -1069,6 +1274,7 @@ numerals	Hindi	Východoarabské číslice
 	Intersection with Limits	Prienik s medzami
 	Intersection with Lower Limit	Prienik s dolnou medzou
 	Intersection with Subscript-Superscript Limits	Prienik s dolným a horným indexom
+	Inverse	Opačné
 	Inverse Cosecant Function	Inverzný kosekans
 	Inverse Cosine Function	Inverzný kosínus
 	Inverse Cotangent Function	Inverzný kotangens
@@ -1084,19 +1290,31 @@ numerals	Hindi	Východoarabské číslice
 	Inverse Sine Function	Inverzný sínus
 	Inverse Tangent Function	Inverzný tangens
 	Ionosphere	Ionosféra
+	Iraq	Irak
+	Ireland	Írsko
+	Irish	írčina
 	Is blank	Je prázdne
 	Is not blank	Nie je prázdne
 	ISO 690 (author-date)	ISO 690 (autor – dátum)
 	ISO 690 (numerical)	ISO 690 (číselný štýl)
 	Issue	Číslo
+	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	Vyzerá to, že píšete list. Chcete k nemu obálku alebo na začiatok šablónu listu?
+	Italy	Taliansko
+	Item Color	Farba položky
+	Its dictionary couldn't be read: {reason}	Jeho slovník sa nepodarilo prečítať: {reason}
+	Its licence limits who may use it: read the terms first.	Licencia obmedzuje okruh používateľov. Najprv si prečítajte podmienky.
+	Jamaica	Jamajka
 	Join the ArtCraft community on Discord	Pripojte sa ku komunite ArtCraft na Discorde
 	Join us on Discord: discord.gg/artcraft	Pridajte sa k nám na Discorde: discord.gg/artcraft
+	Jordan	Jordánsko
 	Journal	Časopis
 	Journal article	Článok v odbornom časopise
 	Justification of a display equation	Zarovnanie zobrazenej rovnice
 	Justified	Zarovnané do bloku
+	Kazakhstan	Kazachstan
 	Keep Lines Together	Zviazať riadky
 	Keep lines together	Zviazať riadky
+	Keep me around	Nechať si asistenta
 	Keep Text Only	Ponechať len text
 	Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password.	Heslo si bezpečne uschovajte: bez neho dokument neotvorí nikto vrátane WordCraftu. Ak chcete heslo odstrániť, nechajte obe polia prázdne.
 	Keep with Next	Zviazať s nasledujúcim
@@ -1105,17 +1323,29 @@ numerals	Hindi	Východoarabské číslice
 	Kerning for fonts:	Vyrovnávanie párov znakov:
 	Keyboard shortcuts:	Klávesové skratky:
 	Keys for this command:	Klávesy pre tento príkaz:
+	Kuwait	Kuvajt
 	Label changes with:	Štítok sa mení s:
 	Label:	Štítok:
+	Language data	Jazykové údaje
+	Language Packs	Jazykové balíky
+	Language packs	Jazykové balíky
+	Language packs aren't available in the browser	Jazykové balíky nie sú v prehliadači dostupné
+	Language packs aren't available in the browser.	Jazykové balíky nie sú v prehliadači dostupné.
+	Language packs come from a test source: {source}	Jazykové balíky pochádzajú z testovacieho zdroja: {source}
+	Language packs need the font store folder, and there is none on this computer.	Jazykové balíky vyžadujú priečinok na ukladanie písiem, ktorý v tomto počítači chýba.
 	Language Preferences…	Jazykové nastavenia…
+	Languages	Jazyky
 	Large\nOperator	Veľký\noperátor
 	Largest Only	Len najväčšie
 	Lasso Select	Výber lasom
+	Lasso selection	Výber lasom
 	Last Column	Posledný stĺpec
 	Last Name	Priezvisko
 	Last Record	Posledný záznam
 	Last, First; Last, First	Priezvisko, meno; priezvisko, meno
 	Latin text font:	Písmo latinského textu:
+	Latvian	lotyština
+	Layout & Properties	Rozloženie a vlastnosti
 	Layout Summary	Súhrn rozloženia
 	Layouts	Rozloženia
 	Leader	Vodiace znaky
@@ -1125,6 +1355,7 @@ numerals	Hindi	Východoarabské číslice
 	Leave the equation (Esc)	Opustiť rovnicu (Esc)
 	leave the equation first	najprv ukončite úpravu rovnice
 	Leave the label out of the caption	Vynechať štítok z titulku
+	Lebanon	Libanon
 	Left Arrow with Text Above	Šípka doľava s textom nad ňou
 	Left Arrow with Text Below	Šípka doľava s textom pod ňou
 	Left Border	Ľavé orámovanie
@@ -1150,6 +1381,7 @@ numerals	Hindi	Východoarabské číslice
 template	Letter	List
 	Letter   8.50" × 11.00"	Letter   8,50" × 11,00"
 	Letter headings	Nadpisy listov
+	Letter template	Šablóna listu
 	Letter-Like Symbols	Symboly podobné písmenám
 	Letters	Písmená
 	Level 5	Úroveň 5
@@ -1159,6 +1391,8 @@ template	Letter	List
 	Level 9	Úroveň 9
 	Level {n}	Úroveň {n}
 	Levels:	Úrovne:
+	Licence: {licence}. Source: {source}	Licencia: {licence}. Zdroj: {source}
+	Liechtenstein	Lichtenštajnsko
 	Light Variations	Svetlé varianty
 	Light with Outline	Svetlé s obrysom
 	Limit	Limita
@@ -1200,6 +1434,7 @@ template	Letter	List
 	Linked style (paragraph and character)	Prepojený štýl (odsek a znak)
 	Links and References	Prepojenia a odkazy
 	Link…	Prepojenie…
+	Linux display server	Zobrazovací server Linuxu
 	List Definition	Definícia zoznamu
 	List entries	Položky zoznamu
 	List Paragraph	Odsek zoznamu
@@ -1209,6 +1444,7 @@ template	Letter	List
 	List Table 3 – Purple	Tabuľka zoznamu 3 – fialová
 	Lit from Bottom	Osvetlený zdola
 	Lit from Top	Osvetlený zhora
+	Lithuanian	litovčina
 	Load System Installed Fonts…	Načítať systémové písma…
 	Loaded {count} system fonts.	Načítaných systémových písiem: {count}.
 	Local font access is not supported by your browser.	Prehliadač nepodporuje prístup k miestnym písmam.
@@ -1224,7 +1460,12 @@ template	Letter	List
 	Logical AND with Limits	Logické A s medzami
 	Logical OR	Logické ALEBO
 	Logical OR with Limits	Logické ALEBO s medzami
+	Lorem ipsum: because the real words are still at the café.	Lorem ipsum, lebo skutočné slová ešte sedia v kaviarni.
 	Lum:	Svetlosť:
+	Luxembourg	Luxembursko
+	Macao SAR	OAO Macao
+	Macedonian	macedónčina
+	Macro name:	Názov makra:
 	Macros	Makrá
 	Made from the author and year when empty	Ak je prázdne, vytvorí sa z autora a roka
 	Magazine or newspaper article	Článok v časopise alebo novinách
@@ -1233,6 +1474,7 @@ template	Letter	List
 	Main entry:	Hlavná položka:
 	Make WordCraft the default for Word documents…	Nastaviť WordCraft ako predvolenú aplikáciu pre dokumenty Wordu…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Zväčšuje alebo zmenšuje pás s nástrojmi, ponuky a dialógové okná. Automatická veľkosť sa riadi mierkou zobrazenia systému; pri 100 % zodpovedá jeden bod jednému pixelu obrazovky. Priblíženie dokumentu sa nastavuje samostatne.
+	Malaysia	Malajzia
 	Manage Sources	Spravovať zdroje
 	Manage Styles	Spravovať štýly
 	Manage Styles…	Spravovať štýly…
@@ -1251,9 +1493,12 @@ template	Letter	List
 	Mark grammar errors as you type	Označovať gramatické chyby počas písania
 	Mark Index Entry	Označiť položku registra
 	Mark selected text as:	Označiť vybraný text ako:
+	Mark the whole document as:	Označiť celý dokument ako:
 	Mark\nCitation	Označiť\ncitáciu
 	Mark\nEntry	Označiť\npoložku
 	Markdown (*.md)	Markdown (*.md)
+	Markdown Source	Zdrojový text Markdown
+	Markdown Source takes up to 2 MB of text	Zdrojový text Markdown môže mať najviac 2 MB
 	Match case	Rozlišovať veľké a malé písmená
 	Match Fields	Priradiť polia
 	Match prefix	Zhoda na začiatku slova
@@ -1269,11 +1514,14 @@ template	Letter	List
 	Merge Formatting	Zlúčiť formátovanie
 	Merge Record #	Zlučovaný záznam č.
 	Mesosphere	Mezosféra
+	Mexico	Mexiko
 	Midline Dots	Bodky v strede riadka
 	Minus Equal	Mínus rovná sa
 	Mirror indents	Zrkadliť odsadenia
 	Mirror margins	Zrkadlové okraje
 	Mirrored	Zrkadlové
+	Missing Fonts	Chýbajúce písma
+	Missing fonts	Chýbajúce písma
 	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Autorské práva (c) 2026 ArtCraft Team a prispievatelia projektu WordCraft.
 	MLA	MLA
 	mm	mm
@@ -1283,6 +1531,8 @@ template	Letter	List
 	Modify Table Style…	Upraviť štýl tabuľky…
 	Modify…	Upraviť…
 	Mon	Po
+	Monaco	Monako
+	Montenegro	Čierna Hora
 	Month	Mesiac
 	More >>	Viac >>
 	More Colors…	Ďalšie farby…
@@ -1290,13 +1540,17 @@ template	Letter	List
 	More Commands…	Ďalšie príkazy…
 	More Contrast +20%	Kontrast +20 %
 	More Gradients…	Ďalšie prechody…
+	More options	Ďalšie možnosti
 	More Paper Sizes…	Ďalšie veľkosti papiera…
 	More Symbols…	Ďalšie symboly…
 	More tabs	Ďalšie karty
 	More templates →	Ďalšie šablóny →
 	More Underlines…	Ďalšie podčiarknutia…
+	Morocco	Maroko
+	Mouse wheel scroll speed:	Rýchlosť posúvania kolieskom myši:
 	Move in Equation	Pohybovať sa v rovnici
 	Move or Resize	Presunúť alebo zmeniť veľkosť
+	Move Pane: {title}	Presunúť tablu: {title}
 	Move Paragraph Down	Posunúť odsek nadol
 	Move Paragraph Up	Posunúť odsek nahor
 	Move Past Citation	Prejsť za citáciu
@@ -1310,9 +1564,11 @@ template	Letter	List
 	Moved to	Presunuté do
 	Moved to:	Presunuté do:
 	Moves	Presuny
+	Mozambique	Mozambik
 	Multilevel List	Viacúrovňový zoznam
 	Multilevel List Library	Knižnica viacúrovňových zoznamov
 	Multiple Pages	Viac strán
+	Mute agent messages	Stlmiť správy agentov
 	Muted 50%	Tlmené farby 50 %
 	My list has	Môj zoznam obsahuje
 	Name of the file this document is saved as	Názov súboru, pod ktorým je tento dokument uložený
@@ -1321,7 +1577,10 @@ template	Letter	List
 	Natural Logarithm	Prirodzený logaritmus
 	Nature	Príroda
 	Navigation Pane	Navigačná tabla
+	Navigation views	Navigačné zobrazenia
 	Negated Relations	Negované relácie
+	Netherlands	Holandsko
+	New blank documents are written in this language	Nové prázdne dokumenty sa píšu v tomto jazyku
 	New Comment	Nový komentár
 	New comments and tracked changes are recorded under this name and these initials.	Nové komentáre a sledované zmeny sa budú zaznamenávať pod týmto menom a týmito iniciálami.
 	New Documents Based on This Template	Nové dokumenty založené na tejto šablóne
@@ -1342,6 +1601,7 @@ template	Letter	List
 	New Table Style	Nový štýl tabuľky
 	New Table Style…	Nový štýl tabuľky…
 	New word	Nové slovo
+	New Zealand	Nový Zéland
 	New\nComment	Nový\nkomentár
 	New\nWindow	Nové\nokno
 	Next Comment	Ďalší komentár
@@ -1351,6 +1611,10 @@ template	Letter	List
 	Next Section	Ďalší oddiel
 	Next Sentence	Ďalšia veta
 	Next sentence	Ďalšia veta
+	Next sheet	Ďalší hárok
+	Nib floats over the window with tips and the occasional remark.	Nib sa vznáša nad oknom, ponúka tipy a občas niečo poznamená.
+	Nib, your assistant. Drag to move; right-click for options.	Váš asistent Nib. Potiahnutím ho presuniete, pravým tlačidlom zobrazíte možnosti.
+	Nicaragua	Nikaragua
 	No accessibility issues found.	Nenašli sa žiadne problémy s prístupnosťou.
 	No Border	Bez orámovania
 	No changes (read only)	Žiadne zmeny (iba na čítanie)
@@ -1366,9 +1630,13 @@ template	Letter	List
 	No header row	Bez riadka hlavičky
 	No icons match your search.	Vášmu hľadaniu nezodpovedajú žiadne ikony.
 	No items to show.	Žiadne položky na zobrazenie.
+	No language matches your search.	Vášmu hľadaniu nezodpovedá žiadny jazyk.
+	No languages to show yet.	Zatiaľ nie sú k dispozícii žiadne jazyky.
+	No line	Bez čiary
 	No Markup	Bez označení
 	No model credits were built into this copy.	Táto kópia neobsahuje údaje o použitých modeloch.
 	No new sources in that file	V tomto súbore sa nenašli žiadne nové zdroje
+	No other WordCraft windows are open.	Nie sú otvorené žiadne ďalšie okná WordCraftu.
 	No Outline	Bez obrysu
 	No Paragraph Space	Bez medzery medzi odsekmi
 	No printers found. Configure a system printer or export a PDF.	Nenašli sa tlačiarne. Nastavte systémovú tlačiareň alebo exportujte PDF.
@@ -1382,10 +1650,12 @@ template	Letter	List
 	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	Pre jazyk {language} nie je nainštalovaný pravopisný slovník, preto sa nekontroluje. WordCraft hľadá slovník Hunspell {name} v priečinku WORDCRAFT_DICTIONARIES a v bežných systémových umiestneniach.
 	No templates match your search.	Vášmu hľadaniu nezodpovedajú žiadne šablóny.
 	No Transform	Bez transformácie
+	No watermark	Bez vodotlače
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Zatiaľ žiadne slová. Pridáte ich sem voľbou Pridať do slovníka pri nesprávne napísanom slove.
 	No-Width Non Break	Nezalomiteľný znak s nulovou šírkou
 	No-Width Optional Break	Voliteľné zalomenie s nulovou šírkou
 	Nonbreaking Hyphen	Nedeliteľný spojovník
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Žiadne z písiem, ktoré v tomto dokumente chýbajú, sa nedá bezplatne stiahnuť od vydavateľa.
 	Normal  {size} all	Normálne okraje: {size} zo všetkých strán
 	Normal Indent	Normálne odsadenie
 	Normal probability density	Normálna hustota pravdepodobnosti
@@ -1396,11 +1666,16 @@ template	Letter	List
 	Normal Word Document	Normálny dokument Wordu
 	North	Sever
 	Norwegian (Bokmål)	Nórčina (bokmål)
+	Norwegian (Nynorsk)	nórčina (nynorsk)
 	Not	Nie
 	Not available right now	Momentálne nedostupné
+	Not available yet	Zatiaľ nie je k dispozícii
 	not editing an equation	práve sa neupravuje rovnica
 	Not equal to	Nerovná sa
+	Not in Dictionary	Nie je v slovníku
+	Not installed — shown as	Nenainštalované – zobrazuje sa ako
 	Not linked: click a text box	Neprepojené: kliknite na textové pole
+	Not now	Teraz nie
 	Not saved	Neuložené
 	Not saved yet	Ešte neuložené
 	Not set	Nenastavené
@@ -1416,7 +1691,9 @@ template	Letter	List
 	Num Occurrences	Počet výskytov
 	Number alignment:	Zarovnanie čísla:
 	Number format	Formát čísla
+	Number of columns	Počet stĺpcov
 	Number of columns:	Počet stĺpcov:
+	Number of rows	Počet riadkov
 	Number of rows:	Počet riadkov:
 	Number of the page the field sits on	Číslo strany, na ktorej je pole
 	Number of the section the field sits in	Číslo oddielu, v ktorom je pole
@@ -1430,6 +1707,7 @@ template	Letter	List
 	Numerals:	Číslice:
 	n×n Identity Matrix	Jednotková matica n×n
 	n×n Matrix	Matica n×n
+	Object frame	Rámček objektu
 	Odd Banded Columns	Nepárne pruhované stĺpce
 	Odd Banded Rows	Nepárne pruhované riadky
 	Odd Page	Nepárna strana
@@ -1445,7 +1723,9 @@ template	Letter	List
 	Offset: Top	Posun: hore
 	Offset: Top Left	Posun: vľavo hore
 	Offset: Top Right	Posun: vpravo hore
+	Old menu keys	Pôvodné klávesy ponuky
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Staré klávesy ponúk: Alt, {keys}. Pokračujte v písaní alebo zrušte klávesom Esc.
+	On X11, the touchpad follows the mouse wheel speed.	V X11 sa rýchlosť posúvania na touchpade riadi nastavením kolieska myši.
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Zapnuté: kurzor sa pri písaní alebo použití šípok plynulo presúva na nové miesto a jeho blikanie sa postupne stráca. Vypnuté: kurzor skáče a prudko bliká.
 	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Zapnuté: WordCraft sa otvorí v Súbor › Domov s prázdnym dokumentom, šablónami a vašimi nedávnymi dokumentmi. Vypnuté: otvorí sa prázdny dokument.
 	One	Jeden
@@ -1461,11 +1741,16 @@ template	Letter	List
 	only in Outline view	dostupné iba v zobrazení Osnova
 	Only in this document	Iba v tomto dokumente
 	Only label and number	Len označenie a číslo
+	Only text properties can be changed.	Meniť možno iba textové vlastnosti.
 	Only the allowed styles can be applied.	Použiť možno len povolené štýly.
+	only the desktop app has several windows	viacero okien podporuje iba počítačová aplikácia
 	Only web (http, https) and email (mailto) links can be followed	Otvárať možno len webové odkazy (http, https) a e-mailové odkazy (mailto)
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Sťahovanie môžete povoliť iba vy osobným kliknutím na tlačidlo. Potom budú môcť inštalovať aj agenti.
+spacing	Open	Vzdušné
 	Open a document first	Najprv otvorte dokument
 	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	Keď sa nezobrazí systémové okno na výber súboru, otvorte súbor vo vlastnom prehliadači súborov WordCraftu.
 	OpenDocument Text (*.odt)	Text OpenDocument (*.odt)
+	OpenDocument Text Template (*.ott)	Šablóna textu OpenDocument (*.ott)
 	Opening print dialog…	Otvára sa okno tlače…
 	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	Odteraz sa súbory .docx, .doc, .rtf a .odt a šablóny Wordu budú otvárať vo WordCrafte.
 	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	Otvorí nastavenia › Predvolené aplikácie, kde vyberiete WordCraft pre súbory .docx a ďalšie typy dokumentov.
@@ -1474,7 +1759,11 @@ template	Letter	List
 	Operators	Operátory
 	Optional Hyphen	Voliteľný spojovník
 	Or	Alebo
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	Písmo môžete nainštalovať aj pre všetky aplikácie. Skopírujte súbory písma do priečinka .local/share/fonts v domovskom priečinku a reštartujte WordCraft.
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	Písmo môžete nainštalovať aj pre všetky aplikácie. Dvakrát kliknite na každý súbor písma, v Knihe písiem vyberte možnosť Inštalovať a reštartujte WordCraft.
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	Písmo môžete nainštalovať aj pre všetky aplikácie. Vyberte súbory písma, kliknite pravým tlačidlom, vyberte možnosť Inštalovať a reštartujte WordCraft.
 	Or save a copy in another format:	Alebo uložiť kópiu v inom formáte:
+	Order	Poradie
 	Ordinals (1st) as superscript	Prípony radových čísloviek (1st) ako horný index
 	Organizer	Organizátor
 	Organizer…	Organizátor…
@@ -1499,6 +1788,7 @@ template	Letter	List
 	Overbrace	Horná zložená zátvorka
 	Overtype	Prepisovanie
 	Overtype (typing replaces the characters after the caret)	Prepisovanie (písanie nahrádza znaky za kurzorom)
+	Own name and code	Vlastný názov a kód
 	Page Background	Pozadie strany
 	Page Border	Orámovanie strany
 	Page Borders	Orámovanie strán
@@ -1507,6 +1797,7 @@ template	Letter	List
 	Page break before	Zalomenie strany pred
 	Page Breaks	Zalomenia strán
 	Page Color	Farba strany
+	Page color	Farba strany
 	Page display	Zobrazenie strán
 	Page Down	O stranu nadol
 	Page image (*.png)	Obrázok strany (*.png)
@@ -1528,8 +1819,12 @@ template	Letter	List
 	Page\nBorders	Orámovanie\nstrán
 	Page\nColor	Farba\nstrany
 	Page\nNumber	Číslo\nstrany
+	Pages in the range	Strany v rozsahu
 	Pages like 1-3, 5	Strany, napr. 1–3, 5
 	Pages of bookmark:	Strany záložky:
+	Pages per sheet	Počet strán na hárok
+	Panama	Panama
+	Pane Options	Možnosti tably
 	Paper size:	Veľkosť papiera:
 	Paragraph Character	Znak odseku
 	Paragraph Details	Podrobnosti odseku
@@ -1539,15 +1834,19 @@ template	Letter	List
 	Paragraph Settings	Nastavenia odseku
 	Paragraph Spacing	Medzery medzi odsekmi
 	Paragraph style	Štýl odseku
+	Paragraph Tools	Nástroje odseku
 	Paragraph Up	Odsek nahor
+	Paragraph\nTools	Nástroje\nodseku
 	Paragraphs	Odseky
 	Paragraph…	Odsek…
+	Paraguay	Paraguaj
 	Parentheses	Okrúhle zátvorky
 	Parentheses with Separator	Okrúhle zátvorky s oddeľovačom
 	Partial Differential	Parciálna derivácia
 	Password:	Heslo:
 	Paste (⌘V)	Prilepiť (⌘V)
 	Paste All	Prilepiť všetko
+	Paste as Nested Table	Prilepiť ako vnorenú tabuľku
 	Paste as:	Prilepiť ako:
 	Paste Clipboard Item	Prilepiť položku zo schránky
 	Paste Formatting	Prilepiť formátovanie
@@ -1561,21 +1860,29 @@ template	Letter	List
 	Pens	Perá
 	People	Ľudia
 	Periodical	Periodikum
+	Persian	perzština
 	Personal	Osobné
 	Personal Templates	Osobné šablóny
 	Personalize	Prispôsobiť
+	Peru	Peru
+	Philippines	Filipíny
 	Phonetic Guide	Fonetický prepis
 	pi	pi
 	Pi Over 2	Pí delené dvomi
 	Pick a custom group (New Group makes one)	Vyberte vlastnú skupinu (tlačidlom Nová skupina ju vytvoríte)
 	Pick a field from the list	Vyberte pole zo zoznamu
+	Pick a template on the desktop app	Vyberte šablónu v počítačovej aplikácii
+	Pick the font files:	Vyberte súbory písiem:
+	Picked objects	Vybrané objekty
 	Picture	Obrázok
 	Picture Border	Orámovanie obrázka
 	Picture border	Orámovanie obrázka
 	Picture Content Control	Ovládací prvok pre obrázok
 	Picture Format	Formát obrázka
+	Picture source	Zdroj obrázka
 	Picture Styles	Štýly obrázkov
 	Picture transparency	Priehľadnosť obrázka
+	Picture watermark	Obrázková vodotlač
 	Pictures	Obrázky
 	Pie	Koláčový graf
 	Place in This Document	Umiestniť do tohto dokumentu
@@ -1587,11 +1894,13 @@ template	Letter	List
 	Plus Equal	Plus rovná sa
 	Points and above	Bodov a viac
 	Polish	Poľština
+	Portugal	Portugalsko
 	Portuguese (Brazil)	Portugalčina (Brazília)
 	Portuguese (Portugal)	Portugalčina (Portugalsko)
 	Possible spelling mistake	Možná pravopisná chyba
 	Postal Code	PSČ
 	Power series of (1+x)ⁿ	Mocninový rad pre (1+x)ⁿ
+	Preferred width	Uprednostňovaná šírka
 	Preferred width:	Preferovaná šírka:
 	Preserve formatting during updates	Zachovať formátovanie pri aktualizácii
 	Preset gradients	Predvolené prechody
@@ -1605,6 +1914,7 @@ template	Letter	List
 	Previous Section	Predchádzajúci oddiel
 	Previous Sentence	Predchádzajúca veta
 	Previous sentence	Predchádzajúca veta
+	Previous sheet	Predchádzajúci hárok
 	Print Documents	Tlačiť dokumenty
 	Print Documents…	Tlačiť dokumenty…
 	Print failed: the printing worker stopped.	Tlač zlyhala: proces tlače sa zastavil.
@@ -1620,6 +1930,7 @@ template	Letter	List
 	Print\nLayout	Rozloženie\npri tlači
 	Printer default	Predvolené nastavenie tlačiarne
 	Printer discovery failed.	Zisťovanie tlačiarní zlyhalo.
+	Printing cancelled. Nothing was sent to the printer.	Tlač bola zrušená. Do tlačiarne sa nič neodoslalo.
 	Privacy for this document	Ochrana súkromia v tomto dokumente
 	Privacy Options	Možnosti ochrany súkromia
 	Privacy Settings	Nastavenia ochrany súkromia
@@ -1636,11 +1947,17 @@ template	Letter	List
 	Proofing	Pravopis a gramatika
 	Proofing Issues	Problémy s pravopisom a gramatikou
 	Proofing language	Jazyk kontroly pravopisu
+	Property names are 1–{max} characters.	Názov vlastnosti musí mať 1 až {max} znakov.
+	Property values are at most {max} bytes.	Hodnota vlastnosti môže mať najviac {max} bajtov.
 	Protect Document	Chrániť dokument
+	Provider	Poskytovateľ
 	pt	b
 	Publisher	Vydavateľ
+	Puerto Rico	Portoriko
 	Put the caret in a content control first.	Najprv umiestnite kurzor do ovládacieho prvku obsahu.
+	Put the caret in a table first.	Najprv umiestnite kurzor do tabuľky.
 	Put the default commands back on the Quick Access Toolbar?	Obnoviť predvolené príkazy na paneli rýchleho prístupu?
+	Qatar	Katar
 	Quadratic Root	Koreň kvadratickej rovnice
 	Quick Access Toolbar	Panel rýchleho prístupu
 	Quick Parts	Rýchle časti
@@ -1660,6 +1977,7 @@ template	Letter	List
 	Reading Highlight	Zvýraznenie pri čítaní
 	Reading Line Spacing	Riadkovanie pri čítaní
 	Reading Mode	Režim čítania
+	Reading Page Color	Farba strany pri čítaní
 	Reading Speed	Rýchlosť čítania
 	Reading Text Size	Veľkosť textu pri čítaní
 	Reads the clipboard's rich text and keeps its formatting.	Načíta formátovaný text zo schránky a zachová jeho formátovanie.
@@ -1669,10 +1987,14 @@ template	Letter	List
 	Recently used symbols:	Nedávno použité symboly:
 	Recipient List	Zoznam príjemcov
 	Recipient lists	Zoznamy príjemcov
+	Recipients	Príjemcovia
 	Recipients: {count}	Príjemcovia: {count}
 	Recolor a one-color picture, such as an icon	Zmeniť farbu jednofarebného obrázka, napríklad ikony
 	Recolor Selected Ink	Zmeniť farbu vybraného rukopisu
+	Record	Záznam
 	Record Macro	Zaznamenať makro
+	Records	Záznamy
+	Record…	Nahrať…
 	Recover documents	Obnoviť dokumenty
 	Recover Unsaved Documents	Obnoviť neuložené dokumenty
 	Recovery copy	Kópia na obnovenie
@@ -1689,6 +2011,8 @@ template	Letter	List
 	Regular expressions	Regulárne výrazy
 	Reject	Odmietnuť
 	Reject All Changes	Odmietnuť všetky zmeny
+	Reject All Changes and Stop Tracking	Odmietnuť všetky zmeny a zastaviť sledovanie
+	Reject and Move to Next	Odmietnuť a prejsť na ďalšiu zmenu
 	Reject Change	Odmietnuť zmenu
 	Relationship	Vzťah
 	Relative to original picture size	Vzhľadom na pôvodnú veľkosť obrázka
@@ -1697,12 +2021,16 @@ template	Letter	List
 	Remove Content Control	Odstrániť ovládací prvok obsahu
 	Remove every custom shortcut and restore the built-in keys?	Odstrániť všetky vlastné skratky a obnoviť vstavané klávesové skratky?
 	Remove every custom tab and group and show all tabs again?	Odstrániť všetky vlastné karty a skupiny a znova zobraziť všetky karty?
+	Remove Extra Spaces	Odstrániť nadbytočné medzery
 	Remove field	Odstrániť pole
 	Remove Footer	Odstrániť pätu
 	Remove from Quick Access Toolbar	Odstrániť z panela rýchleho prístupu
 	Remove gradient stop	Odstrániť zarážku prechodu
 	Remove Header	Odstrániť hlavičku
 	Remove Hyperlink	Odstrániť hypertextové prepojenie
+	Remove Language Pack	Odstrániť jazykový balík
+	Remove Leading Spaces	Odstrániť úvodné medzery
+	Remove Line Breaks	Odstrániť zlomy riadkov
 	Remove my name from comments, changes and file properties when saving	Pri ukladaní odstrániť moje meno z komentárov, zmien a vlastností súboru
 	Remove Password	Odstrániť heslo
 	Remove Pen	Odstrániť pero
@@ -1714,10 +2042,14 @@ template	Letter	List
 	Remove the control once edited	Po úprave odstrániť ovládací prvok
 	Remove the space before the punctuation	Odstrániť medzeru pred interpunkciou
 	Remove Watermark	Odstrániť vodotlač
+	Removed {count} documents from the recent list	Počet dokumentov odstránených zo zoznamu nedávnych: {count}
+	Removed {name} from the recent list	Položka {name} bola odstránená zo zoznamu nedávnych
 	Rename Document	Premenovať dokument
 	Reopen	Znova otvoriť
+	Reopen this comment to recover its draft.	Ak chcete obnoviť koncept, znova otvorte tento komentár.
 	Repeat as header row on each page	Opakovať ako riadok hlavičky na každej strane
 	Repeat Header Rows	Opakovať riadky hlavičky
+	Repeated word	Opakované slovo
 	Repeating Section Content Control	Ovládací prvok pre opakujúci sa oddiel
 	Replace All	Nahradiť všetko
 	Replace as you type	Nahradiť počas písania
@@ -1735,8 +2067,10 @@ template	Letter	List
 	Reset Graphic	Obnoviť grafiku
 	Reset Paragraph Formatting	Obnoviť formátovanie odseku
 	Reset Picture	Obnoviť obrázok
+	Reset tips	Obnoviť tipy
 	Reset to Normal	Nastaviť štýl Normálny
 	Reset\nGraphic	Obnoviť\ngrafiku
+	Resize Pane	Zmeniť veľkosť tably
 	Resize Table by Dragging	Zmeniť veľkosť tabuľky ťahaním
 	Resolve	Vyriešiť
 	Resolved	Vyriešené
@@ -1755,6 +2089,7 @@ template	Letter	List
 	Reviewing — edits become suggestions	Revidovanie — úpravy sa menia na návrhy
 	Revised document	Revidovaný dokument
 	Rewind	Pretočiť späť
+	Rewinding. Tell me when to stop.	Vraciam sa späť. Povedzte, kedy mám prestať.
 	Ribbon	Pás s nástrojmi
 	Ribbon and Quick Access Toolbar:	Pás s nástrojmi a panel rýchleho prístupu:
 	Ribbon tabs	Karty pásu s nástrojmi
@@ -1776,6 +2111,7 @@ template	Letter	List
 	Right-to-Left Text Direction	Smer textu sprava doľava
 	Rightwards Arrow Above	Šípka doprava nad výrazom
 	Rightwards Harpoon Above	Háčiková šípka doprava nad výrazom
+	Romanian	rumunčina
 	Roots of ax²+bx+c	Korene rovnice ax²+bx+c
 	Rotate all text 270°	Otočiť všetok text o 270°
 	Rotate all text 90°	Otočiť všetok text o 90°
@@ -1784,11 +2120,14 @@ template	Letter	List
 	Rotate with shape	Otáčať s tvarom
 	Rounded	Zaoblené
 	Row	Riadok
+	Row height is	Výška riadka je
 	Row:	Riadok:
 	Rows & Columns	Riadky a stĺpce
 	Ruby text:	Doplnkový text nad znakmi:
 	Rules	Pravidlá
+	Run	Spustiť
 	Run-in	Vložený do textu
+	Russia	Rusko
 	Résumé	Životopis
 	SAMPLE	UKÁŽKA
 	Sat:	So:
@@ -1799,20 +2138,33 @@ template	Letter	List
 	Save the document to turn on AutoSave	Ak chcete zapnúť automatické ukladanie, uložte dokument
 	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	Ak chcete zapnúť automatické ukladanie, uložte dokument (súbor, ktorý ste iba otvorili, sa prepíše až po uložení)
 	Save these pages as PDF…	Uložiť tieto strany ako PDF…
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Uložené. Po úpravách vo formátovanom zobrazení bolo potrebné nanovo zapísať Markdown, preto sa pôvodné rozloženie zdrojového textu nezachovalo.
+	Saved. Saved again. Still saved. It's very saved.	Uložené. Znova uložené. Stále uložené. Uloženejšie to už ani nemôže byť.
 	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	Uloží šablónu .dotx do vášho priečinka so šablónami. Zobrazí sa v ponuke Súbor › Nový v časti Osobné.
 	Saving {name} was cancelled, so it is still open and nothing was lost.	Ukladanie dokumentu {name} sa zrušilo, preto zostáva otvorený a nič sa nestratilo.
+	Sayings	Hlásky
+	Sayings:	Hlásky:
 	Scale Drawing	Zmeniť mierku kresby
+	Scale Font Sizes	Meniť mierku veľkostí písma
 	Scale to paper size	Prispôsobiť veľkosti papiera
 	Scatter	Bodový graf
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Platí iba pre obrazovku. Pozadie dokumentu, tlač a export si zachovajú svoje farby. Prednosť má tmavá strana a vlastné farby režimu čítania.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Platí iba pre obrazovku. Subpixelové vyhladzovanie zjemní bočné okraje písmen, mierne ich zafarbí a predĺži vykresľovanie. Tlač a export sa nezmenia.
+	Screen Paper Color	Farba papiera na obrazovke
+	Screen paper color:	Farba papiera na obrazovke:
+	Screen Text Smoothing	Vyhladzovanie textu na obrazovke
+	Screen text smoothing:	Vyhladzovanie textu na obrazovke:
 	Script	Index
 	Scroll ribbon left	Posunúť pás s nástrojmi doľava
 	Scroll ribbon right	Posunúť pás s nástrojmi doprava
+	Scrolling	Posúvanie
 	Search Commands	Hľadať príkazy
 	Search commands and help	Hľadať príkazy a pomoc
 	Search document	Hľadať v dokumente
 	Search for templates	Hľadať šablóny
 	Search icons	Hľadať ikony
 	Search Options	Možnosti hľadania
+	Search:	Hľadať:
 	Secant Function	Funkcia sekans
 	Section 1.01	Oddiel 1.01
 	Section Break	Zlom oddielu
@@ -1825,24 +2177,31 @@ template	Letter	List
 	See	Pozri
 	select a chart first	najprv vyberte graf
 	select a connector first	najprv vyberte spojnicu
+	select a diagram first	najprv vyberte diagram
 	select a drawing canvas first	najprv vyberte kresliace plátno
 	select a floating picture or shape first	najprv vyberte plávajúci obrázok alebo tvar
 	select a group first	najprv vyberte skupinu
 	select a picture first	najprv vyberte obrázok
+	Select a picture first.	Najprv vyberte obrázok.
 	select a picture or shape first	najprv vyberte obrázok alebo tvar
 	Select a picture, shape, chart or table to describe it.	Vyberte obrázok, tvar, graf alebo tabuľku a pridajte k nim opis.
 	Select a place in this document:	Vyberte miesto v tomto dokumente:
 	Select a printer	Vyberte tlačiareň
+	Select a property to change.	Vyberte vlastnosť, ktorú chcete zmeniť.
 	select a shape first	najprv vyberte tvar
+	select a shape or decorative text first	najprv vyberte tvar alebo ozdobný text
+	Select a shape, text box or drawing canvas to format it.	Na formátovanie vyberte tvar, textové pole alebo kresliace plátno.
 	Select a shape, text box or drawing canvas to format its fill.	Vyberte tvar, textové pole alebo kresliace plátno a upravte jeho výplň.
 	select a SmartArt graphic first	najprv vyberte grafiku SmartArt
 	select a text box first	najprv vyberte textové pole
 	select a text box linked to another first	najprv vyberte textové pole prepojené s iným
+	Select Canvas Member	Vybrať prvok plátna
 	Select Cell	Vybrať bunku
 	Select Column	Vybrať stĺpec
 	Select Heading and Content	Vybrať nadpis a obsah
 	Select Line	Vybrať riadok
 	Select Paragraph	Vybrať odsek
+	Select Picture…	Vybrať obrázok…
 	Select Range	Vybrať rozsah
 	Select Recipients	Vybrať príjemcov
 	select recipients first	najprv vyberte príjemcov
@@ -1862,10 +2221,13 @@ template	Letter	List
 	Selected Fields	Vybrané polia
 	Selected text	Vybraný text
 	Selection Pane	Tabla výberu
+	Semitransparent	Polopriehľadné
 	Send the document straight to the system print dialog, or save a copy in another format below.	Odošlite dokument priamo do systémového dialógového okna tlače alebo nižšie uložte kópiu v inom formáte.
 	Sentence	Veta
 	Sentence case.	Prvé písmeno veľké.
+	Separate Paragraphs	Oddeliť odseky
 	Separate text at	Oddeliť text podľa
+	Separate text with	Oddeliť text pomocou
 	Separator:	Oddeľovač:
 	Sepia	Sépiový tón
 	Sequence name:	Názov sekvencie:
@@ -1874,23 +2236,32 @@ template	Letter	List
 	Series name	Názov radu
 	Series {n}	Rad {n}
 	Set As Default	Nastaviť ako predvolené
+	Set as default	Nastaviť ako predvolený
 	Set As Default (Font)	Nastaviť ako predvolené (Písmo)
 	Set As Default (Page Setup)	Nastaviť ako predvolené (Nastavenie strany)
 	Set As Default (Paragraph)	Nastaviť ako predvolené (Odsek)
+	Set as Default Language	Nastaviť ako predvolený jazyk
 	Set Caret	Nastaviť kurzor
 	Set Character Formatting	Nastaviť formátovanie znakov
 	Set Date	Nastaviť dátum
 	Set Equation	Nastaviť rovnicu
+	Set left- and first-indent with tabs and backspaces	Nastavovať ľavé odsadenie a odsadenie prvého riadka tabulátorom a klávesom Backspace
 	Set Numbering Value	Nastaviť hodnotu číslovania
 	Set Paragraph Formatting	Nastaviť formátovanie odseku
 	Set Proofing Language…	Nastaviť jazyk kontroly pravopisu…
+	Set the colors in the Text Pane to use custom colors.	Ak chcete použiť vlastné farby, nastavte ich na textovej table.
+	set your name in File › Options	nastavte svoje meno v ponuke Súbor › Možnosti
 	Setting:	Nastavenie:
 	Shading	Podfarbenie
 	Shadow, glow and soft edges	Tieň, žiara a mäkké okraje
+	Shape color	Farba tvaru
 	Shape Fill	Výplň tvaru
 	Shape Format	Formát tvaru
 	Shape Outline	Obrys tvaru
 	Shape Styles	Štýly tvarov
+	Sheet {page} of {pages}	Hárok {page} z {pages}
+	Sheets	Hárky
+	Shift+Enter starts a new line without starting a new paragraph.	Shift+Enter začne nový riadok v tom istom odseku.
 	Shift+Tab	Shift+Tab
 	Shipping labels	Prepravné štítky
 	Shortcut key:	Klávesová skratka:
@@ -1927,15 +2298,22 @@ template	Letter	List
 	Show Quick Access Toolbar	Zobraziť panel rýchleho prístupu
 	Show revisions in balloons	Zobraziť revízie v bublinách
 	Show Text Formatting	Zobraziť formátovanie textu
+	Show the Assistant	Zobraziť asistenta
 	Show the community button in the title bar	Zobraziť tlačidlo komunity v záhlaví okna
 	Show the equation in the line of text	Zobraziť rovnicu v riadku textu
 	Show the equation on a line of its own	Zobraziť rovnicu na samostatnom riadku
 	Show the mini toolbar when text is selected	Pri výbere textu zobraziť minipanel nástrojov
 	Show the ribbon	Zobraziť pás s nástrojmi
 	Show the Start screen when WordCraft starts	Pri spustení WordCraftu zobraziť úvodnú obrazovku
+	Show the tips you asked not to see again.	Znova zobrazovať tipy, ktoré ste skryli.
+	Show {row}	Zobraziť {row}
 	Show/Hide ¶	Zobraziť alebo skryť ¶
+	Show/Hide ¶ (Ctrl+Shift+8) shows the spaces, tabs and breaks hiding in your text.	Príkaz Zobraziť/skryť ¶ (Ctrl+Shift+8) odhalí v texte medzery, tabulátory a zlomy.
+	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	Príkaz Zobraziť/skryť ¶ ({key}) odhalí v texte medzery, tabulátory a zlomy.
 	Show\nComments	Zobraziť\nkomentáre
 	Showing the first {count} items.	Zobrazené položky od začiatku: {count}.
+	Shown as {fonts} · {publisher}	Zobrazené písmom {fonts} · {publisher}
+	Shown in substitute fonts. Click for details.	Používajú sa náhradné písma. Kliknutím zobrazíte podrobnosti.
 	Shows a tree: each item below the item it belongs to.	Zobrazuje strom: každá položka je pod položkou, ku ktorej patrí.
 	Shows items around a central idea: the first item is the centre.	Zobrazuje položky okolo ústrednej myšlienky: prvá položka je v strede.
 	Shows items of equal weight as blocks in rows.	Zobrazuje rovnocenné položky ako bloky v riadkoch.
@@ -1954,6 +2332,7 @@ template	Letter	List
 	Sine and cosine series of f(x)	Sínusový a kosínusový rad funkcie f(x)
 	Sine Function	Funkcia sínus
 	Sine theta	Sínus uhla téta
+	Singapore	Singapur
 	Single	Jednoduché
 	Single Brackets	Jednoduché hranaté zátvorky
 	Single Closing Quote	Jednoduchá koncová úvodzovka
@@ -1980,6 +2359,8 @@ template	Letter	List
 	Skip Record If…	Vynechať záznam, ak…
 	Slant Down	Šikmo nadol
 	Slant Up	Šikmo nahor
+	Slovak	slovenčina
+	Slovenian	slovinčina
 	Small caps	Kapitálky
 	Small change	Malá zmena
 	Smart quotes instead of straight quotes	Typografické úvodzovky namiesto rovných
@@ -1992,6 +2373,8 @@ template	Letter	List
 	Soft Glow	Jemná žiara
 	Solid Accent	Plná akcentová farba
 	Solid fill	Plná výplň
+	Solid line	Plná čiara
+	Sometimes	Niekedy
 	Sort by:	Zoradiť podľa:
 	Sort order:	Poradie zoradenia:
 	Sort Recipients	Zoradiť príjemcov
@@ -2000,6 +2383,7 @@ template	Letter	List
 	Source type:	Typ zdroja:
 	Sources in this document:	Zdroje v tomto dokumente:
 	South	Juh
+	South Africa	Južná Afrika
 	Space	Medzera
 	Space after	Medzera za
 	Space after: {pt} pt	Medzera za: {pt} b
@@ -2007,15 +2391,21 @@ template	Letter	List
 	Space before/after:	Medzera pred/za:
 	Space before: {pt} pt	Medzera pred: {pt} b
 	Spacing (pt):	Rozostupy (b):
+	Spain	Španielsko
+	Spanish (Latin America)	Španielčina (Latinská Amerika)
 	Spanish (Mexico)	Španielčina (Mexiko)
 	Spanish (Spain)	Španielčina (Španielsko)
+	Spanish (Uruguay)	Španielčina (Uruguaj)
 	Sparse Matrices	Riedke matice
 	Special Characters	Špeciálne znaky
+	Specify height	Určiť výšku
 	Specify height:	Zadajte výšku:
 	Speech	Reč
 	Spelling & Grammar	Pravopis a gramatika
 	Spelling &\nGrammar	Pravopis a\ngramatika
 	Spelling and grammar are checked in English (United States).	Pravopis a gramatika sa kontrolujú v angličtine (Spojené štáty).
+	Spelling and grammar are checked in {language}.	Jazyk kontroly pravopisu a gramatiky: {language}.
+	Spelling dictionaries and hyphenation for more languages. English is built in.	Slovníky pravopisu a delenie slov pre ďalšie jazyky. Angličtina je vstavaná.
 	Spelling Suggestions	Návrhy na opravu pravopisu
 	Spike	Zásobník výstrižkov
 	Split Cells	Rozdeliť bunky
@@ -2037,11 +2427,19 @@ template	Letter	List
 	Start-up	Spustenie
 	State	Štát/provincia
 	Statement   5.50" × 8.50"	Statement   5,50" × 8,50"
+	Status bar	Stavový riadok
+	Status bar count:	Počítadlo v stavovom riadku:
+	Status count	Počítadlo v stavovom riadku
+	Still there? I can hear you thinking.	Ešte ste tu? Počujem, ako premýšľate.
+	Stop color	Farba zarážky prechodu
 	Stop Protection	Vypnúť ochranu
 	Stop Reading	Zastaviť čítanie
+	Stop Recording	Zastaviť nahrávanie
+	Stop recording first	Najprv zastavte nahrávanie
 	Stopped	Zastavené
 	Straight Arrow Connector	Spojnica s priamou šípkou
 	Straight Connector	Priama spojnica
+	Strict Export Report	Správa o prísnom exporte
 	Stroke {n} of {total}	Ťah {n} z {total}
 	Strong	Silné zvýraznenie
 	Structure Actions	Akcie so štruktúrou
@@ -2049,12 +2447,15 @@ template	Letter	List
 	Studio cover	Obal štúdia
 	Studio handbook (sample)	Príručka štúdia (ukážka)
 	Style based on:	Štýl založený na:
+	Style Color	Farba štýlu
 	Style Inspector	Inšpektor štýlov
 	Style name:	Názov štýlu:
 	Style Set	Sada štýlov
+	Style Sets	Súpravy štýlov
 	Style: APA	Štýl: APA
 	Style: {style}	Štýl: {style}
 	Styles Pane	Tabla štýlov
+	Styles Pane Position	Poloha tably štýlov
 	Styles:	Štýly:
 	Subentry:	Podpoložka:
 	Submit print job	Odoslať tlačovú úlohu
@@ -2065,6 +2466,7 @@ template	Letter	List
 	Subtle Emphasis	Jemné zvýraznenie
 	Subtle Reference	Nenápadný odkaz
 	Suggested	Navrhnuté
+	Suggestions	Návrhy
 	Sum	Súčet
 	Sum of cosines	Súčet kosínusov
 	Sum or difference of sines	Súčet alebo rozdiel sínusov
@@ -2080,12 +2482,20 @@ template	Letter	List
 	Surface Integral	Plošný integrál
 	Surface Integral with Limits	Plošný integrál s medzami
 	Surface Integral with Stacked Limits	Plošný integrál s medzami nad a pod symbolom
+	Swahili	svahilčina
 	Swap footnotes and endnotes	Zameniť poznámky pod čiarou a koncové poznámky
 	Swedish	Švédčina
 	Switch Modes	Prepnúť režimy
+	Switch Windows	Prepnúť okná
 	Switch\nModes	Prepnúť\nrežimy
+	Switch\nWindows	Prepnúť\nokná
+	Switzerland	Švajčiarsko
+	Symbol…	Symbol…
+	Synchronous Scrolling	Synchrónne posúvanie
 	Synonyms	Synonymá
+	Syria	Sýria
 numerals	System	Podľa systému
+	System dictionary	Systémový slovník
 	Tab Character	Znak tabulátora
 	Tab character	Znak tabulátora
 	Tab characters	Znaky tabulátora
@@ -2094,8 +2504,10 @@ numerals	System	Podľa systému
 	Tab stops to be cleared:	Zarážky tabulátora na odstránenie:
 	Table Column Width	Šírka stĺpca tabuľky
 	Table Design	Návrh tabuľky
+	Table direction	Smer tabuľky
 	Table direction:	Smer tabuľky:
 	Table Grid	Mriežka tabuľky
+	Table gridlines	Mriežka tabuľky
 	Table Layout	Rozloženie tabuľky
 	Table of Authorities	Zoznam právnych citácií
 	Table of Contents	Obsah
@@ -2109,47 +2521,66 @@ numerals	System	Podľa systému
 	Table size	Veľkosť tabuľky
 	Table Style Options	Možnosti štýlu tabuľky
 	Table Styles	Štýly tabuliek
+	Table styles are edited from Table Design.	Štýly tabuľky môžete upraviť na karte Návrh tabuľky.
 	Tabloid   11.00" × 17.00"	Tabloid   11,00" × 17,00"
 	Tabs…	Tabulátory…
 	Tabular List	Tabuľkový zoznam
 	Tag	Značka
+	Taiwan	Taiwan
 	Take the last match on the page	Použiť posledný výskyt na strane
+	Take your time. The page isn't going anywhere. Neither am I. Ever.	Neponáhľajte sa. Strana nikam neujde. Ani ja. Nikdy.
+	Tamil	tamilčina
 	Tangent formula	Vzorec pre tangens
 	Tangent Function	Funkcia tangens
+	Task Panes	Pracovné tably
 	TC entry fields	Polia položiek obsahu (TC)
+	Teal	Modrozelená
 	Technology	Technológia
+	Tell me when a document's missing fonts can be downloaded	Upozorniť ma, keď sa dajú stiahnuť chýbajúce písma dokumentu
+	Template	Šablóna
 	Templates and Add-ins	Šablóny a doplnky
 	Templates you save in your templates folder show up here.	Šablóny, ktoré uložíte do priečinka so šablónami, sa zobrazia tu.
 	Text Box	Textové pole
+	Text box frame	Rámček textového poľa
 	Text boxes	Textové polia
 	text boxes can't go inside a text box	textové pole nemožno vložiť do iného textového poľa
+	Text cursor	Textový kurzor
 	Text Direction	Smer textu
+	Text direction	Smer textu
 	Text Effects	Efekty textu
 	Text Effects and Typography	Efekty textu a typografia
 	Text Fill	Výplň textu
 	Text from File	Text zo súboru
 	Text Highlight Color	Farba zvýraznenia textu
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Text v chýbajúcom písme sa zobrazuje náhradným písmom a môže vyzerať inak ako pôvodne. Písma si môžete stiahnuť bezplatne.
 	Text indent at:	Odsadenie textu na:
 	Text of the nearest paragraph with a given style (running headers)	Text najbližšieho odseku s daným štýlom (priebežné záhlavia)
 	Text Outline	Obrys textu
 	Text over Colon Equal	Text nad dvojbodkou a znamienkom rovnosti
 	Text over Equal	Text nad znamienkom rovnosti
 	Text Pane	Tabla textu
+	Text properties only: Word's number, date and yes-no types aren't offered.	Dostupné sú iba textové vlastnosti. Číselné, dátumové a logické vlastnosti Wordu nie sú podporované.
+	Text Size	Veľkosť textu
 	Text size	Veľkosť textu
 	Text snaps to characters	Text sa prichytáva k znakom
 	Text to display:	Zobrazovaný text:
+	Text watermark	Textová vodotlač
 	Text Wrapping	Obtekanie textu
 	Text\nBox	Textové\npole
 	Text\nDirection	Smer\ntextu
+	Thai	thajčina
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Tento formát nezachová všetko, preto dokument zostáva otvorený. Ak chcete pokračovať, uložte ho ako dokument Wordu (.docx).
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Heslo je nesprávne. Skontrolujte ho (rozlišujú sa veľké a malé písmená) a skúste to znova.
+	That place is no longer in the document.	Toto miesto už v dokumente nie je.
 	The clipboard is empty.	Schránka je prázdna.
 	the Clipboard pane is empty	tabla schránky je prázdna
+	The comment was removed. Its draft could not be saved.	Komentár bol odstránený. Jeho koncept sa nepodarilo uložiť.
 	the cursor isn't in a table	kurzor nie je v tabuľke
 	The date it is today	Dnešný dátum
 	The document has no bookmarks yet.	Dokument zatiaľ nemá záložky.
 	the document is protected	dokument je chránený
 	The document is read only, except for regions marked editable.	Dokument je iba na čítanie okrem oblastí označených ako upraviteľné.
+	The document or selection changed. Check again to continue.	Dokument alebo výber sa zmenil. Ak chcete pokračovať, zopakujte kontrolu.
 	The document will be saved with a password. Save it to protect it.	Dokument sa uloží s heslom. Uložte ho, aby bol chránený.
 	The document you are editing keeps the names and dates; only the saved file leaves them out.	V upravovanom dokumente mená a dátumy zostanú; vynechajú sa iba z uloženého súboru.
 	The margins don't fit on a page this size; make the margins smaller first.	Okraje sa na stranu tejto veľkosti nezmestia; najprv ich zmenšite.
@@ -2162,19 +2593,27 @@ numerals	System	Podľa systému
 	the paragraph starts with a space	odsek sa začína medzerou
 	The password is optional; without it anyone can stop the protection.	Heslo je voliteľné; bez neho môže ochranu vypnúť ktokoľvek.
 	The password is removed. Save the document to keep the change.	Heslo bolo odstránené. Uložte dokument, aby sa zmena zachovala.
+	The picture on the clipboard couldn't be read: {error}	Obrázok zo schránky sa nepodarilo prečítať: {error}
+	The preview could not be drawn	Náhľad sa nepodarilo vykresliť
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	V tomto dialógovom okne sa vyberá tlačiareň, obojstranná tlač a počet strán na hárok.
 	The recipient-list field that fills each part of an address block and greeting line.	Pole zoznamu príjemcov, ktorým sa vypĺňajú jednotlivé časti bloku adresy a riadka s oslovením.
 	The spelling and grammar check is complete.	Kontrola pravopisu a gramatiky sa dokončila.
+	The spelling and hyphenation data WordCraft uses, and their licences.	Údaje na kontrolu pravopisu a delenie slov vo WordCrafte a ich licencie.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Pravopisný slovník pre jazyk {language} sa nepodarilo prečítať, preto sa pravopis tohto jazyka nekontroluje. Súbor: {file}. Dôvod: {reason}
 	the Spike is empty	zásobník výstrižkov je prázdny
 	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systémové dialógové okno výberu súboru nie je dostupné, preto WordCraft zobrazuje vlastné. Ak chcete používať systémové okno, nainštalujte portál na výber súborov (napríklad xdg-desktop-portal-gtk) alebo zenity.
+	The text at the insertion point is marked Do not check spelling or grammar.	Text na mieste vloženia má zapnutú možnosť Nekontrolovať pravopis ani gramatiku.
 	The time right now	Aktuálny čas
+	The {language} dictionary couldn't be downloaded: {error}	Slovník pre jazyk {language} sa nepodarilo stiahnuť: {error}
+	The {language} dictionary is installed.	Slovník pre jazyk {language} je nainštalovaný.
 	Theme Colors	Farby motívu
 	Theme Fonts	Písma motívu
 	Theme List	Zoznam motívov
 	Themes	Motívy
+	Then add it to WordCraft	Potom ho pridajte do WordCraftu
 	Then by	Potom podľa
 	Then insert:	Potom vložiť:
+	There are no macros yet. Record one to add it here.	Zatiaľ tu nie sú žiadne makrá. Nahrajte makro a zobrazí sa tu.
 	there is no ink to replay	nie sú žiadne ťahy pera na opätovné prehratie
 	there is nothing to undo	nie je čo vrátiť späť
 	there's no citation after the caret	za kurzorom nie je žiadna citácia
@@ -2187,7 +2626,12 @@ numerals	System	Podľa systému
 	Thin	Tenké
 	This cannot be undone. Your original file stays unchanged.	Tento krok sa nedá vrátiť späť. Pôvodný súbor zostane nezmenený.
 	this chart was made in another program: WordCraft shows it but can't edit it	tento graf bol vytvorený v inom programe: WordCraft ho zobrazí, ale nemôže ho upraviť
+	This comment is resolved. Reopen it to save the draft.	Tento komentár je vyriešený. Ak chcete uložiť koncept, znova ho otvorte.
+	this diagram can't be edited	tento diagram sa nedá upravovať
+	this diagram was made in another program: WordCraft shows it but can't edit it	diagram vznikol v inom programe. WordCraft ho dokáže zobraziť, ale nepodporuje jeho úpravy
 	This document	Tento dokument
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Dokument obsahuje prvky, ktoré Markdown nepodporuje. Ak tu zmeníte text, odstránia sa. Jedným použitím príkazu Späť ich obnovíte.
+	This document has no custom properties.	Tento dokument nemá vlastné vlastnosti.
 	This document only?	Iba tento dokument?
 	This field has no options.	Toto pole nemá možnosti.
 	This folder can't be read: {error}	Tento priečinok sa nedá prečítať: {error}
@@ -2205,6 +2649,7 @@ numerals	System	Podľa systému
 	Through	Cez
 	Tight	Tesné
 	Tilde	Vlnovka
+	Tip	Tip
 	Tips ({n})	Tipy ({n})
 preview	Title	Názov
 	Title Bar	Záhlavie okna
@@ -2228,6 +2673,7 @@ preview	Title	Názov
 	Top of the Document	Začiatok dokumentu
 	Top Right Cell	Pravá horná bunka
 	Total Row	Riadok súčtu
+	Touchpad scroll speed:	Rýchlosť posúvania na touchpade:
 	Track Changes	Sledovať zmeny
 	Track Changes Options	Možnosti sledovania zmien
 	Track Changes: On	Sledovať zmeny: zapnuté
@@ -2237,6 +2683,7 @@ preview	Title	Názov
 	Tracked changes	Sledované zmeny
 	Trademark	Ochranná známka
 	Trademark Sign	Symbol ochrannej známky
+	Transparency:	Priehľadnosť:
 	Transport	Doprava
 	Triangle Down	Trojuholník nadol
 	Triangle Up	Trojuholník nahor
@@ -2250,6 +2697,9 @@ preview	Title	Názov
 	Tue	Ut
 	Turabian	Turabian
 	Turkish	Turečtina
+	turn on View Side by Side first	najprv zapnite zobrazenie vedľa seba
+	Turning object	Otáčanie objektu
+	Turquoise	Tyrkysová
 	Two	Dva
 	Two-sided printing	Obojstranná tlač
 	Two-sided: long edge	Obojstranná tlač: dlhá hrana
@@ -2258,6 +2708,7 @@ preview	Title	Názov
 	Type a command, e.g. "insert table"	Zadajte príkaz, napríklad „vložiť tabuľku“
 	Type a New List…	Zadať nový zoznam…
 	Type a page number, or +2 / -1.	Zadajte číslo strany alebo +2 / -1.
+	Type a size in any unit, such as 3 cm or 300 px.	Zadajte veľkosť v ľubovoľnej jednotke, napríklad 3 cm alebo 300 px.
 	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	Zadajte veľkosť v ľubovoľnej jednotke, napríklad 5 cm alebo 300 px. Druhá strana sa prispôsobí, takže obrázok si zachová proporcie.
 	Type at least one recipient.	Zadajte aspoň jedného príjemcu.
 	Type Character Code	Zadať kód znaku
@@ -2271,6 +2722,8 @@ preview	Title	Názov
 	Type the password to stop the protection.	Zadajte heslo na vypnutie ochrany.
 	Type the recipients, or load them from a file.	Zadajte príjemcov alebo ich načítajte zo súboru.
 	Typing replaces selected text	Písanie nahrádza vybraný text
+	U.A.E.	Spojené arabské emiráty
+	Ukraine	Ukrajina
 	Ukrainian	Ukrajinčina
 	Unchecked symbol	Nezačiarknutý symbol
 	Underbar	Spodná čiara
@@ -2282,6 +2735,7 @@ preview	Title	Názov
 	Undo Actions	Vrátiť späť akcie
 	Undo History	História vrátených akcií
 	Undo {n} Actions	Vrátiť späť akcie ({n})
+	Undo, undo, undo… we're time travelling now.	Späť, späť, späť… už cestujeme v čase.
 	Unformatted Text	Neformátovaný text
 	Union of intersections	Zjednotenie prienikov
 	Union with Limits	Zjednotenie s medzami
@@ -2289,11 +2743,15 @@ preview	Title	Názov
 	Union with Plus	Zjednotenie so znamienkom plus
 	Union with Subscript-Superscript Limits	Zjednotenie s medzami v dolnom a hornom indexe
 	Unions and Intersections	Zjednotenia a prieniky
+	United Kingdom	Spojené kráľovstvo
+	United States	Spojené štáty
+@msg	unknown decorative text style `{id}`	neznámy štýl ozdobného textu `{id}`
 	Unlink Fields	Zrušiť prepojenie polí
 	Unlink\nCitations	Zrušiť prepojenie\ncitácií
 	Unlock Fields	Odomknúť polia
 	Up Diagonal Dots	Stúpajúce uhlopriečne bodky
 	Up one level	O úroveň vyššie
+	Update check is not supported in the web browser.	Webový prehliadač nepodporuje kontrolu aktualizácií.
 	Update Field	Aktualizovať pole
 	Update fields before printing	Aktualizovať polia pred tlačou
 	Update Index	Aktualizovať register
@@ -2303,10 +2761,13 @@ preview	Title	Názov
 	Update Table of Figures	Aktualizovať zoznam obrázkov
 	Update to Match	Aktualizovať podľa vzoru
 	Update to Match Selection	Aktualizovať podľa výberu
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	Aktualizácie sú v tomto okne vypnuté. WordCraft sa spustil s nastaveniami AppImage iného programu. Ak ho chcete aktualizovať, spustite ho cez jeho vlastnú položku v ponuke.
 	URGENT	NALIEHAVÉ
 	URL	URL
+	Uruguay	Uruguaj
 	Use "a" before a consonant sound	Použiť „a“ pred spoluhláskovým zvukom
 	Use "an" before a vowel sound	Použiť „an“ pred samohláskovým zvukom
+	Use a key combination with Ctrl, Alt or a function key.	Použite kombináciu s klávesom Ctrl, Alt alebo funkčným klávesom.
 	Use an Existing List…	Použiť existujúci zoznam…
 	Use system setting	Použiť systémové nastavenie
 	Use the browser's full screen (F11)	Použiť režim celej obrazovky prehliadača (F11)
@@ -2319,14 +2780,22 @@ preview	Title	Názov
 	User templates:	Používateľské šablóny:
 	Vector A	Vektor A
 	Vector AB	Vektor AB
+	Venezuela	Venezuela
 	Version History	História verzií
 	Version {version} ({build})	Verzia {version} ({build})
+	Vertical alignment	Zvislé zarovnanie
 	Vertical alignment:	Zvislé zarovnanie:
 	Vertical Bars	Zvislé čiary
 	Vertical Dots	Zvislé bodky
+	Vietnamese	vietnamčina
 	View Alt Text…	Zobraziť alternatívny text…
+	View and edit the document's custom properties.	Zobraziť a upraviť vlastné vlastnosti dokumentu.
 	View Gridlines	Zobraziť mriežku
+	View Side by Side	Zobraziť vedľa seba
 	View State	Stav zobrazenia
+	View › Focus hides everything but your words. I'll wait outside.	Zobraziť › Sústredenie skryje všetko okrem vašich slov. Počkám vonku.
+	Viewing	Prezeranie
+	Viewing — view the file but make no changes	Prezeranie – súbor si môžete prezerať bez možnosti úprav
 	Views	Zobrazenia
 	Visual effects	Vizuálne efekty
 	Vivid 200%	Výrazné farby 200 %
@@ -2340,18 +2809,12 @@ preview	Title	Názov
 	Warm Gradient with Outline	Teplý farebný prechod s obrysom
 	Warnings ({n})	Upozornenia ({n})
 	Washout	Vyblednutie
-	No watermark	Bez vodotlače
-	Picture watermark	Obrázková vodotlač
-	Text watermark	Textová vodotlač
-	Select Picture…	Vybrať obrázok…
-	Semitransparent	Polopriehľadné
-	Transparency:	Priehľadnosť:
-	Select a picture first.	Najprv vyberte obrázok.
 	Weather	Počasie
 	Web Layout	Webové rozloženie
 	Web page (*.html)	Webová stránka (*.html)
 	Web\nLayout	Webové\nrozloženie
 	Wed	St
+	Welsh	waleština
 	West	Západ
 	When this document was first created	Kedy bol tento dokument prvýkrát vytvorený
 	When this document was most recently printed	Kedy bol tento dokument naposledy vytlačený
@@ -2377,40 +2840,65 @@ preview	Title	Názov
 	Word level	Úroveň slova
 	Word Right	O slovo doprava
 	Word sources	Zdroje programu Word
+	Word template	Šablóna Wordu
 	Word XML Document (*.xml)	Dokument Word XML (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Štýly WordArt
 	WordCraft	WordCraft
 	WordCraft is now the default app for Word documents.	WordCraft je teraz predvolenou aplikáciou pre dokumenty Wordu.
+	WordCraft {version} is currently the newest version available.	WordCraft {version} je najnovšia dostupná verzia.
 	Words only	Iba slová
 	Wrap Text	Obtekanie textu
 	Wrap Text Sides	Obtekanie textu po stranách
 	Wrap\nText	Obtekanie\ntextu
 	Write & Insert Fields	Napísať a vložiť polia
 	Write a reply	Napísať odpoveď
+	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	Neviete, čo písať? Mne pomáha pozerať sa na kurzor. Žmurká na mňa už celé roky.
 	x bar	x s pruhom
 	Year	Rok
 	Yields	Dáva
+	You can also right-click the count in the status bar to change it.	Počítadlo v stavovom riadku môžete zmeniť aj kliknutím pravým tlačidlom.
+	You haven't saved in a while, and AutoSave is off. Save now?	Už dlhšie ste dokument neuložili a automatické ukladanie je vypnuté. Uložiť teraz?
+	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	Začali ste zoznam. Dvojitým stlačením klávesu Enter ho ukončíte. Klávesom Backspace na začiatku položky ju zmeníte späť na bežný text.
+	Your document is now the most saved document in history.	Váš dokument je teraz najčastejšie ukladaným dokumentom v dejinách.
+	Your languages	Vaše jazyky
+	Your own dictionary	Váš vlastný slovník
 	Your system doesn't report an animation setting, so animation effects stay on.	Systém neposkytuje informáciu o nastavení animácií, preto animované efekty zostávajú zapnuté.
 	Your system has animation effects turned off.	V systéme sú animované efekty vypnuté.
 	Your system has animation effects turned on.	V systéme sú animované efekty zapnuté.
+	Zoom to	Priblížiť na
 	Zotero	Zotero
 	Zotero: cancelled	Zotero: zrušené
 	Zotero: done	Zotero: dokončené
 	{added}; {count} couldn't be read: {names}	{added}; nepodarilo sa prečítať písma ({count}): {names}
 	{added}; {n} skipped (limit {max})	{added}; preskočené: {n} (limit {max})
+	{chars} characters	Počet znakov: {chars}
+	{chars} characters (no spaces)	Počet znakov bez medzier: {chars}
 	{cols}×{rows} Table	Tabuľka {cols}×{rows}
 	{contributors} contributors · {commits} commits	Počet prispievateľov: {contributors} · počet commitov: {commits}
 	{count} items highlighted	Zvýraznených položiek: {count}
 	{count} of {total} pages will print	Počet strán na tlač: {count} z {total}
 	{count} of {total} recipients will be merged.	Príjemcovia na zlúčenie: {count} z {total}.
+	{field}, record {n}	{field}, záznam {n}
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	Písmo {font} nie je v tomto počítači nainštalované. Text sa preto zobrazuje písmom {shown}. Zalomenie riadkov a počet strán sa môžu líšiť od pôvodného dokumentu. Ak máte súbor písma, použite možnosť Pridať písmo… na konci zoznamu.
 	{group} settings	Nastavenia: {group}
+	{key} checks the spelling and grammar of the whole document.	Kláves {key} skontroluje pravopis a gramatiku celého dokumentu.
+	{key} counts your words, characters and paragraphs.	Skratka {key} spočíta slová, znaky a odseky.
+	{key} finds and replaces text, formatting and special characters.	Pomocou skratky {key} nájdete a nahradíte text, formátovanie aj špeciálne znaky.
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	Kláves {key} zopakuje poslednú akciu. Na formátovanie desiatich nadpisov zrazu stačí jedno kliknutie a deväť stlačení klávesu.
+	{key} starts a new line without starting a new paragraph.	Skratka {key} začne nový riadok v tom istom odseku.
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	Skratka {key} začne novú stranu. Je to oveľa úhľadnejšie ako stláčať Enter dovtedy, kým sa tam nedostanete.
+	{key} turns the selected text into a link.	Skratka {key} zmení vybraný text na odkaz.
 	{key}+Click to follow link	Odkaz otvoríte pomocou {key}+kliknutia
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (default)	{language} (predvolený)
 	{language} (dictionary unreadable)	{language} (slovník sa nedá prečítať)
 	{language} (no dictionary)	{language} (bez slovníka)
+	{language} ({region})	{language} ({region})
 	{language} is now the document's default language.	Predvoleným jazykom dokumentu je teraz {language}.
+	{language} proofing isn't installed.	Kontrola textu pre jazyk {language} nie je nainštalovaná.
 	{language}: no dictionary found	{language}: slovník sa nenašiel
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft v tomto jazyku zatiaľ nekontroluje pravopis ani gramatiku.
 	{language}: {file}	{language}: {file}
 	{language}: {file} (unreadable: {reason})	{language}: {file} (nedá sa prečítať: {reason})
 	{names} and {n} more	{names}; ďalšie položky: {n}
@@ -2421,134 +2909,23 @@ preview	Title	Názov
 	{name} options	Možnosti pre {name}
 	{name} wasn't found.	{name} sa nenašiel.
 	{n} entries marked.	Označených položiek: {n}.
+	{n} KB	{n} kB
 	{n} lines	Počet riadkov: {n}
+	{n} MB	{n} MB
 	{n} pt	{n} b
 	{paper}   {width} × {height}	{paper}   {width} × {height}
+	{selected} of {chars} characters	Vybrané znaky: {selected} z {chars}
+	{selected} of {chars} characters (no spaces)	Vybrané znaky bez medzier: {selected} z {chars}
 	{selected} of {words} words	Počet slov: {words}; vo výbere: {selected}
 	{size} pt	{size} b
+	{status} (not compared: {items})	{status} (neporovnané položky: {items})
 	{width} × {height} mm	{width} × {height} mm
 	{width} × {height} pixels	{width} × {height} px
 	{words} words	Počet slov: {words}
+	{words} words and counting. Literally. I'm counting.	Počet slov: {words}. A stále počítam. Doslova.
+	{words} words! I'd throw confetti but I'd have to clean it up.	Počet slov: {words}! Rozhodil by som konfety, ale potom by som ich musel upratať.
+	{words} words. That's {words} more than I've written today.	Počet slov: {words}. To je o {words} viac, než som dnes napísal ja.
 	“{text}” ({row}, {series}) isn't a number.	„{text}“ ({row}, {series}) nie je číslo.
 	✓ None	✓ Žiadne
 	➕ New comment	➕ Nový komentár
 	📂  Browse…	📂  Prehľadávať…
-	Add a language…	Pridať jazyk…
-	Add a language	Pridať jazyk
-	Your languages	Vaše jazyky
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Angličtina, jazyky tohto dokumentu a každý nainštalovaný jazykový balík. Jazykové balíky pridávajú slovníky pravopisu a delenie slov.
-	Set as default	Nastaviť ako predvolený
-	New blank documents are written in this language	Nové prázdne dokumenty sa píšu v tomto jazyku
-	{language} (default)	{language} (predvolený)
-	Built in	Zabudovaný
-	Your own dictionary	Váš vlastný slovník
-	System dictionary	Systémový slovník
-	Not available yet	Zatiaľ nie je k dispozícii
-	Grammar built in	Gramatika je zabudovaná
-	Install spelling ({size})	Nainštalovať pravopis ({size})
-	Its dictionary couldn't be read: {reason}	Jeho slovník sa nepodarilo prečítať: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	Sťahovanie je vypnuté. Kliknutím na „Pridať jazyk…“ alebo „Nainštalovať“ sa zapne: WordCraft potom sťahuje jazykové balíky a písma z GitHubu.
-	Search:	Hľadať:
-	Dutch, Nederlands or nl	Holandčina, Nederlands alebo nl
-	No languages to show yet.	Zatiaľ nie sú k dispozícii žiadne jazyky.
-	No language matches your search.	Vášmu hľadaniu nezodpovedá žiadny jazyk.
-	An installed Language pack is used after this folder.	Nainštalovaný jazykový balík sa použije po tomto priečinku.
-	Dictionary files	Súbory slovníkov
-	Gets the list of Language packs, then this language's pack if there is one.	Načíta zoznam jazykových balíkov a potom balík tohto jazyka, ak existuje.
-	Afrikaans	afrikánčina
-	Belarusian	bieloruština
-	Bulgarian	bulharčina
-	Bosnian	bosniančina
-	Catalan	katalánčina
-	Catalan (Valencian)	katalánčina (valencijská)
-	Welsh	waleština
-	Esperanto	esperanto
-	Persian	perzština
-	Irish	írčina
-	Galician	haličština
-	Hungarian	maďarčina
-	Armenian	arménčina
-	Icelandic	islandčina
-	Georgian	gruzínčina
-	Lithuanian	litovčina
-	Latvian	lotyština
-	Macedonian	macedónčina
-	Norwegian (Nynorsk)	nórčina (nynorsk)
-	Romanian	rumunčina
-	Slovak	slovenčina
-	Slovenian	slovinčina
-	Albanian	albánčina
-	Swahili	svahilčina
-	Tamil	tamilčina
-	Thai	thajčina
-	Vietnamese	vietnamčina
-	Set as Default Language	Nastaviť ako predvolený jazyk
-	U.A.E.	Spojené arabské emiráty
-	Angola	Angola
-	Argentina	Argentína
-	Austria	Rakúsko
-	Australia	Austrália
-	Bosnia and Herzegovina	Bosna a Hercegovina
-	Belgium	Belgicko
-	Bolivia	Bolívia
-	Brazil	Brazília
-	Belarus	Bielorusko
-	Canada	Kanada
-	Switzerland	Švajčiarsko
-	Chile	Čile
-	China	Čína
-	Colombia	Kolumbia
-	Costa Rica	Kostarika
-	Cuba	Kuba
-	Cabo Verde	Kapverdy
-	Cyprus	Cyprus
-	Germany	Nemecko
-	Dominican Republic	Dominikánska republika
-	Ecuador	Ekvádor
-	Egypt	Egypt
-	Spain	Španielsko
-	Finland	Fínsko
-	France	Francúzsko
-	United Kingdom	Spojené kráľovstvo
-	Equatorial Guinea	Rovníková Guinea
-	Guatemala	Guatemala
-	Hong Kong SAR	OAO Hongkong
-	Honduras	Honduras
-	Ireland	Írsko
-	India	India
-	Iraq	Irak
-	Italy	Taliansko
-	Jamaica	Jamajka
-	Jordan	Jordánsko
-	Kuwait	Kuvajt
-	Kazakhstan	Kazachstan
-	Lebanon	Libanon
-	Liechtenstein	Lichtenštajnsko
-	Luxembourg	Luxembursko
-	Morocco	Maroko
-	Monaco	Monako
-	Montenegro	Čierna Hora
-	Macao SAR	OAO Macao
-	Mexico	Mexiko
-	Malaysia	Malajzia
-	Mozambique	Mozambik
-	Nicaragua	Nikaragua
-	Netherlands	Holandsko
-	New Zealand	Nový Zéland
-	Panama	Panama
-	Peru	Peru
-	Philippines	Filipíny
-	Puerto Rico	Portoriko
-	Portugal	Portugalsko
-	Paraguay	Paraguaj
-	Qatar	Katar
-	Russia	Rusko
-	Singapore	Singapur
-	El Salvador	Salvádor
-	Syria	Sýria
-	Taiwan	Taiwan
-	Ukraine	Ukrajina
-	United States	Spojené štáty
-	Uruguay	Uruguaj
-	Venezuela	Venezuela
-	South Africa	Južná Afrika
