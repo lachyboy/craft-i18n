@@ -1654,12 +1654,10 @@
 	▣ {}
 	⚠ {} is used by:
 	GPU Frames Rendered at Once
-	Horizontal scroll bar
 	Layers scroll bar
 	Outline scroll bar
 	Time scroll bar
 	Update check is not supported in the web browser.
-	Vertical scroll bar
 anim.addKeyframe	Add Keyframe
 anim.applyPreset	Apply Animation Preset...
 anim.browsePresets	Animation Presets...

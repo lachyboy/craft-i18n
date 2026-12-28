@@ -1670,13 +1670,11 @@
 	⚠ {} is used by:	⚠ Použitie položky {}:
 	Edit	Úpravy
 	GPU Frames Rendered at Once	Počet snímok súčasne vykresľovaných na GPU
-	Horizontal scroll bar	Vodorovný posúvač
 	Layers scroll bar	Posúvač vrstiev
 	Outline scroll bar	Posúvač prehľadu
 	Scripts	Skripty
 	Time scroll bar	Posúvač času
 	Update check is not supported in the web browser.	Webový prehliadač nepodporuje kontrolu aktualizácií.
-	Vertical scroll bar	Zvislý posúvač
 anim.addKeyframe	Add Keyframe	Pridať kľúčovú snímku
 anim.applyPreset	Apply Animation Preset...	Použiť prednastavenie animácie...
 anim.browsePresets	Animation Presets...	Prednastavenia animácií...
