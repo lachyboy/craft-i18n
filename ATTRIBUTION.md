@@ -2309,6 +2309,13 @@ Two clean-room Hebrew translations authored by ChatGPT for contributor nocturney
 51 FilmCraft strings from English and correct the FilmCraft Script panel name. The contributor
 is a native Slovak speaker. These changes have not had manual native-speaker review.
 
+## Slovak additions for DesignCraft and EffectCraft
+
+@lachyboy used OpenAI Codex to translate English labels and adapt existing Craft Slovak
+wording for DesignCraft and EffectCraft. Native-speaker review is pending.
+The two application catalogs retain their existing translations. Shared overrides
+cannot be listed in the app draft lists and also await review.
+
 ## StencilCraft and TextureCraft: French rows other locales had (2026-12-11)
 
 13 rows: 12 in `locales/fr/stencilcraft.tsv` (Action, Character spacing, Contour, Delete Points,
@@ -2396,9 +2403,9 @@ The eight German rows use the wording suggested by the reporter in
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
 
-## Slovak additions for DesignCraft and EffectCraft
+## PhotoCraft: Japanese type layer prompt
 
-@lachyboy used OpenAI Codex to translate English labels and adapt existing Craft Slovak
-wording for DesignCraft and EffectCraft. Native-speaker review is pending.
-The two application catalogs retain their existing translations. Shared overrides
-cannot be listed in the app draft lists and also await review.
+The rasterize prompt for type layers (storytold/photocraft#15695) called the layer タイプレイヤー. It now
+uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
+Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
+review has been recorded, so the row is listed as a Draft.
