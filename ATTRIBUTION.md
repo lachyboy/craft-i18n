@@ -2395,3 +2395,10 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
+
+## Slovak additions for DesignCraft and EffectCraft
+
+@lachyboy used OpenAI Codex to translate English labels and adapt existing Craft Slovak
+wording for DesignCraft and EffectCraft. Native-speaker review is pending.
+The two application catalogs retain their existing translations. Shared overrides
+cannot be listed in the app draft lists and also await review.
